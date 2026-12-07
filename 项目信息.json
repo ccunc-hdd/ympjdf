@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "1.1",
+  "systemName": "仓储管理系统",
+  "systemKey": "ympjdf",
+  "appId": "387566923174514688",
+  "projectName": "仓储管理系统",
+  "projectUrl": "https://gitee.com/ccunc-hdd/ympjdf",
+  "repoUrl": "https://gitee.com/ccunc-hdd/ympjdf.git",
+  "sourceProject": "https://gitee.com/ccunc-hdd/AIcode",
+  "sourceProjectUrl": "https://gitee.com/ccunc-hdd/AIcode",
+  "sourceBranch": "dev",
+  "defaultBranch": "master",
+  "branch": "master",
+  "projectFolder": "ympjdf",
+  "version": "V1.0.0",
+  "releaseTime": "2026-12-07 13:44:47",
+  "provider": "慧点点产品中心",
+  "industry": "交通运输 · 仓储物流",
+  "summary": "AI 原生一栈板：收货、在库、出库配送与货主门店自助办进同一条单据链，一票货只有一个状态。",
+  "description": "面向第三方多货主仓的 AI 原生仓储运营系统，覆盖基础数据、入库作业、库内库存、出库配送、客户服务端 5 个子系统与 24 个模块，以一条单据链打通收货、在库、出库与签收；批次效期、先进先出、库容核定、签收差异全程留痕；12 个智能体伴随页面做核对、归类与取数，只读不写、人工确认。基于慧点点低代码底座 + DSH + OCTOP，零代码可配置、套件可复用。本仓库只含应用包，需与开源平台 ccunc-hdd/AIcode 的 dev 分支合并后运行。产品页：http://119.45.33.81/libs/ympjdf/index.html",
+  "credentials": {
+    "sanitized": true,
+    "report": "凭证清理报告.json",
+    "placeholders": {
+      "apiKey": "MOCK_API_KEY_PLACEHOLDER",
+      "dbPassword": "MOCK_DB_PASSWORD_PLACEHOLDER",
+      "shareToken": "MOCK_SHARE_TOKEN_PLACEHOLDER",
+      "userPassword": "MOCK_USER_PASSWORD_PLACEHOLDER",
+      "initPassword": "MOCK_INIT_PASSWORD_PLACEHOLDER",
+      "mcpSecret": "MOCK_MCP_SECRET_PLACEHOLDER",
+      "smsAccount": "MOCK_SMS_ACCOUNT",
+      "smsPassword": "MOCK_SMS_PASSWORD",
+      "credential": "MOCK_CREDENTIAL_PLACEHOLDER"
+    },
+    "note": "MOCK_*（含短信平台账号/密码）均为模拟占位符，不是真实可用凭证；SQL 中占位符附近已加注释，部署时必须替换为真实配置。"
+  },
+  "database": {
+    "file": "database/ympjdf.sql",
+    "databaseName": "db_ympjdf",
+    "charset": "utf8mb4"
+  },
+  "frontend": {
+    "modules": "frontend/modules/ympjdf",
+    "landing": "frontend/landing/ympjdf"
+  },
+  "urls": {
+    "company": "http://www.ccunc.com/",
+    "project": "https://gitee.com/ccunc-hdd/ympjdf",
+    "landingPc": "http://119.45.33.81/libs/ympjdf/index.html",
+    "landingMobile": "http://119.45.33.81/libs/ympjdf/index_m.html",
+    "appMarket": "http://119.45.33.81/app/kxltki/portal/dynamic/lc_yysc/visitor-yysc",
+    "suiteMarket": "http://119.45.33.81/app/kxltki/portal/dynamic/lc_tjsc/visitor-tjsc",
+    "sourceProject": "https://gitee.com/ccunc-hdd/AIcode",
+    "repo": "https://gitee.com/ccunc-hdd/ympjdf.git"
+  },
+  "deployment": {
+    "requires": [
+      "AIcode 开源平台 dev 分支源码",
+      "本应用项目 ympjdf"
+    ],
+    "mergeCommand": "git checkout dev && git remote add app https://gitee.com/ccunc-hdd/ympjdf.git && git fetch app && git read-tree --prefix=ympjdf/ -u app/master",
+    "importCommand": "mysql -u root -p db_ympjdf < ympjdf/database/ympjdf.sql",
+    "frontendCopy": "cp -r ympjdf/frontend/modules/ympjdf huidiandian-ui/public/modules/"
+  }
+}

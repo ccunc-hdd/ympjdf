@@ -1,0 +1,3084 @@
+{
+  "schemaVersion": "1.1",
+  "appKey": "ympjdf",
+  "appName": "仓储管理系统",
+  "appId": "387566923174514688",
+  "platformManifest": {
+    "appId": 387566923174514688,
+    "appKey": "ympjdf",
+    "appName": "仓储管理系统",
+    "industryField": "enterprise_it",
+    "exportTime": "2026-12-06 16:20:21",
+    "dbType": "mysql",
+    "schemaVersion": "v1.4"
+  },
+  "database": {
+    "file": "database/ympjdf.sql",
+    "sizeBytes": 28011110,
+    "sha256": "a2016b42400b5569ed4d90b9d7b500b822750767f321e48320496d62a75ba676"
+  },
+  "frontend": {
+    "root": "frontend",
+    "fileCount": 601,
+    "modulesFileCount": 591,
+    "modulesTreeSha256": "d0cc5965174e228d10ca940d38114b9eae7be5f901bdf83b18b1105cc02d35fb"
+  },
+  "generatedAt": "2026-12-07T13:44:48+0800",
+  "files": [
+    {
+      "path": "README.md",
+      "sizeBytes": 13569,
+      "sha256": "17b34a81f91c84e55d7951e3e59e28f8fc171143ef169be5cb61cc7b931bb7bc"
+    },
+    {
+      "path": "_export/unpacked/app_manifest.json",
+      "sizeBytes": 184,
+      "sha256": "441927cb0d54f05407f5bf1c3dcd8cecfaa28d4c811a3d693b20e801158a2892"
+    },
+    {
+      "path": "_export/unpacked/ympjdf.sql",
+      "sizeBytes": 28009688,
+      "sha256": "818bd55f734247705fcca00077923a528571e9cf9a9e907bc2213c76196821e2"
+    },
+    {
+      "path": "_export/ympjdf.zip",
+      "sizeBytes": 4748288,
+      "sha256": "296bd918287c077391019ab9857ae3d486f4a5b3f89f7465f54ae0df8f298b87"
+    },
+    {
+      "path": "app_manifest.json",
+      "sizeBytes": 184,
+      "sha256": "441927cb0d54f05407f5bf1c3dcd8cecfaa28d4c811a3d693b20e801158a2892"
+    },
+    {
+      "path": "database/ympjdf.sql",
+      "sizeBytes": 28011110,
+      "sha256": "a2016b42400b5569ed4d90b9d7b500b822750767f321e48320496d62a75ba676"
+    },
+    {
+      "path": "frontend/landing/ympjdf/01/index.html",
+      "sizeBytes": 129589,
+      "sha256": "060ca8d1617054312a1ae4428e9b28f49b22f8e26b89b77bf322c6e0c6eb01ac"
+    },
+    {
+      "path": "frontend/landing/ympjdf/01/index_m.html",
+      "sizeBytes": 95650,
+      "sha256": "34811fbe26c834a3d09b0a8fb98c39ad911b8fc460475b9a73dca11479613ee8"
+    },
+    {
+      "path": "frontend/landing/ympjdf/02/index.html",
+      "sizeBytes": 130619,
+      "sha256": "b89b73eb121762c9b9b034558f33c810fcc2bfe19419e122b66ab17372186b0a"
+    },
+    {
+      "path": "frontend/landing/ympjdf/02/index_m.html",
+      "sizeBytes": 96431,
+      "sha256": "df81fbae1e49ac8409464e2c9e57c1a281ca51de799cb7731685c77b93c1547e"
+    },
+    {
+      "path": "frontend/landing/ympjdf/03/index.html",
+      "sizeBytes": 129909,
+      "sha256": "719ad076104b13a380f8b740add1661ab9806cb3239ba91e8a6b671cadca7869"
+    },
+    {
+      "path": "frontend/landing/ympjdf/03/index_m.html",
+      "sizeBytes": 95714,
+      "sha256": "9106c16501a8d1cc38d20199cedbb2957c3e7974f6f5ae3188d74ff052627861"
+    },
+    {
+      "path": "frontend/landing/ympjdf/04/index.html",
+      "sizeBytes": 129923,
+      "sha256": "248cf9ab540838e1bb352b8d289c38a8a67bedc832d7f7d7fa3e43f463b9efa0"
+    },
+    {
+      "path": "frontend/landing/ympjdf/04/index_m.html",
+      "sizeBytes": 96226,
+      "sha256": "a0e1256371497ed7b2e8da24d7649ef32c7f506d1c69fad6acabe952bea3d358"
+    },
+    {
+      "path": "frontend/landing/ympjdf/index.html",
+      "sizeBytes": 134542,
+      "sha256": "4cb16249eb31da09c491a175f99fc1997b01ce187d44efb72be3ea52914e8d8f"
+    },
+    {
+      "path": "frontend/landing/ympjdf/index_m.html",
+      "sizeBytes": 84026,
+      "sha256": "651e4168779dbacb2a21746f752cdc3576c0d459d9fc757bcb751560d096a5c6"
+    },
+    {
+      "path": "frontend/modules/ympjdf/343400000000000001/visitor_footer_v01/v1.0.0/387587812893003776/page.css",
+      "sizeBytes": 1801,
+      "sha256": "3a336a5579ee0e8e314dca0c376f33e7f9e820446ce6ff034919d300e2ff51f1"
+    },
+    {
+      "path": "frontend/modules/ympjdf/343400000000000001/visitor_footer_v01/v1.0.0/387587812893003776/page.js",
+      "sizeBytes": 4336,
+      "sha256": "0b34c7985ffe3135b2df19df0bbdb66a8fb3c5a6cb5b95f18a3c48f1a42f4bfb"
+    },
+    {
+      "path": "frontend/modules/ympjdf/343400000000000001/visitor_footer_v01/v1.0.0/387587812893003776/remoteEntry.js",
+      "sizeBytes": 302,
+      "sha256": "3732a83c17cf56542e75b19c0201779761e71804a432ee713aa887e94a346cae"
+    },
+    {
+      "path": "frontend/modules/ympjdf/343400000000000001/visitor_header_v01/v1.0.0/387587811089453056/page.css",
+      "sizeBytes": 10616,
+      "sha256": "01c4ba5c3bf80bb3d2d77ddd3beb3bef07c89e1cfb139f0c68e1a6fde23f74c9"
+    },
+    {
+      "path": "frontend/modules/ympjdf/343400000000000001/visitor_header_v01/v1.0.0/387587811089453056/page.js",
+      "sizeBytes": 26518,
+      "sha256": "2dc127f6c8d36deabcd7ffa7284c221cc6e2ae5d53ace28f10dcee9f273527ea"
+    },
+    {
+      "path": "frontend/modules/ympjdf/343400000000000001/visitor_header_v01/v1.0.0/387587811089453056/remoteEntry.js",
+      "sizeBytes": 302,
+      "sha256": "730ac130b9d4be5f2601edad46002003554bd9c22fd539df9dcbf528fcc5ef2d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/343400000000000001/visitor_home_v01/v1.0.0/387587814100963328/page.css",
+      "sizeBytes": 20481,
+      "sha256": "fc06eadf9c2a15fe5d95b74dfe89ae586230b0e976788185c14b6cf900356b35"
+    },
+    {
+      "path": "frontend/modules/ympjdf/343400000000000001/visitor_home_v01/v1.0.0/387587814100963328/page.js",
+      "sizeBytes": 51294,
+      "sha256": "c16fa6a74ec0f3c7882ec54e0ced8bb775e4abe7da4bafb737d01d5537ad5bca"
+    },
+    {
+      "path": "frontend/modules/ympjdf/343400000000000001/visitor_home_v01/v1.0.0/387587814100963328/remoteEntry.js",
+      "sizeBytes": 300,
+      "sha256": "c3603f72779fe1111a55c511f3b8a7de56d20d68f9148eccc4062d3a7bd522f3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/form/v1.0.0/387760012870684672/page.css",
+      "sizeBytes": 17682,
+      "sha256": "d04f4c2d3d04bf1cd253ae33ce69fb72378c80564d0ef8723584d047d75e52b1"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/form/v1.0.0/387760012870684672/page.js",
+      "sizeBytes": 28909,
+      "sha256": "38615459dd863dcd6f3759df1f1108833ac3b70cf4ad1494918d3f24c1ca63f6"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/form/v1.0.0/387760012870684672/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-hzkc-kb/v1.0.0/387811284646760448/page.css",
+      "sizeBytes": 15984,
+      "sha256": "47516414403e0615d63b8cf7a5ceea7e92aebb73fd9dfd599faf8fbff783e345"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-hzkc-kb/v1.0.0/387811284646760448/page.js",
+      "sizeBytes": 67390,
+      "sha256": "62b3795944f1ce57ab2cf93c552d43bc04a08bc7e5bbc981eaae31d8ba77e018"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-hzkc-kb/v1.0.0/387811284646760448/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "1123c93ecc877dc8ad4fcdbe188f5479b8a0465693c205f75d427e80aea979cf"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-hzkc-kb/v1.0.1/387812280504553472/page.css",
+      "sizeBytes": 15984,
+      "sha256": "75e0ce6b115860c551e7051add32180e2c07ea35d10249a6c254491d0222aaaa"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-hzkc-kb/v1.0.1/387812280504553472/page.js",
+      "sizeBytes": 67462,
+      "sha256": "cdf7d51e07eed8a0988924bf090d330c770ff998a59e0b77ace3b06ca967a22b"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-hzkc-kb/v1.0.1/387812280504553472/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "0d52603792275c045b53bb0c9428401a4c9006a113c5dc50424213fe1bec18ff"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.0/387815229163180032/page.css",
+      "sizeBytes": 15416,
+      "sha256": "208ed40b3894a5ca12756c55087aabb996d056cdea6eba5a7004b928c2f9e739"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.0/387815229163180032/page.js",
+      "sizeBytes": 87637,
+      "sha256": "5e6f5d62bd8ebea7c51ec934e64aebedd99b0982cca285683c36f177818b3fec"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.0/387815229163180032/remoteEntry.js",
+      "sizeBytes": 297,
+      "sha256": "fe3567ae073bf8b6eac7572b8dfa0a2e138e18a61273e237f132c59869b4012a"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.1/387815711642357760/page.css",
+      "sizeBytes": 15416,
+      "sha256": "57ed69d53359d2ac14303b687c84d79cd146fbf9b3e072809a8c86fdbc2c8335"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.1/387815711642357760/page.js",
+      "sizeBytes": 87619,
+      "sha256": "31806f27e9ecfbab7067fe59a188e702acfaf0cec6661664e6aeb2cabd6ccebf"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.1/387815711642357760/remoteEntry.js",
+      "sizeBytes": 297,
+      "sha256": "8f317640e703d58fb2cdf7bd37e053218d88e506ea950075bdfd9d3ce41eb901"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.10/387819406480248832/page.css",
+      "sizeBytes": 15673,
+      "sha256": "ec219ff5caa0e5680de31f9c0d0f6acedea0b20f40a77b3758d56bec958e69ee"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.10/387819406480248832/page.js",
+      "sizeBytes": 88459,
+      "sha256": "2c27366c5011733cd6b91ec5bb6abd8d1a6f1f634c7b77535d32db7c9d78483f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.10/387819406480248832/remoteEntry.js",
+      "sizeBytes": 298,
+      "sha256": "d278ecadfe1cb74fbf45e4f33b27701e64cee0536de6bb3cb45c7d0dee75030b"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.11/387819855518240768/page.css",
+      "sizeBytes": 15673,
+      "sha256": "c9d1e4e93e0aeb3ae3d05be21c2e156311d7139826908e22a4c04bf8072e4381"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.11/387819855518240768/page.js",
+      "sizeBytes": 88618,
+      "sha256": "f4ecbfa3193c9fe268e46748becfda61de6fd174bc756fb78b30d9418f006ac5"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.11/387819855518240768/remoteEntry.js",
+      "sizeBytes": 298,
+      "sha256": "d907e3c3d7e31e175c129e61228f60da33d2e5c8e047ed8582052c2626bb4403"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.2/387816032695357440/page.css",
+      "sizeBytes": 15416,
+      "sha256": "a580bc388f5acedff9653e52ffa966f3f6c54f69ff945c590d98e90f30e967f7"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.2/387816032695357440/page.js",
+      "sizeBytes": 87935,
+      "sha256": "f08a31d5785ed7b7c34fd8aef99df93aace791607c9391e67397afe871758f54"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.2/387816032695357440/remoteEntry.js",
+      "sizeBytes": 297,
+      "sha256": "1417ad8255ca746cf4a62f32f2f8cc17dfad11be3d51ce96b8b5de029d969fc8"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.3/387816693528924160/page.css",
+      "sizeBytes": 15416,
+      "sha256": "0d82ed5377418f41956fd6b38b5a6940c2ca1b269762720d956206ccc8bdcdf7"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.3/387816693528924160/page.js",
+      "sizeBytes": 88394,
+      "sha256": "3a7a5c82da4a983cb8040e4d09c089dd8d6d1a41b905c8d45ef866067103f00f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.3/387816693528924160/remoteEntry.js",
+      "sizeBytes": 297,
+      "sha256": "10026141f1c6c07b89679173eff7c7a17116a23970abc1ab2176c06fa7dc5684"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.4/387817202188947456/page.css",
+      "sizeBytes": 15416,
+      "sha256": "df7a312f65ae3a5599e8daed0437883ecc2e37862aa8bd2cbb62a8cdf3135eb1"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.4/387817202188947456/page.js",
+      "sizeBytes": 88458,
+      "sha256": "ee2915184e52add06eb88affa35e51f9f4564c159a0547a757ce9f2cf44ce978"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.4/387817202188947456/remoteEntry.js",
+      "sizeBytes": 297,
+      "sha256": "c559c83afd75d20cc7b497d9c9ff0b8ff59af4d6f72b7547ccfd8ad125a9acac"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.5/387818365323972608/page.css",
+      "sizeBytes": 15416,
+      "sha256": "e07ecd2336bcc20a96899803957c32966ffa90e7ea6fd754f37dc19259c01137"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.5/387818365323972608/page.js",
+      "sizeBytes": 88623,
+      "sha256": "c2fd4c669d9d1e1e3e1fce9fc8109e96588528c2d178ed37c4231f95d8c5a8ae"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.5/387818365323972608/remoteEntry.js",
+      "sizeBytes": 297,
+      "sha256": "bf50f856984b95b3675cfe2de723d6ccaafaf5795b12f9be33eb0c6859236d01"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.6/387818480063352832/page.css",
+      "sizeBytes": 15416,
+      "sha256": "4d57ca7ddd390ee70eb69ebb630b39cfa4bd4b85d21737c3c03a38ba62ba5e4d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.6/387818480063352832/page.js",
+      "sizeBytes": 88458,
+      "sha256": "70e8780baecd76c0a32a5c43e0949e463279b28a58abc18e8e34f212e6d60cfb"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.6/387818480063352832/remoteEntry.js",
+      "sizeBytes": 297,
+      "sha256": "9eea11113014c4c0a4428362b45f080b91cf13c939f7c0f8220b8b4f45383303"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.7/387818579237670912/page.css",
+      "sizeBytes": 15416,
+      "sha256": "5ec187fda502ecf893d4565b2412903815cc39514193d65ad659383295cbbab9"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.7/387818579237670912/page.js",
+      "sizeBytes": 88459,
+      "sha256": "af61cbf7727825e99cb423b7a6a85a450da771093da7340e5165948bae898166"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.7/387818579237670912/remoteEntry.js",
+      "sizeBytes": 297,
+      "sha256": "780c2848fc678c660d0e0e567394a0a97c4209d010c82964f25f17b597b9b750"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.8/387818716240416768/page.css",
+      "sizeBytes": 15438,
+      "sha256": "7804752a31bf08979377a3e49d41f054d68de3222b134fbbe1c2684bef3d2eb5"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.8/387818716240416768/page.js",
+      "sizeBytes": 88459,
+      "sha256": "ad627a4a29c7c548ae3e1620d2cec105101388af54c3f94dd6b0f77e2883ca95"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.8/387818716240416768/remoteEntry.js",
+      "sizeBytes": 297,
+      "sha256": "ea8f540f8d74a0c5499dc2423aaeef5b14f2df4e825980971e75ed3f9ef6ad66"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.9/387819049519812608/page.css",
+      "sizeBytes": 15615,
+      "sha256": "685052703c1573279dab2f0a4150904482d29856dd72c899a4bc463dc5afede4"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.9/387819049519812608/page.js",
+      "sizeBytes": 88459,
+      "sha256": "207b87f6916facc83c8a50399ecd95cae75eba74b90cb40b5e511f3c02ebeb05"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/kh-kuorong-cz/v1.0.9/387819049519812608/remoteEntry.js",
+      "sizeBytes": 297,
+      "sha256": "4b78c93d92b0e8dcd6255082ef1567872d0ada84966da9080c1a3d07d1f514df"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/list/v1.0.0/387760012346396672/page.css",
+      "sizeBytes": 3725,
+      "sha256": "591274735f7c58d60c53df85e8f9b9c7681e680ec695f985fe8ad42e7281070f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/list/v1.0.0/387760012346396672/page.js",
+      "sizeBytes": 47940,
+      "sha256": "e05b5daba9bd5302062df41f8e8e40d7fc87b20efee3ce0289c5a99ec19e5826"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/list/v1.0.0/387760012346396672/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/workbench_387760200330907648/v1.0.0/387760200809058304/page.css",
+      "sizeBytes": 10545,
+      "sha256": "2db308186581ba8ce69cfd8d9099d589f2a8999c7afe6bdf6cadac3cc6c0e4d2"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/workbench_387760200330907648/v1.0.0/387760200809058304/page.js",
+      "sizeBytes": 194441,
+      "sha256": "b66ac0a70cea263b0b4fddb67e7546ab447b31987cc4bed95acfa8a2e4fae69f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/workbench_387760200330907648/v1.0.0/387760200809058304/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "b7c2795e3f022e00975a5f08e6ea7638eaaf23616a5f50a38c20f20531184fba"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/wp_387760205359878144/v1.0.0/387760205728976896/page.css",
+      "sizeBytes": 6750,
+      "sha256": "3ac954f702005e4d03394842c4da16bf5a44b16c1d9ba038381216db3658f579"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/wp_387760205359878144/v1.0.0/387760205728976896/page.js",
+      "sizeBytes": 66468,
+      "sha256": "34e6fc3883591747fd1523737a39be6c1aa10480d62a53db393e82aafdf2c872"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_capacity_alloc_ympjdf/wp_387760205359878144/v1.0.0/387760205728976896/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "518005d0dde278d8fc62b30c7920d427425e961a5e2ad6ce63f872d30cb89ad2"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_carrier_ympjdf/form/v1.0.0/387647906867449856/page.css",
+      "sizeBytes": 17682,
+      "sha256": "f8a7873dbccaa00394f70e7b18b7da3927e7539c379b424d4c838dcf1672349b"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_carrier_ympjdf/form/v1.0.0/387647906867449856/page.js",
+      "sizeBytes": 23386,
+      "sha256": "1bf31eac052bff25cf45d03dfd2e922007bf41cf1ddbe214d73fe1c882e60ef4"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_carrier_ympjdf/form/v1.0.0/387647906867449856/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_carrier_ympjdf/list/v1.0.0/387647906431242240/page.css",
+      "sizeBytes": 3725,
+      "sha256": "7506e3702c00f8b5d62d097aa347cda44c6d0dea50ba4b6b7f50e17607a5e14c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_carrier_ympjdf/list/v1.0.0/387647906431242240/page.js",
+      "sizeBytes": 56347,
+      "sha256": "87017fc5b33daa0ddfee9502384ef2fef358ef7007ac819853255a47243cc2d1"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_carrier_ympjdf/list/v1.0.0/387647906431242240/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_delivery_order_ympjdf/form/v1.0.0/387726320156676097/page.css",
+      "sizeBytes": 17682,
+      "sha256": "84a00f29906da1311b044ad0e3d621d0c909573288945a8b1eaac68c8edf53fb"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_delivery_order_ympjdf/form/v1.0.0/387726320156676097/page.js",
+      "sizeBytes": 25076,
+      "sha256": "c7e0f8601cc24fc0f9ee28a9545b0b44c1a7bdadea2cbe616e56a7d1e56026f6"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_delivery_order_ympjdf/form/v1.0.0/387726320156676097/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_delivery_order_ympjdf/kh-wddh/v1.0.0/387730537986527232/page.css",
+      "sizeBytes": 14118,
+      "sha256": "22f35a9159094b5c0bffe49a326ab035afc6a308b02a705fb26677cfd9573fcd"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_delivery_order_ympjdf/kh-wddh/v1.0.0/387730537986527232/page.js",
+      "sizeBytes": 59809,
+      "sha256": "4ed4a2732c2ed080c03db3b358ee33587df52907cf7d191fcf1147d4096c7787"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_delivery_order_ympjdf/kh-wddh/v1.0.0/387730537986527232/remoteEntry.js",
+      "sizeBytes": 291,
+      "sha256": "dd8ce1a07038a43d71fbd39bfb506e6df7facdd1fa1c4025d4205566faa1ce55"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_delivery_order_ympjdf/kh-wddh/v1.0.1/387730902454767616/page.css",
+      "sizeBytes": 14172,
+      "sha256": "7badd8cd33845caa72647dab92d6a794baaa448edabad11605973173ac1fe5ac"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_delivery_order_ympjdf/kh-wddh/v1.0.1/387730902454767616/page.js",
+      "sizeBytes": 59858,
+      "sha256": "8ec834c874bdc5dec8b01db8ce82da33a08a0c3eb44a784568ad4f47c644650d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_delivery_order_ympjdf/kh-wddh/v1.0.1/387730902454767616/remoteEntry.js",
+      "sizeBytes": 291,
+      "sha256": "4340c88bd7a5043eb4d18ff40919888b5c5fe54c35357ef1b6cf21eb416a2ee9"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_delivery_order_ympjdf/kh-wddh/v1.0.2/387731102762143744/page.css",
+      "sizeBytes": 14172,
+      "sha256": "7376785dcc7282033a4e1e6b5bfdf8fe91323d117613834910f279685dc87d1b"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_delivery_order_ympjdf/kh-wddh/v1.0.2/387731102762143744/page.js",
+      "sizeBytes": 60090,
+      "sha256": "92466ac798e6dac26ec53f15331984b342245b4a06eb21a97c999eb4e1bc23b3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_delivery_order_ympjdf/kh-wddh/v1.0.2/387731102762143744/remoteEntry.js",
+      "sizeBytes": 291,
+      "sha256": "af1f2f3038276a7cbc68e1297536579c7652ce4fc53e1c6f93b62780f7e72357"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_delivery_order_ympjdf/kh-wddh/v1.0.3/387731297017139200/page.css",
+      "sizeBytes": 14172,
+      "sha256": "7bbbe1f0cac56c8bc388f4aad9999812479672a042c4c16bc402023b31fdceec"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_delivery_order_ympjdf/kh-wddh/v1.0.3/387731297017139200/page.js",
+      "sizeBytes": 60124,
+      "sha256": "14970fa32a811a7a3c495c7ee1bc182bdc6f61661279ea72a4a55cbd6956957d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_delivery_order_ympjdf/kh-wddh/v1.0.3/387731297017139200/remoteEntry.js",
+      "sizeBytes": 291,
+      "sha256": "511ea67b29ee156f1ccddb62f721b52b0891e06179b338da2d6bf6a86acf40fe"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_delivery_order_ympjdf/list/v1.0.0/387726319695302656/page.css",
+      "sizeBytes": 3725,
+      "sha256": "2ff331cc920ff33c00b67566ab8dd22b4d1a07dcde3fd79ec0f8a23c03e93fc0"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_delivery_order_ympjdf/list/v1.0.0/387726319695302656/page.js",
+      "sizeBytes": 46235,
+      "sha256": "2faee194d1b7679d8c9fd8c8e456e6ec24bbf8e1dab62a49cecf81e79028e6d1"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_delivery_order_ympjdf/list/v1.0.0/387726319695302656/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_goods_ympjdf/form/v1.0.0/387647902815752192/page.css",
+      "sizeBytes": 17682,
+      "sha256": "b09c878a481a744cddfb9f2bc3dd62da9b4452a1954d6dfd8d1b2239f1f6784b"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_goods_ympjdf/form/v1.0.0/387647902815752192/page.js",
+      "sizeBytes": 25646,
+      "sha256": "c9b6fb30d4d29b1686233062fcc1d6ce15acc21b242a07b7627ed65996d5b9f0"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_goods_ympjdf/form/v1.0.0/387647902815752192/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_goods_ympjdf/list/v1.0.0/387647902182412288/page.css",
+      "sizeBytes": 3725,
+      "sha256": "a6c6c0264ba2f075fdb2193cf4f3d24ed675ad45fab99e1c00c726f9e2f3de67"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_goods_ympjdf/list/v1.0.0/387647902182412288/page.js",
+      "sizeBytes": 57737,
+      "sha256": "1fd68d4db045d49d4650a9a2cdd0fda187de0b788b1af254f4293fc98ed864e3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_goods_ympjdf/list/v1.0.0/387647902182412288/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/form/v1.0.0/387760037826793472/page.css",
+      "sizeBytes": 17682,
+      "sha256": "9078432f62ebe507aec2fa4cc8d6e0587a64223e8e1ac69213e7630330703b9a"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/form/v1.0.0/387760037826793472/page.js",
+      "sizeBytes": 22959,
+      "sha256": "c308254c2b854bad92a584712f42988a24af6fdbfde650e2574f7679edde3c02"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/form/v1.0.0/387760037826793472/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.0/387770208774918144/page.css",
+      "sizeBytes": 14048,
+      "sha256": "6c94e48e11853403db688217e537b57b8b111d28441eed396cca968818298533"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.0/387770208774918144/page.js",
+      "sizeBytes": 44587,
+      "sha256": "67cd81c1bb2fcfa995d0fbcf32d3071c227412a0ca7d03de7e4312fea38f8305"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.0/387770208774918144/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "310b6eb2e93391beafba867b8b71d408506eaa27431f52716a2c13525ab09c16"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.1/387770491441647616/page.css",
+      "sizeBytes": 14048,
+      "sha256": "ab823ee2426a6f176f16a55c5036a8675ed1e665338b538287d4319f0bfc7a64"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.1/387770491441647616/page.js",
+      "sizeBytes": 44605,
+      "sha256": "7910593c1b7963b2913f807ac1b97a8031a20f78e6a56b7372aca4158c0d51e5"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.1/387770491441647616/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "711d1b69e1d0c46659c56780015b3e9c8a974e99d29e12ea6dc0c4b94a7f5067"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.2/387770862285230080/page.css",
+      "sizeBytes": 14048,
+      "sha256": "4c8ece8260869a4ae2a0a36e0d4b6375e172ea8ee0beed1ce8bfe528e7a636ae"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.2/387770862285230080/page.js",
+      "sizeBytes": 44713,
+      "sha256": "c305db296cb02157c18f0cd417fece34070da8412d06b7dd644a19984dfc7ed9"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.2/387770862285230080/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "0bf71c1939017c4d6b4508671808f2765da365d1449889e275b94b3e8a772c59"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.3/387771663728644096/page.css",
+      "sizeBytes": 14048,
+      "sha256": "1b7c5e28ab1919d58a540a80e025fe61ec80d85364cdff69b850d95498156a2b"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.3/387771663728644096/page.js",
+      "sizeBytes": 44886,
+      "sha256": "a945f809891a64a93dd69ed969a23fcb331b567cb616631e28f6a0e24613b277"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.3/387771663728644096/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "f45e96c1d9c76d16a201bfad3ec750c0a13dcbf8a32e797d5c469b38796947c4"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.4/387771746448707584/page.css",
+      "sizeBytes": 14048,
+      "sha256": "cf04ccdf12889bd06a535925af4961842720380252a401f1c553c84b302107e4"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.4/387771746448707584/page.js",
+      "sizeBytes": 44755,
+      "sha256": "6986c51db0852689270843b0f42e6974f295ece9154c4b0c75d2a099b6459abe"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.4/387771746448707584/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "5d077dd7ff869b671eac1ae11a30f4fa5cbaa1c936c1cb0a4fe219ea84941392"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.5/387771957527056384/page.css",
+      "sizeBytes": 14048,
+      "sha256": "eee82f3f580c2f45349b39d780e8f0ddeebb0d0c4f9105c619410acef3c8af5a"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.5/387771957527056384/page.js",
+      "sizeBytes": 45022,
+      "sha256": "ab750ad24cbef2d5390963cbe10060507b253f890302f3de730be00087495bec"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.5/387771957527056384/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "1f6b46cbc75af450d034f22e14d620ec716cbe07d1d8ad566bc34be2190f4aa8"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.6/387772155485622272/page.css",
+      "sizeBytes": 14078,
+      "sha256": "704b232ef3b7141af6040ab36ee3924aeba5c44048307245646e48f3204d9dd0"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.6/387772155485622272/page.js",
+      "sizeBytes": 45022,
+      "sha256": "c768b137eb8308854d4836f2e01cca9a26a09e2d2899de460d1a811fdda49c43"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.6/387772155485622272/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "125413b97d920707933dc43206114ffefa910c0ba81d1432af43a37b33229ede"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.7/387772340508954624/page.css",
+      "sizeBytes": 14078,
+      "sha256": "40d2da18a256dbdfbd5bb3c5b38a2831d8a02d6a5fbe13f42edfed484c3a01c0"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.7/387772340508954624/page.js",
+      "sizeBytes": 45084,
+      "sha256": "6b1cfb13ab5d8cfa6b0af9c7ee59839eafc967e64218ed70675ff401ef1d322b"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkjd/v1.0.7/387772340508954624/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "ff9af637589fcfeb76a6d346373ee7e153e70ead6fe64cef0ddc7fcc340ba02d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkwt/v1.0.0/387766237687582720/page.css",
+      "sizeBytes": 15634,
+      "sha256": "e9c52b65d170127d59b2395413a6bb38469f0ff51ff249c618d37e4b142f199f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkwt/v1.0.0/387766237687582720/page.js",
+      "sizeBytes": 63380,
+      "sha256": "10f362b70e39421a251edc93a7cf44f71b9f8d260924a4d3064d886e247db0fe"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkwt/v1.0.0/387766237687582720/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "667b35662977eda20714f229ca7a9da76aff6c2385f3951fab6f4c8e8e0756d4"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkwt/v1.0.1/387766667876372480/page.css",
+      "sizeBytes": 15634,
+      "sha256": "9f1866dec6ad4793a777abab89cbf954d92c109474f5c03b4d700675d9aa61f4"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkwt/v1.0.1/387766667876372480/page.js",
+      "sizeBytes": 63798,
+      "sha256": "5e5af3892ccf9e4f11994ede90fa07ae6aeab6359911a36345852f7718586eb9"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkwt/v1.0.1/387766667876372480/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "62e9805f0e9f83cff66507653309906f833b4ced7bdbfa8205d4b9752d5d5aac"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkwt/v1.0.2/387766937570119680/page.css",
+      "sizeBytes": 15659,
+      "sha256": "1b2adc9d09c51726b5282d424fc9bbce6d06e2a62a420258fd46425155ea6275"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkwt/v1.0.2/387766937570119680/page.js",
+      "sizeBytes": 63842,
+      "sha256": "5fc5a56bf495eae566375aab3fadedd0353b0a1cf618eda6a2edcaa0444759c3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/kh-wdrkwt/v1.0.2/387766937570119680/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "de74f375b886dfa4c882db86814d76f05d12fc2364febea8d0e07512d2cee4a5"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/list/v1.0.0/387760036820160512/page.css",
+      "sizeBytes": 3725,
+      "sha256": "72f79a0706e00d2225a3d1170b1ff1ef0b188a7f8419445e5029c266cb0f897a"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/list/v1.0.0/387760036820160512/page.js",
+      "sizeBytes": 47386,
+      "sha256": "1ec2a5688c975a38c0c7906d7c5a93f8ef80c4999ecbb00e153e2dc946c1941e"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_apply_ympjdf/list/v1.0.0/387760036820160512/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_item_ympjdf/form/v1.0.0/387673821005615104/page.css",
+      "sizeBytes": 17682,
+      "sha256": "004fdbe0eb6e06e077e2e76e66dea23829c6f547cdee3c1da003832523eacdd0"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_item_ympjdf/form/v1.0.0/387673821005615104/page.js",
+      "sizeBytes": 23819,
+      "sha256": "81dfa10b67dabc746508496c9f68997a80fcd3cada51db2db4e28de7cff6f447"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_item_ympjdf/form/v1.0.0/387673821005615104/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_item_ympjdf/list/v1.0.0/387673820514881536/page.css",
+      "sizeBytes": 3725,
+      "sha256": "759a92c2aab2853f9449c428c20e388d5615f2b77a9f15c9a6b01a8c0c1c0aff"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_item_ympjdf/list/v1.0.0/387673820514881536/page.js",
+      "sizeBytes": 45539,
+      "sha256": "3f1f9f53ecb709dd291e1e545f72f8d5ef511b28a830fbfaeb112ba6e92aafb1"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_item_ympjdf/list/v1.0.0/387673820514881536/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/form/v1.0.0/387673815091646464/page.css",
+      "sizeBytes": 17682,
+      "sha256": "735a8e237268bee688d57439fe320b3a696027e0a12bd7e86c8407a5f5be849a"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/form/v1.0.0/387673815091646464/page.js",
+      "sizeBytes": 33538,
+      "sha256": "0bdd09d853230ec78f9be5b9ddc73876706c225dbf6f5c398819ac7ac2a34f9c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/form/v1.0.0/387673815091646464/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/list/v1.0.0/387673814697381888/page.css",
+      "sizeBytes": 3725,
+      "sha256": "1b5939907092ff598597ab97809992260d529fda14dde5a249f90fc39a0c1ca8"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/list/v1.0.0/387673814697381888/page.js",
+      "sizeBytes": 49087,
+      "sha256": "ce6733b990aa3e0c78b94cb1e2d96194eb40a3f5be0fd01e5cadebac1cbd16a4"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/list/v1.0.0/387673814697381888/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/rk-jk-kb/v1.0.0/387683602802020352/page.css",
+      "sizeBytes": 15996,
+      "sha256": "df3da983049687dba8836242bb082704ba78a0edeb079fd2859529e95b566ef5"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/rk-jk-kb/v1.0.0/387683602802020352/page.js",
+      "sizeBytes": 78683,
+      "sha256": "af8f39b8b8048de20e3c964bfb1bc0021feca1963e95815c1fb31ca8ba5cbd86"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/rk-jk-kb/v1.0.0/387683602802020352/remoteEntry.js",
+      "sizeBytes": 292,
+      "sha256": "b732130eda11b3f7385b4ae2a394a726e2c08e4e2375bf48d0212a2e5b6c741d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/rk-jk-kb/v1.0.1/387684313010933760/page.css",
+      "sizeBytes": 15996,
+      "sha256": "3d9e57cd1e8f1ab0956907cda0be5f1896369426d6615a4b097abfda9f88e2b2"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/rk-jk-kb/v1.0.1/387684313010933760/page.js",
+      "sizeBytes": 78985,
+      "sha256": "69fbf38e5f4b41b5ff47e67412169ed68b212590e660d66046fc664ed825c8d7"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/rk-jk-kb/v1.0.1/387684313010933760/remoteEntry.js",
+      "sizeBytes": 292,
+      "sha256": "24a7835d1587a1a4aa5b646595cbc8488c1c6b75668530344ef7f9ac05ae8830"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/rk-jk-kb/v1.0.2/387684525888638976/page.css",
+      "sizeBytes": 15996,
+      "sha256": "9b0d6ac36fd55425b138d48edd8e47c0eb8aebf328fd9f20172e29dde6120225"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/rk-jk-kb/v1.0.2/387684525888638976/page.js",
+      "sizeBytes": 79281,
+      "sha256": "a6207493d7576e228e16f7dde3b54444091ae891cd27df33f57536f7961f6945"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/rk-jk-kb/v1.0.2/387684525888638976/remoteEntry.js",
+      "sizeBytes": 292,
+      "sha256": "8a10c477bfa9be9360162797cf764df24658aadd108ad87aa4cb506028909152"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/rk-yufen-cz/v1.0.0/387687452510392320/page.css",
+      "sizeBytes": 14158,
+      "sha256": "4448fc0f5325c4221e38df23617655b84857c033718e9ad7eadb93486d4f29a1"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/rk-yufen-cz/v1.0.0/387687452510392320/page.js",
+      "sizeBytes": 74143,
+      "sha256": "74ce636586138b36d467875354237226c30412a4212e03771e700c558ccbe549"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/rk-yufen-cz/v1.0.0/387687452510392320/remoteEntry.js",
+      "sizeBytes": 295,
+      "sha256": "4a23384e3efabe87bfbd79932494dae1d9a4ca06175aad3bf2ccfe950f9031d7"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/rk-yufen-cz/v1.0.1/387688010646425600/page.css",
+      "sizeBytes": 14323,
+      "sha256": "a0b60018bf6ebdfc4a98e69b365e62b6f16b983ad42221df20bf2ce93f0ee044"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/rk-yufen-cz/v1.0.1/387688010646425600/page.js",
+      "sizeBytes": 74143,
+      "sha256": "e207f3371264ac5f96beb100fb704e836f044c5d720075220ad45ee30bb34af9"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/rk-yufen-cz/v1.0.1/387688010646425600/remoteEntry.js",
+      "sizeBytes": 295,
+      "sha256": "25021f10941c81f1909c17a48c08624acc54810857a296c60b42c31bfada3b98"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/rk-yufen-cz/v1.0.2/387688158092988416/page.css",
+      "sizeBytes": 14416,
+      "sha256": "8b3d5f4580166a0216360a97e30393a75427558c8f034987b727c62f3ac1faee"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/rk-yufen-cz/v1.0.2/387688158092988416/page.js",
+      "sizeBytes": 74627,
+      "sha256": "f2bf95180690ada1f838f4a6326adaf0f9243ca84a4cac67b28518b2b13df0d1"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/rk-yufen-cz/v1.0.2/387688158092988416/remoteEntry.js",
+      "sizeBytes": 295,
+      "sha256": "590a30bc0c1ab668fd4a1b677ba8a0168ea062f7f8ce9c80cace0c7806a29557"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/workbench_387673850210553856/v1.0.0/387673850604818432/page.css",
+      "sizeBytes": 10545,
+      "sha256": "6c7cf0f5fa68a2eacb68a7e9d676b7242bcdded5bc9fa9dae3ed9dafcda1b19e"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/workbench_387673850210553856/v1.0.0/387673850604818432/page.js",
+      "sizeBytes": 99123,
+      "sha256": "a1356623ca8989e8524d35db77e145cd417660f0b09ea20e4910b53052a358ff"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/workbench_387673850210553856/v1.0.0/387673850604818432/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "020d18df204cc3001d15f98c39aa9867ee416e7c66fa2c96e312c05fdc005035"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/wp_387673852848771072/v1.0.0/387673853205286912/page.css",
+      "sizeBytes": 6750,
+      "sha256": "f0fde58c9fdfcea4d9fe6c4731543a23965f699d65f7c4f7cbb3ba83d4334904"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/wp_387673852848771072/v1.0.0/387673853205286912/page.js",
+      "sizeBytes": 61254,
+      "sha256": "087f5d09b814ee4c39f562fb18d02a9950c6a3ef0a7a9fd58a1e8f5f180fc676"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_inbound_order_ympjdf/wp_387673852848771072/v1.0.0/387673853205286912/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "fc3187db47bae23eb0bbcd4440deace954abcde774f98e2eeab9a505f138a038"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/form/v1.0.0/387647899112181760/page.css",
+      "sizeBytes": 17682,
+      "sha256": "f2fbb8e590422bec31a970de700b9711a1dbcc736a301d313c4e313a35f8ed24"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/form/v1.0.0/387647899112181760/page.js",
+      "sizeBytes": 26598,
+      "sha256": "afbf89f9b0749cce14754269666324b5d4063738e16405e9154de632d82bf4bf"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/form/v1.0.0/387647899112181760/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.0/387657045425393664/page.css",
+      "sizeBytes": 13279,
+      "sha256": "e43f5d42a8c16fa122ff6e13658e727003270b4e66905f18934ba57b2251d3ce"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.0/387657045425393664/page.js",
+      "sizeBytes": 68600,
+      "sha256": "e5d920582b93b91f2903143c7eac39a1c3f8f4c645e1b43837179729ff1c86b9"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.0/387657045425393664/remoteEntry.js",
+      "sizeBytes": 295,
+      "sha256": "2630aaa574246c616fd2bffe44d6aff93fe7f247dc6e7a772e0af4176b15ed2c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.1/387657381095542784/page.css",
+      "sizeBytes": 13300,
+      "sha256": "b6a54ea0719d71b358ff331639ad182ceaa34541a30d3520edf149bf5be291fd"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.1/387657381095542784/page.js",
+      "sizeBytes": 69461,
+      "sha256": "834d50a5b63b838aa6714c551985d37f96a40f2a3ed11571c787f0e0e38e5c60"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.1/387657381095542784/remoteEntry.js",
+      "sizeBytes": 295,
+      "sha256": "e9b05c62eddbe4267c177ad9c3e676ef2788bf194f74f44b1625b541b2396383"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.2/387657583911112704/page.css",
+      "sizeBytes": 13300,
+      "sha256": "80e4a21712950ae8465d006b3d6aced8c2970de8a40c84001f15ea2d5ee3da1f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.2/387657583911112704/page.js",
+      "sizeBytes": 69491,
+      "sha256": "bb4ea04e456e0caf45c79b2aacd26522c345530ae2efc3eaca30d279881b4360"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.2/387657583911112704/remoteEntry.js",
+      "sizeBytes": 295,
+      "sha256": "77bf5e25e48ee2ca342122fe291d04b5ca7764650ef9145153770bbbd4428df8"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.3/387657955178319872/page.css",
+      "sizeBytes": 13300,
+      "sha256": "2a63df24ff97edb34ecf655073cbfe3603f5d3e496c1b55e8ca9504d5cb24fa9"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.3/387657955178319872/page.js",
+      "sizeBytes": 69738,
+      "sha256": "8ce694ce082f24175942376c070f25060f72887c7937a3d7ffaa8144d0310c9e"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.3/387657955178319872/remoteEntry.js",
+      "sizeBytes": 295,
+      "sha256": "4395f1f5c25bcfdcfd32f4f52ea6507ab373f9a48ae055108ddb44b156f70bd9"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.4/387658313392852992/page.css",
+      "sizeBytes": 13300,
+      "sha256": "caf0cbd1b6d4da51a1ee6bdbeef27da959b700c98c22df18eafb11b44e93a126"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.4/387658313392852992/page.js",
+      "sizeBytes": 70082,
+      "sha256": "724020e3769dcc647c0d2abc41cfa351e301904a31ecccdb26eb3551802c73fe"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.4/387658313392852992/remoteEntry.js",
+      "sizeBytes": 295,
+      "sha256": "85a1673f8d015f6a5cbf1000aef4e3e1da6e1d5e14787e8fe508c799528d0082"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.5/387658584672047104/page.css",
+      "sizeBytes": 13300,
+      "sha256": "e928d60235cb7d3507679eaa02e18615e3aed901cc380a3826d3bbbea7958b47"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.5/387658584672047104/page.js",
+      "sizeBytes": 70449,
+      "sha256": "c9c27174869390fd0a5d29c44135da8ebf685e18bea7de439c26ab6dab43b8cf"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.5/387658584672047104/remoteEntry.js",
+      "sizeBytes": 295,
+      "sha256": "a8f6608d08e2ee9c8202fdb858ace0d589555a79dd3b627600c7d39c1085c7d7"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.6/387658806408122368/page.css",
+      "sizeBytes": 13300,
+      "sha256": "0e5f23b261b1f2e5ab7cb89c709e08c8f31b3ea3ee1a9db5b726ac823758455a"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.6/387658806408122368/page.js",
+      "sizeBytes": 70732,
+      "sha256": "62579b793141cf15cf9844d6c4e1f17f921f05a76243f987e624efdcfb4ffc8c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.6/387658806408122368/remoteEntry.js",
+      "sizeBytes": 295,
+      "sha256": "b3abfbbd16e8392408f1b93fbc3f2698df980086bfa882bbca0544b3db9cd582"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.7/387659100852457472/page.css",
+      "sizeBytes": 13300,
+      "sha256": "ecb0de12bc91f996ecb6c0337c5de7c549f843b8b17cba2b40872125690f197c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.7/387659100852457472/page.js",
+      "sizeBytes": 70803,
+      "sha256": "49345adeb7f7228322b57bc41c1c368092073137475c25df224fbd3141bcb65c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.7/387659100852457472/remoteEntry.js",
+      "sizeBytes": 295,
+      "sha256": "421efb5ae24e2065c934cf388d597eb8285ded4e4277f7cb744800c2e1408b51"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.8/387659409351905280/page.css",
+      "sizeBytes": 13300,
+      "sha256": "4907e4b1aea62fbc35e04dd16600790f860d821723e9eb38b68ba8516412e849"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.8/387659409351905280/page.js",
+      "sizeBytes": 70943,
+      "sha256": "a834497fd93b60b0b8a964d78eb3af37bc9b9c143e97ee53cba558114f6c6dec"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/jc-kuwei-cz/v1.0.8/387659409351905280/remoteEntry.js",
+      "sizeBytes": 295,
+      "sha256": "6061a5e41e92ff1be6c5a5b70b2e760aefeb33bfab79d17adb815192002fdace"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/list/v1.0.0/387647898638225408/page.css",
+      "sizeBytes": 3725,
+      "sha256": "cfb86eda9e22dc6e0f6473133747c9c3dcaa9e05f2017d330f63ebdfb95f1ea3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/list/v1.0.0/387647898638225408/page.js",
+      "sizeBytes": 59787,
+      "sha256": "93031aac0d9f213cc6c349301f759518f598e5846dba7dd10bf377a0d0959c1b"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_location_ympjdf/list/v1.0.0/387647898638225408/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_nrfb/form/v1.0.0/387606645552844800/page.css",
+      "sizeBytes": 17682,
+      "sha256": "758fbbab014bb81d9c95be04b27debcea2f0ecd41fd943c6af357e3c3e5d088d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_nrfb/form/v1.0.0/387606645552844800/page.js",
+      "sizeBytes": 41342,
+      "sha256": "731192f3d1b4e2354ed9cc9723af2b4c1e54df65ee1a9fbe032977693b7d6375"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_nrfb/form/v1.0.0/387606645552844800/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_nrfb/list/v1.0.0/387606643929649152/page.css",
+      "sizeBytes": 3725,
+      "sha256": "37871f32f567e40eb9678460d89fce8312e7d26338c315ef1e870ba0f5de2dbb"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_nrfb/list/v1.0.0/387606643929649152/page.js",
+      "sizeBytes": 59561,
+      "sha256": "a11b80904d74f86ed36b103952bcfecbebe1e3e75d0923be368aebbc5e233163"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_nrfb/list/v1.0.0/387606643929649152/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_nrfb/visitor-form/v1.0.0/387606647641608192/page.css",
+      "sizeBytes": 16034,
+      "sha256": "cb0ec12f8815b52b08972e35bc17538303c40f6297abb929df8094fd3494a24e"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_nrfb/visitor-form/v1.0.0/387606647641608192/page.js",
+      "sizeBytes": 37722,
+      "sha256": "770c321d796c1234ea428f02fde45b268dd3ed94754c61718c7c9c3a69b4e8d3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_nrfb/visitor-form/v1.0.0/387606647641608192/remoteEntry.js",
+      "sizeBytes": 296,
+      "sha256": "bebbf80664e0e22773d9abc57ef09da85e461fabcadb32e6a472903526add708"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_nrfb/visitor-list/v1.0.0/387606646643363840/page.css",
+      "sizeBytes": 7136,
+      "sha256": "17e73d0670b653ff5072cf19c13fd5fb25ba14bb626f86826614dcaca81c3e3f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_nrfb/visitor-list/v1.0.0/387606646643363840/page.js",
+      "sizeBytes": 34672,
+      "sha256": "d852cd1a968ea94cab856a761a493eac15778c1098652b465cdca460d5e9034f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_nrfb/visitor-list/v1.0.0/387606646643363840/remoteEntry.js",
+      "sizeBytes": 296,
+      "sha256": "ae42f1c8b60209ad438bec5fd4b7cb424a159b01c51235130f994c908ec5ab8c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/form/v1.0.0/387760064053776385/page.css",
+      "sizeBytes": 17682,
+      "sha256": "3b32d375a4d7193fe3fb6de4fa25a831afee051105ebcfcfbe7111721b764efb"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/form/v1.0.0/387760064053776385/page.js",
+      "sizeBytes": 23882,
+      "sha256": "e9033faf4368ebeae89511a89050c527bcd8fc90b648383667455a7897fa8977"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/form/v1.0.0/387760064053776385/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdckjd/v1.0.0/387779127958179840/page.css",
+      "sizeBytes": 12497,
+      "sha256": "ecd3addbd25bc707edc33ccd2bd782c31f0ccb4789c0a3aedfdb423e4a0e300d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdckjd/v1.0.0/387779127958179840/page.js",
+      "sizeBytes": 46737,
+      "sha256": "d1fb18d237ace5d8d3f903815405b9eb9693c4541e9c03d1d81a22a2308a23a5"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdckjd/v1.0.0/387779127958179840/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "f287afb3918ac31665fdabf9223d11e8c8bfba31247aa658cc74b7a1d830becd"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdckjd/v1.0.1/387779570281091072/page.css",
+      "sizeBytes": 12497,
+      "sha256": "c526a5c9920137b3bc21884c864afa0d1bd069ff29e030e56ae50284b433b5c8"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdckjd/v1.0.1/387779570281091072/page.js",
+      "sizeBytes": 47176,
+      "sha256": "358a01a5090e8d2fcaa9881c8539ef6b41f941158bd51363e7599ae80aa11cc2"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdckjd/v1.0.1/387779570281091072/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "b61c688ee9a8c08c632352447ee159249288de409fb7b9b6eab809e013b5b211"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdckjd/v1.0.2/387779970581270528/page.css",
+      "sizeBytes": 12583,
+      "sha256": "0b18c181cd6ce23696ea43fc85f62099e49bb28413d07fbe8f1e73ad22454d1d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdckjd/v1.0.2/387779970581270528/page.js",
+      "sizeBytes": 47176,
+      "sha256": "885d2b52ea7cae0513c7451c85195a9daf32f6bb83a978da2d8c4e1cf6479ea4"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdckjd/v1.0.2/387779970581270528/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "9abe65a16b6c429592e5b96ab60a6f0f8ac6a922c1d866de3b53c4b40157045e"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdckjd/v1.0.3/387780258063060992/page.css",
+      "sizeBytes": 12664,
+      "sha256": "51b136537f6f285ea8348d666a366d73ef241275074a8484c85661c3a16c9bc5"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdckjd/v1.0.3/387780258063060992/page.js",
+      "sizeBytes": 47176,
+      "sha256": "e18d184c98b6a1d6f161c5ec5838c6339f35dc8c79295938f89790491d9f3010"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdckjd/v1.0.3/387780258063060992/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "07a588e6391c5b8b662801ea55b3d96fb2388a4b635fe1e5c4aba8ada14de922"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdckjd/v1.0.4/387780687215857664/page.css",
+      "sizeBytes": 12718,
+      "sha256": "2b01976d2f27b0687981c380135a1acaedf79a0b69ffa25822d94144682b1900"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdckjd/v1.0.4/387780687215857664/page.js",
+      "sizeBytes": 47176,
+      "sha256": "5c4d098b70e23850df6eb9f82a32034558745657dfe40e231d712ffc6f6871b3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdckjd/v1.0.4/387780687215857664/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "c1d00b6d4b2b831e5439a3862fa9f380fdbafb42f3e3c0545e850a89884718df"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdcksq/v1.0.0/387775296574722048/page.css",
+      "sizeBytes": 16432,
+      "sha256": "91f9f39f34c323c4322698d0a5e024a2aa1e13abe2ee0a8c6614c4533ca07f0d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdcksq/v1.0.0/387775296574722048/page.js",
+      "sizeBytes": 67698,
+      "sha256": "6f0cf2bdadbf35b2fc9de867915c2de2e4062372e72323c03fa131be4f63cff8"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdcksq/v1.0.0/387775296574722048/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "26aa36d5655d40f421c19910d364ebf889d611bb1173c9d79be3ee344585f5e8"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdcksq/v1.0.1/387775744153096192/page.css",
+      "sizeBytes": 16820,
+      "sha256": "6ba326eb2e50579b03ae65110ea8f87ffb39c8703413ad7f979836d09297dc0b"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdcksq/v1.0.1/387775744153096192/page.js",
+      "sizeBytes": 67698,
+      "sha256": "5cd83fb18ad79ce5c4127717175c855de80e808109c17e46f724ab1c85b4671e"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdcksq/v1.0.1/387775744153096192/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "16c4101196cd06c392f7f38f4ce84672a4109e1aa3fc8a06a67723242e2a8a17"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdcksq/v1.0.2/387775896016261120/page.css",
+      "sizeBytes": 16820,
+      "sha256": "2550e96f3aa6c235477192eed1f896c6b1783f3e35015059d2dd97f09b9d31ee"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdcksq/v1.0.2/387775896016261120/page.js",
+      "sizeBytes": 67958,
+      "sha256": "0ad1a6f4e1550ba9d1eaaf2d5dfd5fb61d4f45871f4bbbfe1dc92d5dee0b72a0"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdcksq/v1.0.2/387775896016261120/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "5cbf0a6967f6819195252f5ea0aa5d0bb6f5e2ada1f410cfe5158a3d854518a3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdcksq/v1.0.3/387776318151987200/page.css",
+      "sizeBytes": 16878,
+      "sha256": "d17e7f503053a01eb4b26439b3b6fbd482c2a1eaf711aae0e301bee069ebb1cb"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdcksq/v1.0.3/387776318151987200/page.js",
+      "sizeBytes": 69570,
+      "sha256": "0ebd6d1627501521dd289373e5a76292123c4ed634f33a0aef158a6dfe3ce2cb"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/kh-wdcksq/v1.0.3/387776318151987200/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "de023ba78bce2d91ce1fbddcdbefe4d47662f5203b2e37176683c65246e16c01"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/list/v1.0.0/387760063470768128/page.css",
+      "sizeBytes": 3725,
+      "sha256": "836c84aa9825b380022b97d8a6a9776746b97a71af0a57d09113cb9254a922dd"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/list/v1.0.0/387760063470768128/page.js",
+      "sizeBytes": 57502,
+      "sha256": "cc7a997be4dbb938c8fbef950e06b1f0854eee2490149e0dd3b94b0fc1a61974"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_apply_ympjdf/list/v1.0.0/387760063470768128/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_item_ympjdf/form/v1.0.0/387726302704177152/page.css",
+      "sizeBytes": 17682,
+      "sha256": "aadf62b40af6e8c51707a92076d0c9b8329bbd810716d8a7c759a2ae31171749"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_item_ympjdf/form/v1.0.0/387726302704177152/page.js",
+      "sizeBytes": 24479,
+      "sha256": "779592b5fcff3d2870693fc2b7867705f707f066abfa9e4a51426c9998600dcb"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_item_ympjdf/form/v1.0.0/387726302704177152/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_item_ympjdf/list/v1.0.0/387726302297329664/page.css",
+      "sizeBytes": 3725,
+      "sha256": "247a48149c7ad11af3f0750d43bb2edbb1ffbf18c52e4948af5baad1471835b4"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_item_ympjdf/list/v1.0.0/387726302297329664/page.js",
+      "sizeBytes": 47825,
+      "sha256": "7ecaefc8ca886439a5ec0dbb9d928a8ec0a993cccbb6e28248163d5f965842e5"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_item_ympjdf/list/v1.0.0/387726302297329664/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-boci-cz/v1.0.0/387744447540105216/page.css",
+      "sizeBytes": 15427,
+      "sha256": "8f43bd7f703b99beb03d8734dcff8e6fc36f358709bf42b421669e6c81655f8e"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-boci-cz/v1.0.0/387744447540105216/page.js",
+      "sizeBytes": 68199,
+      "sha256": "1f526803cae1f29ddb73c26c45269b28ed2d828041dab7d28d13ba567bcc3c15"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-boci-cz/v1.0.0/387744447540105216/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "1f4a697d9debbfd5e24556a620869dbb7537f6b9f8e0efc27988dada370284af"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-boci-cz/v1.0.1/387744610333626368/page.css",
+      "sizeBytes": 15427,
+      "sha256": "fe4e3bb1d1a208f828338742bc2c450792d52d697082261185d06499b5b322b7"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-boci-cz/v1.0.1/387744610333626368/page.js",
+      "sizeBytes": 68284,
+      "sha256": "94f53dbb4c693da3f72e205f5efa73c5120cedb9f8324d1a3f551e982f78346f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-boci-cz/v1.0.1/387744610333626368/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "0ed19d46f6db43a05cec18c020c2e640439b441b40eed89a6f28dd69752d1a01"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-boci-cz/v1.0.2/387745080913563648/page.css",
+      "sizeBytes": 15427,
+      "sha256": "bce696626b49dd23d75207e1ac62a5679813fda09896453b8eec4d5bcf75e801"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-boci-cz/v1.0.2/387745080913563648/page.js",
+      "sizeBytes": 162878,
+      "sha256": "d8ff078270416ca0bd63143a7aab1cc911fe5673612844d71726229945045cbb"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-boci-cz/v1.0.2/387745080913563648/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "7cf2600b6532592429ab4cc1e1e9ef60d76c82b504785df71067d26695ff7e0e"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-boci-cz/v1.0.3/387745986182778880/page.css",
+      "sizeBytes": 15442,
+      "sha256": "577c36ee186173e3ad32902666d8ecd0839f84b613e6fb41dfddd6ab1a2aaa9c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-boci-cz/v1.0.3/387745986182778880/page.js",
+      "sizeBytes": 163228,
+      "sha256": "87c829ab254733062bf6a1af39a456a18a4514f25e2037b6d7573022b0321b88"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-boci-cz/v1.0.3/387745986182778880/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "4283e496b545f404db1a7441be9fa26fbde83d48d6527884fdc526bdb25755c7"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-boci-cz/v1.0.4/387746595669676032/page.css",
+      "sizeBytes": 15442,
+      "sha256": "1e8c224159e98fc4f3fe0f4556975db0d96b01a19b205ce571c9a7ad7d046d72"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-boci-cz/v1.0.4/387746595669676032/page.js",
+      "sizeBytes": 163455,
+      "sha256": "af1250e2249e0fa075c07d0263d3b6fa8145d8f96d71a3b2bc29019b56da8c86"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-boci-cz/v1.0.4/387746595669676032/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "a57321b8e417bdca34947e8d0b7fff2e495da268f1ebb7833c97ffb61a28bbc5"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-boci-cz/v1.0.5/387746667736207360/page.css",
+      "sizeBytes": 15442,
+      "sha256": "6f9cb958f2628fcc0fb128cfe531f13a9d489c2a7f164a5147a84617a22aeead"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-boci-cz/v1.0.5/387746667736207360/page.js",
+      "sizeBytes": 163541,
+      "sha256": "5a415606ce6061029ad87b20b4a80fd8dcad2764e4425ab60fcb8726a37165ac"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-boci-cz/v1.0.5/387746667736207360/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "9dfa0b4fe010b8a382116b5e861d2689457a300cd607c2aa3fc15ddc62bd6caf"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-sx-kb/v1.0.0/387740323834630144/page.css",
+      "sizeBytes": 12998,
+      "sha256": "16e983eabaa2533f6bd85943ce6f25b16ac8e16ba32a264ca78c6cc68eb399cf"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-sx-kb/v1.0.0/387740323834630144/page.js",
+      "sizeBytes": 70708,
+      "sha256": "71330e6a760e8a41890196b3287bcf7e20652ee01793791fc8fc90e8d635393b"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-sx-kb/v1.0.0/387740323834630144/remoteEntry.js",
+      "sizeBytes": 292,
+      "sha256": "a0daa75a3ac419b918b02ec88d80f4acc0764f1de58b1f98dc315cef599de0b4"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-sx-kb/v1.0.1/387740701749809152/page.css",
+      "sizeBytes": 12998,
+      "sha256": "393d7d79664279853df4ad24b2755d6404e90c2dabfbd4960764b60fd4c841c9"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-sx-kb/v1.0.1/387740701749809152/page.js",
+      "sizeBytes": 70763,
+      "sha256": "2e0c4c20e60a7c5084e0c6a51ee2578dfa47ff75abe668e1d3a595a158e76522"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-sx-kb/v1.0.1/387740701749809152/remoteEntry.js",
+      "sizeBytes": 292,
+      "sha256": "47bae83baf04d988fff5d65073ceb896bc42e47594185b5dc42d65ff89ebb23c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-sx-kb/v1.0.2/387740969736474624/page.css",
+      "sizeBytes": 12998,
+      "sha256": "8da82566fe950dc3bcadb0ac08e83e0aba1318d4453f40566ea648d93ba5ab7c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-sx-kb/v1.0.2/387740969736474624/page.js",
+      "sizeBytes": 70729,
+      "sha256": "f2b2abc86b11091771efe3decea7714e96ffb28f4d73000077abffdfe7848fda"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-sx-kb/v1.0.2/387740969736474624/remoteEntry.js",
+      "sizeBytes": 292,
+      "sha256": "94ec21ed0cc3e339f1ca2e6ed7541b4255719f0fe612db34c5c3ba78a66bf464"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-sx-kb/v1.0.3/387741130156019712/page.css",
+      "sizeBytes": 12998,
+      "sha256": "70f4879d4412dd46c776a4c23700f73eade8be8d3b3619a5782675c1a689106f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-sx-kb/v1.0.3/387741130156019712/page.js",
+      "sizeBytes": 70894,
+      "sha256": "bcaae38a3a264b2f8b679dd8b2d459c5c3dc487c1d1ea77b07b0e3d2b7d74b30"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-sx-kb/v1.0.3/387741130156019712/remoteEntry.js",
+      "sizeBytes": 292,
+      "sha256": "176d0dcb6db7d8b85d7b6e9984eb5346f3068982a70c9ac293bf3571d7e3da75"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-sx-kb/v1.0.4/387741304383213568/page.css",
+      "sizeBytes": 12998,
+      "sha256": "a8cab3ce8d9251da3b1fed88ce8b8c81047d2ad77f3dec5b2ada471be357209f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-sx-kb/v1.0.4/387741304383213568/page.js",
+      "sizeBytes": 70894,
+      "sha256": "90b4ff0386d275363552d8bc5d1c93f993e158c9b90fd170ac0ae26bac18f804"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-sx-kb/v1.0.4/387741304383213568/remoteEntry.js",
+      "sizeBytes": 292,
+      "sha256": "21da3f0cba66096f280d331e4f5e32c6c48e67f3007569bacd863fed0dfa862f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-sx-kb/v1.0.5/387741427603476480/page.css",
+      "sizeBytes": 13056,
+      "sha256": "acbd881c467106d971e8e7de05fa8363e8f1938be86da1847e1ce15cbe73e836"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-sx-kb/v1.0.5/387741427603476480/page.js",
+      "sizeBytes": 70894,
+      "sha256": "3a347d6fbb81c2d0dcc515fe4a3a7337e5ae43848a1517398b99fbf9b64ad31e"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/ck-sx-kb/v1.0.5/387741427603476480/remoteEntry.js",
+      "sizeBytes": 292,
+      "sha256": "eb15ab8e34675f4f21ba94b9fd2fe09e043048ef66f91c11068f4f9718ce9a57"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/form/v1.0.0/387726285868240896/page.css",
+      "sizeBytes": 17682,
+      "sha256": "d5fd7761c1bc605b15d72e83b5fe5877bd2d7c236caf340450e032a8960d9552"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/form/v1.0.0/387726285868240896/page.js",
+      "sizeBytes": 28693,
+      "sha256": "b7cbb86a76c0ecddb0a4a4bc8173c8f3e9c63db8ec119d92caa6749ed4e1a556"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/form/v1.0.0/387726285868240896/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/list/v1.0.0/387726285465587712/page.css",
+      "sizeBytes": 3725,
+      "sha256": "25c9b680eaf093d32e01fc4489a52f7026121a64effd838b5894208b8ae5c754"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/list/v1.0.0/387726285465587712/page.js",
+      "sizeBytes": 49570,
+      "sha256": "c873a5401d3efa6b0cc0b0455352a5b70fbc232509e6c16872d4ff9848f6ae07"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/list/v1.0.0/387726285465587712/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/workbench_387726358291288064/v1.0.0/387726358698135552/page.css",
+      "sizeBytes": 10545,
+      "sha256": "2486f8e40846173d09f88c6f570a37c82e4205d9b86b182ca8c46842836e5643"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/workbench_387726358291288064/v1.0.0/387726358698135552/page.js",
+      "sizeBytes": 118059,
+      "sha256": "79a0d25d5b4d257c20261b73ba0a6990a89b16f674af593e58b9d51bccd137cd"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/workbench_387726358291288064/v1.0.0/387726358698135552/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "d4bfbd7a0a8e778711ecd4805de6eafdcdcf7b005373bd514ba4c63e2e907edc"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/wp_387726361697062912/v1.0.0/387726362057773056/page.css",
+      "sizeBytes": 6750,
+      "sha256": "77692cd2bb37591e37a04f1e241f088eee773289eaaaf7007332a9172d8a2670"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/wp_387726361697062912/v1.0.0/387726362057773056/page.js",
+      "sizeBytes": 62198,
+      "sha256": "b0db1bc874a3379d21f9132d384ab20ad3b4efe9d285021c8706707de0df41fe"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_outbound_order_ympjdf/wp_387726361697062912/v1.0.0/387726362057773056/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "6e4fc1a57fa41dcfa32633fe74c4943b0fd4713e25d9506ff6cb2662a571ae88"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/form/v1.0.0/387647891960893440/page.css",
+      "sizeBytes": 17682,
+      "sha256": "c2ebc4ba68cab132af1fed5e2b10de7e7504ed47165efa6737203a0bd5aae3a2"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/form/v1.0.0/387647891960893440/page.js",
+      "sizeBytes": 25025,
+      "sha256": "b1178a07869b9d239386da98339576dd8e206c17e6765f2a91c05478fda7aede"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/form/v1.0.0/387647891960893440/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/jc-jicheng/v1.0.0/387662548322881536/page.css",
+      "sizeBytes": 14783,
+      "sha256": "8fa708eee8b1aaf7c66df507d6f3cb0a9cd87a4176cbabca4167dadd7bacc81c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/jc-jicheng/v1.0.0/387662548322881536/page.js",
+      "sizeBytes": 77177,
+      "sha256": "bfe4a93028baac69e8b700bd380144ab38485bef978923694642ec7804be2618"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/jc-jicheng/v1.0.0/387662548322881536/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "b1e1a53cc2fac5cb96a9d4f7c58d4a945981d0c2b7052a8f107dd8a8635a8961"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/jc-jicheng/v1.0.1/387662856579059712/page.css",
+      "sizeBytes": 14940,
+      "sha256": "22fc4bb13e166a34f7809860843c3761eb097fd84015a3b25db2e89260970da3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/jc-jicheng/v1.0.1/387662856579059712/page.js",
+      "sizeBytes": 79332,
+      "sha256": "b4210da310ed5a2d6c04a8279aa2662ac5d8308cb4be95e700763b9365943999"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/jc-jicheng/v1.0.1/387662856579059712/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "52252f51704028573f6c8d488c45a2cd67d051a3f35c4dea81383dbc88d8b887"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/jc-kczl-kb/v1.0.0/387652545889308672/page.css",
+      "sizeBytes": 9199,
+      "sha256": "79b622f687a8fc2105848c91fb00c012815b42609f1c7f617a9e00df2d529140"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/jc-kczl-kb/v1.0.0/387652545889308672/page.js",
+      "sizeBytes": 62509,
+      "sha256": "04571eb46a161a79d4208d8ad869a78cb472c9780b59fc2755ca8513a491dc45"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/jc-kczl-kb/v1.0.0/387652545889308672/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "91e65a54e3f783d555977ef5e49700e8935446672d59cf21e2a13c4a231f0e80"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/jc-kczl-kb/v1.0.1/387653049889460224/page.css",
+      "sizeBytes": 9199,
+      "sha256": "18897ce78b280f7d35db51118f1d3e0f4acd939c6667ee04622d5c890efa0dc9"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/jc-kczl-kb/v1.0.1/387653049889460224/page.js",
+      "sizeBytes": 63029,
+      "sha256": "d92678ac5efcbcb2e1b57c646cb5d73a24e90a9e5803b161a8bf7ea896e9fb18"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/jc-kczl-kb/v1.0.1/387653049889460224/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "2773388defcf87b807570be09619086dedd1e4b3b2b2f7cdb929d8212f6f1988"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/jc-kczl-kb/v1.0.2/387653278541942784/page.css",
+      "sizeBytes": 9199,
+      "sha256": "29541059edac6913f3711386f6fc5814328a11b74099564c078771e37f0b6242"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/jc-kczl-kb/v1.0.2/387653278541942784/page.js",
+      "sizeBytes": 63206,
+      "sha256": "bfb27016bb2235a4f1f45d16bee3ce11268a1b14b0fb06fea0d271642106bcd8"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/jc-kczl-kb/v1.0.2/387653278541942784/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "8958e0241fa1810b9ac0c5ee1cd9e84bddb255488a2a4dedc87d9a80658557b7"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/jc-kczl-kb/v1.0.3/387653647305150464/page.css",
+      "sizeBytes": 9199,
+      "sha256": "b8d3164140a9ed0265d3f14c349ec7227704432d64f70e95d714163dac481afb"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/jc-kczl-kb/v1.0.3/387653647305150464/page.js",
+      "sizeBytes": 63270,
+      "sha256": "008e4079918fb6a7eea7badd9b92070f32668f3ed2d2a1642320a4c96d9ff663"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/jc-kczl-kb/v1.0.3/387653647305150464/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "8e257883a902fee648977b582ab3e072f6dfcd261b286b4ee1fe1cbd578a46c6"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/jc-kczl-kb/v1.0.4/387653804121788416/page.css",
+      "sizeBytes": 9199,
+      "sha256": "3d858bd5a7222f5ab64c6d93ce97fd6cac8d84ee0520d6fdb4719b91c8229b06"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/jc-kczl-kb/v1.0.4/387653804121788416/page.js",
+      "sizeBytes": 62938,
+      "sha256": "314657c6ba29778239e6952bec61c576f823a60d7acc15b7c66ba9ef5e60a443"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/jc-kczl-kb/v1.0.4/387653804121788416/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "1cf3fcccc1a7b301f4a84c52ba3d0519e25bcebd52235160d6949e7ef038ee6a"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/list/v1.0.0/387647890924900352/page.css",
+      "sizeBytes": 3725,
+      "sha256": "4b659de09154dc9281630eb8d3904a0d4f40c0cfaa71d53bb352b909965e5b73"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/list/v1.0.0/387647890924900352/page.js",
+      "sizeBytes": 57593,
+      "sha256": "14a320e3442eb0da4afc85d56d1c877fc15586b4f98f1011f4c28a6c16259701"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/list/v1.0.0/387647890924900352/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/workbench_387647939645935616/v1.0.0/387647940363161600/page.css",
+      "sizeBytes": 10545,
+      "sha256": "190d4bcf173481fce866b13d2793374bd8cb969cf1bf236c867385e13672caad"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/workbench_387647939645935616/v1.0.0/387647940363161600/page.js",
+      "sizeBytes": 144993,
+      "sha256": "3cb1ce92e68c7abe0d2d6311799b1771ad919c9f0e4daf5bfad948ba9ee27ac4"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/workbench_387647939645935616/v1.0.0/387647940363161600/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "ae3e759e85587ec9024706f39582a27f61a8b3e895bb2883ad6f297353864a9f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/wp_387647943244648448/v1.0.0/387647943840239616/page.css",
+      "sizeBytes": 6750,
+      "sha256": "93dc6f33d8edd34923431e9ed40fce57f59adb7f0514b10750a2b18ec288880d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/wp_387647943244648448/v1.0.0/387647943840239616/page.js",
+      "sizeBytes": 63298,
+      "sha256": "1dbe1d008d45c472c8798e11ff96488e3a7f7b4fe3ee43bdcc192519f93419d4"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_owner_customer_ympjdf/wp_387647943244648448/v1.0.0/387647943840239616/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "29be7c1680b20ce8fc90ef69cd3f82314bf7520bf3078e5d3918568199ed53b5"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_receipt_check_ympjdf/form/v1.0.0/387673827397734400/page.css",
+      "sizeBytes": 17682,
+      "sha256": "a6a2e1d9f6f6d5891186686df1c340da196ed977eaeb9757d83476aecac09d14"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_receipt_check_ympjdf/form/v1.0.0/387673827397734400/page.js",
+      "sizeBytes": 29378,
+      "sha256": "0d1c2fa5eb8a35d17d358841ee69c4096fce6c9602658a0e4c555785e3191f53"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_receipt_check_ympjdf/form/v1.0.0/387673827397734400/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_receipt_check_ympjdf/kh-wdshjl/v1.0.0/387678681289592832/page.css",
+      "sizeBytes": 13657,
+      "sha256": "5758f527736fb689320699f8c7d15450a27975f936419efe270965b350add4a9"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_receipt_check_ympjdf/kh-wdshjl/v1.0.0/387678681289592832/page.js",
+      "sizeBytes": 63258,
+      "sha256": "c96014d5b4702f71fc1238ef00231f9c9186641f23b1db7feebb8449069dbe85"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_receipt_check_ympjdf/kh-wdshjl/v1.0.0/387678681289592832/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "bb5d1fcf45df8bd8fc4253d6b0f29fb8cacf92616973301ec27f1500f5500784"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_receipt_check_ympjdf/kh-wdshjl/v1.0.1/387679517302460416/page.css",
+      "sizeBytes": 13657,
+      "sha256": "211e1e75700d32c8b70692ea6467669e166a5b24f5fcd2c88ba66e7e13e40a3b"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_receipt_check_ympjdf/kh-wdshjl/v1.0.1/387679517302460416/page.js",
+      "sizeBytes": 63254,
+      "sha256": "a66dbffb199b383bcbe2045161425445344a84aee6667ba8a38d1944d08bd47b"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_receipt_check_ympjdf/kh-wdshjl/v1.0.1/387679517302460416/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "a0ac7fcc3d4b2509ea7d247390e480e7d4a92a251605505f4850b1b2453a5c93"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_receipt_check_ympjdf/kh-wdshjl/v1.0.2/387679974875860992/page.css",
+      "sizeBytes": 13657,
+      "sha256": "9a5d94d0790a415b3cb93ff461436fc9fe3b90f87fbd0d842bd6a3c24131110f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_receipt_check_ympjdf/kh-wdshjl/v1.0.2/387679974875860992/page.js",
+      "sizeBytes": 63355,
+      "sha256": "ae62f5fdc70e2db643a24ea334434a316805639a21544534fdc7405c46caaf8e"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_receipt_check_ympjdf/kh-wdshjl/v1.0.2/387679974875860992/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "ce9fc504a7a241bfafe83be29d0bded9b33b34c1e94b083bbe1b3b36a30d25e8"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_receipt_check_ympjdf/list/v1.0.0/387673827020247040/page.css",
+      "sizeBytes": 3725,
+      "sha256": "88a255915213985977dbb03317b57472d02059692d8bac4f5ca3ed3ac5db349f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_receipt_check_ympjdf/list/v1.0.0/387673827020247040/page.js",
+      "sizeBytes": 60762,
+      "sha256": "b2a2ccf049e6513dced0af15a74fce3b153f477f1486ffd90b5e10af589ca6b1"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_receipt_check_ympjdf/list/v1.0.0/387673827020247040/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_requisition_apply_ympjdf/form/v1.0.0/387760092117864449/page.css",
+      "sizeBytes": 17682,
+      "sha256": "e75c0cb69d5c727f2f1623ea43305cd80dc472c5ab8a066f100ec52a40900f15"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_requisition_apply_ympjdf/form/v1.0.0/387760092117864449/page.js",
+      "sizeBytes": 22885,
+      "sha256": "172196e1b2b7adcaa6e57bfbbea91ecdad4635457e68510913897c10acec5442"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_requisition_apply_ympjdf/form/v1.0.0/387760092117864449/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_requisition_apply_ympjdf/kh-wdyhsq/v1.0.0/387786384460615680/page.css",
+      "sizeBytes": 16696,
+      "sha256": "250d08e8bea97ff843291a1e2c07a2aab8295d4311f402ec6bc5e77187fc6a12"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_requisition_apply_ympjdf/kh-wdyhsq/v1.0.0/387786384460615680/page.js",
+      "sizeBytes": 63748,
+      "sha256": "c06b6a8275aad4ef260604374b974679862df936e7302b68d818de92eaf28b3e"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_requisition_apply_ympjdf/kh-wdyhsq/v1.0.0/387786384460615680/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "42f00a56c5af5ac00e02a1e82ac4b4a5b28c5b7daf5a3ed16ce553f00bd6da15"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_requisition_apply_ympjdf/kh-wdyhsq/v1.0.1/387787233744261120/page.css",
+      "sizeBytes": 16719,
+      "sha256": "ed699b9ec2bd441925bf33eabda04bfb77ede52ca02c011c97fc1370ac0f3361"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_requisition_apply_ympjdf/kh-wdyhsq/v1.0.1/387787233744261120/page.js",
+      "sizeBytes": 64227,
+      "sha256": "e22369d3c7a334d7143b1816ddc13b43f78f2ffb5a5ae172b422ea4c837e2dfd"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_requisition_apply_ympjdf/kh-wdyhsq/v1.0.1/387787233744261120/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "4186d99dc0d57a66052b97d540ece0b29e2129e4a0df071fe10024a6d6efdddd"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_requisition_apply_ympjdf/list/v1.0.0/387760091711016960/page.css",
+      "sizeBytes": 3725,
+      "sha256": "4b793f12b60e016e79001c5815f9b155c58582350f0f488a636a058c8d13c19a"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_requisition_apply_ympjdf/list/v1.0.0/387760091711016960/page.js",
+      "sizeBytes": 54568,
+      "sha256": "0e3def00592d945c8eb8c54a2c032869f78cf538bafb7037868ea8f659d8cc7e"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_requisition_apply_ympjdf/list/v1.0.0/387760091711016960/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_sign_record_ympjdf/form/v1.0.0/387726338045382656/page.css",
+      "sizeBytes": 17682,
+      "sha256": "9348d48e93405c705cc153e1da986f19ee5501a0dc50e5048cc07a52c80ed981"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_sign_record_ympjdf/form/v1.0.0/387726338045382656/page.js",
+      "sizeBytes": 24813,
+      "sha256": "e8c3576b1de1ffdbbe99dbcb0db197f3c0379cf3d5bc4ebedac8bc6dfbd5a961"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_sign_record_ympjdf/form/v1.0.0/387726338045382656/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_sign_record_ympjdf/kh-wdqsjl/v1.0.0/387735033294753792/page.css",
+      "sizeBytes": 13263,
+      "sha256": "ecd80528507bc70a22bbde70950b99ede9c97e86f4eb8d237adba58ac15a9cc0"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_sign_record_ympjdf/kh-wdqsjl/v1.0.0/387735033294753792/page.js",
+      "sizeBytes": 50815,
+      "sha256": "387d6db7d3e3d14eeed759e1b653da8aafce176ba95ccefa411cbe9a9e4167fe"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_sign_record_ympjdf/kh-wdqsjl/v1.0.0/387735033294753792/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "a50f1b00a812df32b168168cac08751cf1ebf1eac6ff2eabc924c9d95bcacedb"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_sign_record_ympjdf/kh-wdqsjl/v1.0.1/387735819370237952/page.css",
+      "sizeBytes": 14331,
+      "sha256": "5da0139a067e2368b8524425e0509f7042561d8beb3bcb5d10284ec3ab769967"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_sign_record_ympjdf/kh-wdqsjl/v1.0.1/387735819370237952/page.js",
+      "sizeBytes": 51916,
+      "sha256": "e10cf2d5871c5e1099e123f6c3674f1a629d0cfb5ac118e3a38020ead679bfc5"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_sign_record_ympjdf/kh-wdqsjl/v1.0.1/387735819370237952/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "5c64eaeb40eef05af32f1aff22263feccfcf161ac1a273644d74e9bc50c9af4c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_sign_record_ympjdf/kh-wdqsjl/v1.0.2/387736020529057792/page.css",
+      "sizeBytes": 14844,
+      "sha256": "cf99d23ae80a985484f4eba070fceb0e95fdc647bb00572ce492013fdb978ccd"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_sign_record_ympjdf/kh-wdqsjl/v1.0.2/387736020529057792/page.js",
+      "sizeBytes": 52673,
+      "sha256": "7cf10f43fb1c02b79c0d78a574ba3c0e1ef88399ee769060b38614e4c6e057af"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_sign_record_ympjdf/kh-wdqsjl/v1.0.2/387736020529057792/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "00315282d9c25e8f55c3b613972304070160e49f135c9aafcf32cf651ec7b23a"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_sign_record_ympjdf/list/v1.0.0/387726337760169984/page.css",
+      "sizeBytes": 2106,
+      "sha256": "4a48830012b20611f57a9920ae095c00a9ac3d5f054b2a56b7f760913f7a1ed9"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_sign_record_ympjdf/list/v1.0.0/387726337760169984/page.js",
+      "sizeBytes": 32931,
+      "sha256": "8e79fb552ba4d4f9eea7325f27ea7e29c78ce7ca7133d16c4bb353df3898e6a5"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_sign_record_ympjdf/list/v1.0.0/387726337760169984/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_flow_ympjdf/form/v1.0.0/387698406811897856/page.css",
+      "sizeBytes": 17682,
+      "sha256": "36162aeeb70b0e910508875d6097b25f567106d0d31952919cc76e0d43f9a7ca"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_flow_ympjdf/form/v1.0.0/387698406811897856/page.js",
+      "sizeBytes": 25113,
+      "sha256": "af84446c791445dc413c8664e18b3d75d8a35470b642edbd86a242c25f457238"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_flow_ympjdf/form/v1.0.0/387698406811897856/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_flow_ympjdf/list/v1.0.0/387698406266638336/page.css",
+      "sizeBytes": 3725,
+      "sha256": "7f1a485e70411d9e50532e5ef4dacfbc71920473c2f962555d8ff92cce03159c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_flow_ympjdf/list/v1.0.0/387698406266638336/page.js",
+      "sizeBytes": 47124,
+      "sha256": "b019664cdbd365014edeca5e0075741b116e0eea7dfe54dad5f6c9eb35f472cc"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_flow_ympjdf/list/v1.0.0/387698406266638336/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/form/v1.0.0/387698396116422656/page.css",
+      "sizeBytes": 17682,
+      "sha256": "a9b52e72208793614d26b71b7fee0cf339e53cdc001d014e39514c8c95e409b6"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/form/v1.0.0/387698396116422656/page.js",
+      "sizeBytes": 30793,
+      "sha256": "5cef9742c99320460b2ad382c94071b18105c54f49db99b57708511d1645137c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/form/v1.0.0/387698396116422656/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/kn-jicheng/v1.0.0/387712703478763520/page.css",
+      "sizeBytes": 11092,
+      "sha256": "9fecae3ce25292f7eedbbb6316ef7293f19a2febffbe45a7643e15b27f5127a4"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/kn-jicheng/v1.0.0/387712703478763520/page.js",
+      "sizeBytes": 73332,
+      "sha256": "4d1d525126b47d6c5c9161d7a069cff42d98c1ed8e830ce16cdbc9ca1b54c9f2"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/kn-jicheng/v1.0.0/387712703478763520/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "234aa0c3410e1e70e5ac001d8f8728ceefdd186192cc44b41634d325dce2d265"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/kn-jicheng/v1.0.1/387714012445544448/page.css",
+      "sizeBytes": 11092,
+      "sha256": "93a28410d451a358790f8055ddb815df886cda776bf6eff004487f5974ca34d7"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/kn-jicheng/v1.0.1/387714012445544448/page.js",
+      "sizeBytes": 73377,
+      "sha256": "8f1338130b352877c760058753ec8f87b59c5503a105106e964d61f0d63fc64d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/kn-jicheng/v1.0.1/387714012445544448/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "3b993b18a874c18609d3b62729ecfaea819e3d6bc99da8330241dc9e7c0f2ffa"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/kn-jicheng/v1.0.2/387714288934064128/page.css",
+      "sizeBytes": 11187,
+      "sha256": "9537294db4eb832ce1dc55ebb8bff3e78eb8df0aaa2da55a11e38ed1d6d8dce0"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/kn-jicheng/v1.0.2/387714288934064128/page.js",
+      "sizeBytes": 73635,
+      "sha256": "8ac4f2283f2dee64592b2fe4e80886cd7b769c93a78af822b950152cddf02501"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/kn-jicheng/v1.0.2/387714288934064128/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "6bd326b23fdf5ab2a707fdb509143fb9418d139c2a633ddbe1a858e724a9f6ce"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/kn-kcjk-kb/v1.0.0/387703234418053120/page.css",
+      "sizeBytes": 10869,
+      "sha256": "af666ae0c0ca0051d74b450d540c90119ac4d7d397f0080170b61a05f0f91a58"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/kn-kcjk-kb/v1.0.0/387703234418053120/page.js",
+      "sizeBytes": 68208,
+      "sha256": "9abf0565591c61b62fa047d6604c72ce69392278123b8bbd74072504de8243aa"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/kn-kcjk-kb/v1.0.0/387703234418053120/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "6797778e2dafc0e948b70934c4c74989e554eb32e363c6557f1deda6d74a2fb6"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/kn-kcjk-kb/v1.0.1/387704016903213056/page.css",
+      "sizeBytes": 10869,
+      "sha256": "7a0a1b5656f997bff8622c084bfd884bbaf3fc3fed0d8e6e83c4ac8af0921d33"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/kn-kcjk-kb/v1.0.1/387704016903213056/page.js",
+      "sizeBytes": 68314,
+      "sha256": "a14c4eb0c41be7e0bed6a21628805c367c0acce2828224bc3c6f0cfe87440d73"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/kn-kcjk-kb/v1.0.1/387704016903213056/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "270e8b6988cbf64f5ccac13a244192af2efb3e7d3f076d54b2f04fc854b4d054"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/kn-kcjk-kb/v1.0.2/387704317517369344/page.css",
+      "sizeBytes": 10869,
+      "sha256": "ecc53770228c6300f2d38860bc41f28669026dfd5dd18233d10315a71a033614"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/kn-kcjk-kb/v1.0.2/387704317517369344/page.js",
+      "sizeBytes": 68344,
+      "sha256": "1a2fed86ad4470b1b68ab50a99f68a5c86f6036461621012fdda68dd15252d29"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/kn-kcjk-kb/v1.0.2/387704317517369344/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "5ca2ca531aa66f3b722931f7ca853e5e7d21c7b08c7fb54159cccfaa198e55d9"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/list/v1.0.0/387698395470499840/page.css",
+      "sizeBytes": 3725,
+      "sha256": "93844ca0e16d528388efa57a6546a9a919f112f4b88e1853aa626f7921fed3c6"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/list/v1.0.0/387698395470499840/page.js",
+      "sizeBytes": 53233,
+      "sha256": "f6aff405e9b9e20eb55bf471af795948ed5836ed8de40449d318c0afbe6a1028"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/list/v1.0.0/387698395470499840/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/workbench_387698474394718208/v1.0.0/387698474818342912/page.css",
+      "sizeBytes": 10545,
+      "sha256": "c04b9084ca231819b94080e9385421daff119a01623b4cc73e215f7d2a2eb685"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/workbench_387698474394718208/v1.0.0/387698474818342912/page.js",
+      "sizeBytes": 149575,
+      "sha256": "e28a1cddc49fcd0d41b910130f6b3808aab5f7d6be366764569cfd480036925f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/workbench_387698474394718208/v1.0.0/387698474818342912/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "243f3a18d945ceee366bc49a04efac38c34e4c6b75ea4a1ccc4abc40014470a8"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/wp_387698477888573440/v1.0.0/387698478274449408/page.css",
+      "sizeBytes": 6750,
+      "sha256": "608957ac195feb0a8903bb145cced6b7f1c3a07715bb8e47a3fc2d81e592ceca"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/wp_387698477888573440/v1.0.0/387698478274449408/page.js",
+      "sizeBytes": 64382,
+      "sha256": "b2e56fd74a70bb23e5ed729c11f034bd00a728010460a310b4083fc8b98de97c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_ledger_ympjdf/wp_387698477888573440/v1.0.0/387698478274449408/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "b5d29307085a8bc4a8cd88f0409275db292fb8d96b104a0fad2f24c505d67865"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_query_log_ympjdf/form/v1.0.0/387760148682248192/page.css",
+      "sizeBytes": 17682,
+      "sha256": "9b0eb08cd4b4db9544aaba6adf8b12f76d39e51f6519173ccdba99e867b1089c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_query_log_ympjdf/form/v1.0.0/387760148682248192/page.js",
+      "sizeBytes": 19259,
+      "sha256": "cb82ee24c650360f67a00a162a1126b9d5ce93e12bc01ad256e37eea9e5b544b"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_query_log_ympjdf/form/v1.0.0/387760148682248192/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_query_log_ympjdf/kh-wdkc/v1.0.0/387783424959713280/page.css",
+      "sizeBytes": 15098,
+      "sha256": "5f454be050c3b642bc442c3d49bd0491070bd544fb3752e308a587f493c91c5f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_query_log_ympjdf/kh-wdkc/v1.0.0/387783424959713280/page.js",
+      "sizeBytes": 52089,
+      "sha256": "ed4d295d8b7e0b9bee2c4a9ccc63619ed37b2ae6ac4afa517a723fbbf0997a6d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_query_log_ympjdf/kh-wdkc/v1.0.0/387783424959713280/remoteEntry.js",
+      "sizeBytes": 291,
+      "sha256": "e9f50a500b156fa9db4b05453aff994046a576921ecb479d0b42732f668db61e"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_query_log_ympjdf/kh-wdkc/v1.0.1/387783801335582720/page.css",
+      "sizeBytes": 15277,
+      "sha256": "c9f89fb088d12b0a13db130b1fd54c91593ef03866c2b91469c721a32b76da99"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_query_log_ympjdf/kh-wdkc/v1.0.1/387783801335582720/page.js",
+      "sizeBytes": 52077,
+      "sha256": "8d31d32a769af62ab394024e9902e9a2b7830e9d47a66c6f844bdae086811f3c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_query_log_ympjdf/kh-wdkc/v1.0.1/387783801335582720/remoteEntry.js",
+      "sizeBytes": 291,
+      "sha256": "fa82f10f021198dec2e2712a1bd94bceb0e31656f20d77ea0457715f1705e1c6"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_query_log_ympjdf/list/v1.0.0/387760148262817792/page.css",
+      "sizeBytes": 2106,
+      "sha256": "5a8647461d633ea131a8ac2e55216f0a20fcd5c3536140bf2637de307dd541ac"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_query_log_ympjdf/list/v1.0.0/387760148262817792/page.js",
+      "sizeBytes": 34073,
+      "sha256": "19f217b534de01da3e84ab258b88023f1295f92a5eaa98b614d7b4199af1ce31"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stock_query_log_ympjdf/list/v1.0.0/387760148262817792/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stocktake_item_ympjdf/form/v1.0.0/387698442991964160/page.css",
+      "sizeBytes": 17682,
+      "sha256": "5ef5c27de85564f5b9f0cc2f2f2479b39680fc37e854327ec5c5ff303e6ecbcd"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stocktake_item_ympjdf/form/v1.0.0/387698442991964160/page.js",
+      "sizeBytes": 25554,
+      "sha256": "b13ff4ca49df832c1956934e7cf5d795a4496a76d9b48bbe5e03a94fb058498d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stocktake_item_ympjdf/form/v1.0.0/387698442991964160/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stocktake_item_ympjdf/list/v1.0.0/387698442601893888/page.css",
+      "sizeBytes": 3725,
+      "sha256": "b53368e6027c3fad19ff73436c521e78907ed00d604b34019e19474d2dd7f953"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stocktake_item_ympjdf/list/v1.0.0/387698442601893888/page.js",
+      "sizeBytes": 58005,
+      "sha256": "03a8517e35be79dbaea254766827b89806627f508669413f7d84689505be3cfc"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stocktake_item_ympjdf/list/v1.0.0/387698442601893888/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stocktake_order_ympjdf/form/v1.0.0/387698430954311680/page.css",
+      "sizeBytes": 17682,
+      "sha256": "d5c1ebc760036a5a48a147d8dd26fbfbc50e0085bc2d31cc7d3c77f0eb3fb2ac"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stocktake_order_ympjdf/form/v1.0.0/387698430954311680/page.js",
+      "sizeBytes": 29769,
+      "sha256": "71dd31f7bdbdfb6718dae177707d0ac6c65b0bb88dbe596f9ab12f55559bf86c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stocktake_order_ympjdf/form/v1.0.0/387698430954311680/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stocktake_order_ympjdf/list/v1.0.0/387698430564241408/page.css",
+      "sizeBytes": 3725,
+      "sha256": "bc586ab86e55f3996f291d68f6c9985470984b2effe6cdd9f6d3325e46c7f4ef"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stocktake_order_ympjdf/list/v1.0.0/387698430564241408/page.js",
+      "sizeBytes": 49789,
+      "sha256": "a823bb87bfd8e8451710f7db362a2fef4db3cb78f8e05f2da1bd5e56ced84c1a"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_stocktake_order_ympjdf/list/v1.0.0/387698430564241408/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/form/v1.0.0/387698419134763008/page.css",
+      "sizeBytes": 17682,
+      "sha256": "3f7c57c44fadb81660827b63ea8b21b4c92159b9d84af535d3cd3f29e836934e"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/form/v1.0.0/387698419134763008/page.js",
+      "sizeBytes": 28142,
+      "sha256": "01a621cc2abfd800f4f52561646381dd64ba1d6f21ab8a40495e584083008b91"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/form/v1.0.0/387698419134763008/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/kn-yiku-cz/v1.0.0/387706740348686336/page.css",
+      "sizeBytes": 13241,
+      "sha256": "725fcf95a10e5806a15a6c414bdf6109802357e61a3c085252d6eb5e5848c23a"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/kn-yiku-cz/v1.0.0/387706740348686336/page.js",
+      "sizeBytes": 81749,
+      "sha256": "ec60d165045971d79591fb2447cd0206c8e2eb888893ec1e855c6407735e944a"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/kn-yiku-cz/v1.0.0/387706740348686336/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "50b22457f32fc9fdfee0e4515edacdbd9a9963e83f6b219c5ded89fc63c16dcb"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/kn-yiku-cz/v1.0.1/387707785271447552/page.css",
+      "sizeBytes": 13346,
+      "sha256": "d02b2efbce7eda1377258837b56b60c69a63fefdf1aa157dd8024339ba1af12d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/kn-yiku-cz/v1.0.1/387707785271447552/page.js",
+      "sizeBytes": 81881,
+      "sha256": "f9345125696630b153d9022b6dc526d63e966ba16812e08cb27881c3d314bd0f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/kn-yiku-cz/v1.0.1/387707785271447552/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "9d4ce77cd34aa0eb8c12a188b7a6215a89350e2718325733c5be650c2899117d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/kn-yiku-cz/v1.0.2/387708166160388096/page.css",
+      "sizeBytes": 13346,
+      "sha256": "177bd6dde8d0c8363afcdced8476302847ab89d87b7338e1ceb2badd82fd1477"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/kn-yiku-cz/v1.0.2/387708166160388096/page.js",
+      "sizeBytes": 83139,
+      "sha256": "22027b85c41ecf0f13cd0e741e465ac89ede7df7a30a46e15a6ba34750034936"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/kn-yiku-cz/v1.0.2/387708166160388096/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "f961d580a7a07318648fd276e436cd8e9b2456d496f84c652bc24d52824da7c3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/kn-yiku-cz/v1.0.3/387708655585333248/page.css",
+      "sizeBytes": 13346,
+      "sha256": "9b47a26bac50717395d61e19b721c071df7e1f7e8fc73051f9348478d4cf4f53"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/kn-yiku-cz/v1.0.3/387708655585333248/page.js",
+      "sizeBytes": 83400,
+      "sha256": "a53ef70184d71233280fa7bffed047bdf08549b3db5b0021d2e37166d3773594"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/kn-yiku-cz/v1.0.3/387708655585333248/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "a6730a10c89e6d01576f553edf85495d77e32fa3875074f7481cefceeddbe370"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/kn-yiku-cz/v1.0.4/387709220495167488/page.css",
+      "sizeBytes": 13414,
+      "sha256": "16a8647d2329b6c8b2dc5509733e42f8387c412255d81820aab6d4ae1c0e89f1"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/kn-yiku-cz/v1.0.4/387709220495167488/page.js",
+      "sizeBytes": 83427,
+      "sha256": "f320ea2ee3c327aa48da9fbf434c719df10c3023ac8b72dbf0aff84a14bd7096"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/kn-yiku-cz/v1.0.4/387709220495167488/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "04a98bdd9e7e75ac513351a81e5887e36602cb2a20a6858ddbf84ec6d7a084e1"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/kn-yiku-cz/v1.0.5/387709359540539392/page.css",
+      "sizeBytes": 13730,
+      "sha256": "763e2c52b7266c376694bb2e87dcaca45f61c9b639d6431b5aedc56ae149ec60"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/kn-yiku-cz/v1.0.5/387709359540539392/page.js",
+      "sizeBytes": 83427,
+      "sha256": "0dae7d925d277131c58a62244c5a4892b8d0ffb2b09bcd16885d5a1f1bc89c5d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/kn-yiku-cz/v1.0.5/387709359540539392/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "57df4cd0ead75ddd0acde6227055e6dd0a48118867cb00131e336745d5c00c76"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/kn-yiku-cz/v1.0.6/387709948357906432/page.css",
+      "sizeBytes": 13832,
+      "sha256": "0eb0e75b3b7dda04e804e025589f4c7305f0be1502793b6d53bfed3c730962df"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/kn-yiku-cz/v1.0.6/387709948357906432/page.js",
+      "sizeBytes": 83907,
+      "sha256": "07f04f6417702641516308a2241e014256907274164f0d60de5a3e0b25a95897"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/kn-yiku-cz/v1.0.6/387709948357906432/remoteEntry.js",
+      "sizeBytes": 294,
+      "sha256": "904ebce3ac1afdc664cdbd96a72573dcabd4cc2d07289293ff7b5fb179d30b40"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/list/v1.0.0/387698418400759808/page.css",
+      "sizeBytes": 3725,
+      "sha256": "894332510a77eaba7738d4b060ee6dd4285b632362e87e7834ee01d56e256ac5"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/list/v1.0.0/387698418400759808/page.js",
+      "sizeBytes": 55365,
+      "sha256": "23a8a99c6aeb419d40def77c91967b8de36719fe3e5ec845eef8c14d85c6cf84"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_transfer_order_ympjdf/list/v1.0.0/387698418400759808/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_warehouse_ympjdf/form/v1.0.0/387647895547023360/page.css",
+      "sizeBytes": 17682,
+      "sha256": "82fd7bdc747d83b5475462ea5d52925629149074aa8d848650c764423c130a19"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_warehouse_ympjdf/form/v1.0.0/387647895547023360/page.js",
+      "sizeBytes": 30323,
+      "sha256": "2aed60407ed6dbfaa9eb140f1953fb355da022ddc58204f7c4c2f36a279635ae"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_warehouse_ympjdf/form/v1.0.0/387647895547023360/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_warehouse_ympjdf/list/v1.0.0/387647895001763840/page.css",
+      "sizeBytes": 3725,
+      "sha256": "13a2cb353576c2be0d9f3d949fd73b7e7936391c5eede7f263384942028b135b"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_warehouse_ympjdf/list/v1.0.0/387647895001763840/page.js",
+      "sizeBytes": 51130,
+      "sha256": "5f42d37b6512469ec408b562c3c7d7af67220fcc2ab381909edc84bffb24365a"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_warehouse_ympjdf/list/v1.0.0/387647895001763840/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_record_ympjdf/form/v1.0.0/387760178466000896/page.css",
+      "sizeBytes": 17682,
+      "sha256": "a0287318909c0fb9dc6bf7aa2f9692a23ea8b59773cf1f712c7e8c42bac0d18d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_record_ympjdf/form/v1.0.0/387760178466000896/page.js",
+      "sizeBytes": 19621,
+      "sha256": "22c0695db1bc8fbe4fe5529dec59b0ac76aec80c51c789b36a7e1ab6c8d88d69"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_record_ympjdf/form/v1.0.0/387760178466000896/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_record_ympjdf/kh-wdzyjl/v1.0.0/387802463643766784/page.css",
+      "sizeBytes": 13539,
+      "sha256": "7473a4a11c8ae57ad9340aa14edbe5adba067cbb444b96ec2ebd40c13f1e83a0"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_record_ympjdf/kh-wdzyjl/v1.0.0/387802463643766784/page.js",
+      "sizeBytes": 61329,
+      "sha256": "1f3376b4f1b6ff55bfb1217d4e2094ca3f4f8427967926813009497b7c56995d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_record_ympjdf/kh-wdzyjl/v1.0.0/387802463643766784/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "4011c80efe7d655ab96c0de18b55e6bbcf1cbfb5c94a50e475ea4596a8e11892"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_record_ympjdf/kh-wdzyjl/v1.0.1/387802799821426688/page.css",
+      "sizeBytes": 13565,
+      "sha256": "7f0327959d1a42075d9475b886b093038f113c394657f9219ffc288415ecc703"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_record_ympjdf/kh-wdzyjl/v1.0.1/387802799821426688/page.js",
+      "sizeBytes": 61556,
+      "sha256": "08f7ee6f9003a0515ab14a5a5a36f7e51095c8272151c034e219aef1786f7739"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_record_ympjdf/kh-wdzyjl/v1.0.1/387802799821426688/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "34359dcbf4eb79eeb938746653dc8b65980d1f5e64e50faefff0056086751f5e"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_record_ympjdf/kh-wdzyjl/v1.0.2/387803344179171328/page.css",
+      "sizeBytes": 13565,
+      "sha256": "771c555d10e275f092fdc7a893978006cd94b513672c806f46c7d049ac638585"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_record_ympjdf/kh-wdzyjl/v1.0.2/387803344179171328/page.js",
+      "sizeBytes": 62092,
+      "sha256": "2256f4b965f1606cb2db6578491ebd2e2349b7d66a5387db9718645f29f06d2f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_record_ympjdf/kh-wdzyjl/v1.0.2/387803344179171328/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "d8aa63613f5ef4861263dae1d1694edd757b77d5d658fefae1d83c12931679fc"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_record_ympjdf/list/v1.0.0/387760178180788224/page.css",
+      "sizeBytes": 2106,
+      "sha256": "7242a04f0b6b8501c6ba1a836600c29512da6ee2dd6e2d4379bc56c3ea111ad3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_record_ympjdf/list/v1.0.0/387760178180788224/page.js",
+      "sizeBytes": 33180,
+      "sha256": "3d1a3d987dacb1f166aa5e72a96d9c6c99291a09f61ad802d01b0cce1af77b27"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_record_ympjdf/list/v1.0.0/387760178180788224/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/form/v1.0.0/387760119884156928/page.css",
+      "sizeBytes": 17682,
+      "sha256": "e4ef8faf286d3e9cc62a2c4721f870f3d88c1c0fedb1c73dbdab5d7956221f62"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/form/v1.0.0/387760119884156928/page.js",
+      "sizeBytes": 31771,
+      "sha256": "652d809d5147599f114fc2e9533bcde0ac67cdbe6a39981e288cb00ad130d669"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/form/v1.0.0/387760119884156928/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdsdrw/v1.0.0/387791368757579776/page.css",
+      "sizeBytes": 11775,
+      "sha256": "7af15e0c490d7624c5930bdf24849e6b2c7039404d358181495aa3bb803a9ad7"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdsdrw/v1.0.0/387791368757579776/page.js",
+      "sizeBytes": 58225,
+      "sha256": "585a1bde2c6af8c0131aa755e533cb4cb6e1bbbefc096038ecd84c28db591bbe"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdsdrw/v1.0.0/387791368757579776/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "5e0ebf810f66b6071a7c0870671a11f4bc39a0bf41f3c725aca3035327785402"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdsdrw/v1.0.1/387791825223684096/page.css",
+      "sizeBytes": 11775,
+      "sha256": "97a26558e900e1a2d890652d5931e46efe1fed7f84a46685e3dd27479deb6d59"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdsdrw/v1.0.1/387791825223684096/page.js",
+      "sizeBytes": 58334,
+      "sha256": "bc269bd37771376fc2386ef12506265ff7d2199dd107d66e8e2b41b08ec5be42"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdsdrw/v1.0.1/387791825223684096/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "4ea98b1abdaf5be479bfebe701df0a69f27e751f3faa3abd8bef29e089ff2276"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdsdrw/v1.0.2/387791980899471360/page.css",
+      "sizeBytes": 11775,
+      "sha256": "51f8c8601e26b37d9e8e3b3c47bba880bb5275271ea1fdc22dbcba37a87792a0"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdsdrw/v1.0.2/387791980899471360/page.js",
+      "sizeBytes": 58388,
+      "sha256": "f35e7e63d94488cbd252322b46921430cdc1c48184974416d39e1400362edea2"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdsdrw/v1.0.2/387791980899471360/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "8d5603ccd28216368249cd7d8faf95f75c979204b075dd5fbdfe20c6ef2b1d72"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdsdrw/v1.0.3/387792316020166656/page.css",
+      "sizeBytes": 11775,
+      "sha256": "a61ccdffbe7412c9f6e05d55dfa46a070d8d5abb94f801e22d399c12864ac598"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdsdrw/v1.0.3/387792316020166656/page.js",
+      "sizeBytes": 58467,
+      "sha256": "c69a4d59ec8f5f9593eb3280a9b100e2efcdb02b73a32a0021d7908e19a2b5ca"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdsdrw/v1.0.3/387792316020166656/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "16d1133b4407e0651ee56923d4cb2e4303cd782f0c6f2e2ca6d3c3ffb3ecf1a6"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdsdrw/v1.0.4/387792811371663360/page.css",
+      "sizeBytes": 11775,
+      "sha256": "0c26234a63a4534ed6ec9171dd793fcaeac6c3ed1b418072b311a1474aa61e7a"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdsdrw/v1.0.4/387792811371663360/page.js",
+      "sizeBytes": 58662,
+      "sha256": "2f46c72db3ae504fdeb2cda3ec8533342f414477284f269e3376c601d248fa8d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdsdrw/v1.0.4/387792811371663360/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "431e512c8a0ca580ceba59aa9f5d229b900cf7e09997bd990521498c45c81700"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdsdrw/v1.0.5/387793491972984832/page.css",
+      "sizeBytes": 11775,
+      "sha256": "98ae15eb11772382ced92b22e22a134ff6a897690db78a9acb2cf317152c8194"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdsdrw/v1.0.5/387793491972984832/page.js",
+      "sizeBytes": 59009,
+      "sha256": "3b3456ffe5c570c37cb024647fb2d62cae0ab96fdd779fc3f60df3610c88bdfa"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdsdrw/v1.0.5/387793491972984832/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "2fe13b6fcaf462a055049ecff009b8f696d20af567b260f3043d983b865e81fc"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdsdrw/v1.0.6/387793792822022144/page.css",
+      "sizeBytes": 11775,
+      "sha256": "4a18b687e5d183e21a939e3df2c6174e8cdd1326402056de47cb77933fd2425b"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdsdrw/v1.0.6/387793792822022144/page.js",
+      "sizeBytes": 59249,
+      "sha256": "ec8d4e83be369bff0df97d4e38093dc78e38eece578f903dac685065b3f44bed"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdsdrw/v1.0.6/387793792822022144/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "c81a20ca6f1bd970c55956fe210a3ff091d9649a12adce3e4c50e065a6792ff8"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.0/387796099903131648/page.css",
+      "sizeBytes": 15581,
+      "sha256": "c5a9ef42aef60487043eb19f287c12cec673ea5b9d1a5fc0f42d6f579484c15c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.0/387796099903131648/page.js",
+      "sizeBytes": 70406,
+      "sha256": "fec915a99cbee605527184625001de842a0952e6d6f7d0aa67ab916dda9eb969"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.0/387796099903131648/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "2ce9a63297dc2a0de3321bd6475a6fc2cc95e0f94391be616063fe5f94dd4abf"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.1/387796435476811776/page.css",
+      "sizeBytes": 15581,
+      "sha256": "d02396fee6f161fecda0d832349cd373f2381a0f9c5825c02d377e5b596e4eb3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.1/387796435476811776/page.js",
+      "sizeBytes": 70446,
+      "sha256": "34cbb515602ecf8a5a14def0f3a24275b6a762b499e57a8c3cea58b86ba1f3b2"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.1/387796435476811776/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "5fb5fe9e50f2042ae38e4adfca6fbce2b45da5f376b9723554b4cd8998ee529a"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.2/387796742122377216/page.css",
+      "sizeBytes": 15581,
+      "sha256": "bb294eefc25b0bd178a552025e2a1788ea265164189d93bd26dd0ea0fd1500f2"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.2/387796742122377216/page.js",
+      "sizeBytes": 70516,
+      "sha256": "659c004a803fdc735a7bb4b36163fc49d941b52296d82474ea5b095f1b18bda1"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.2/387796742122377216/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "8c9a47a2f4b386d5b11b90418c1e32d71ebb735d5470dcd0a0270b4104733698"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.3/387797386686238720/page.css",
+      "sizeBytes": 15797,
+      "sha256": "2ae37ad0c794308f02f386ae9301f5c89633386eab20d17751708d7abb5f2f0f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.3/387797386686238720/page.js",
+      "sizeBytes": 70832,
+      "sha256": "bf2d66d28fbd264b6945c2c58177109af85447930ff20e0b30ca932f74e5cb8b"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.3/387797386686238720/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "147f4b52ecded85b57d58e915e0b57b0c7e47abaf116a5bcce8e11761a53e19d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.4/387797697970704384/page.css",
+      "sizeBytes": 15797,
+      "sha256": "4f8e0cc5621b4ed61aeb1dc083b7d69e80b3e3ec31cd5dd61aaf77d6a187f51a"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.4/387797697970704384/page.js",
+      "sizeBytes": 71065,
+      "sha256": "acf4a59e3b56476f860cbb9c91da494fc9bda1e9b7d999ba65c773fd9c9ace50"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.4/387797697970704384/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "e0f1c0f5b4f5415a87e8b2664276bd83946bcd9fcd4cb998d499ae114adeac9e"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.5/387797862861377536/page.css",
+      "sizeBytes": 15797,
+      "sha256": "95c063bbae21188d6f410b6297ee436f81f0d7653980e49993cfa2ffaa943e0e"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.5/387797862861377536/page.js",
+      "sizeBytes": 71124,
+      "sha256": "70af8f4931b3f7e311f8a1b5001dec808545a34cf20602d823e46e18a8e717cc"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.5/387797862861377536/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "7d1fc136bd85563d9de860c7b8d9c45d500752d78bf0df96a0f7b2ae7ead64f9"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.6/387798660659941376/page.css",
+      "sizeBytes": 16085,
+      "sha256": "ea60e17f8bffb645ecfc3404d376176f770ba60c692bf41e8259d8de4974d92c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.6/387798660659941376/page.js",
+      "sizeBytes": 71240,
+      "sha256": "2cbb83aaf70c3b1994a786e8af72d4d38062275b003ad9b64703b1a291f10d4c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.6/387798660659941376/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "6c91cbd53fe5e4024c3804a959b51f282908858552f4befc2b90693741c0d849"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.7/387799064663691264/page.css",
+      "sizeBytes": 16147,
+      "sha256": "91440a5ab7c65e89659f947351e1e73dbe09afe31905686717be27777b427702"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.7/387799064663691264/page.js",
+      "sizeBytes": 71240,
+      "sha256": "1a305a896a8d3c8f97b82cacafbc60a53e06cb78c908276c0cf92742f7322012"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.7/387799064663691264/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "c2a58b0e778fb279690ae76df7ed6e9fbdf37e8450132feb6891fa841f7e9509"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.8/387799176903266304/page.css",
+      "sizeBytes": 16147,
+      "sha256": "114c37a27672ebadb10471e002cf11037d367ef9029343c3063191fdc6cc6b5f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.8/387799176903266304/page.js",
+      "sizeBytes": 71240,
+      "sha256": "c178082ed920c780c0cfee1d74e379ff8a8820ae227fcb2f78bd49c4e8071731"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.8/387799176903266304/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "06583a0e4b4f7a0819a8ddabcd52e013829d2c301ba9cffdc93dc3b84c63c2dd"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.9/387800284493123584/page.css",
+      "sizeBytes": 16147,
+      "sha256": "9936ccb52b531375e9807658d4b2e64853f57edb0987556f3b32add8604b73be"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.9/387800284493123584/page.js",
+      "sizeBytes": 71240,
+      "sha256": "9c50dafabd83913468ba460f8d35737cd9969a2ac96dfba15aeead67ccd87028"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/kh-wdzyrw/v1.0.9/387800284493123584/remoteEntry.js",
+      "sizeBytes": 293,
+      "sha256": "f73b232e50cf9e5cfda686233f24ab3e0bd2cd88007de6fc206a21c8c4d83ad1"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/list/v1.0.0/387760119481503744/page.css",
+      "sizeBytes": 3725,
+      "sha256": "0e436f7191b02645cfef76069eb661488142d28d6943f8d7910736f82dd16255"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/list/v1.0.0/387760119481503744/page.js",
+      "sizeBytes": 60170,
+      "sha256": "0b3dcb2ccc65d7567547e512f82933cd2b3dad17a763b5983b8a1f6d403c7a82"
+    },
+    {
+      "path": "frontend/modules/ympjdf/lc_work_task_ympjdf/list/v1.0.0/387760119481503744/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/343400000000000001/visitor_footer_m01/v1.0.0/387587825308143616/page.css",
+      "sizeBytes": 1675,
+      "sha256": "3536e4aab49a07b5f8364ef514a916216d0caf71e70a81c34d600302906e59ba"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/343400000000000001/visitor_footer_m01/v1.0.0/387587825308143616/page.js",
+      "sizeBytes": 1147,
+      "sha256": "8aad22fd166969efce47e036ce2aaaa57b96ee11a356f727394584e434b76b91"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/343400000000000001/visitor_footer_m01/v1.0.0/387587825308143616/remoteEntry.js",
+      "sizeBytes": 302,
+      "sha256": "a3fb12f87055c1b9f7bfd105c5d0e325007be10121c996e780447560bf5ed7de"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/343400000000000001/visitor_header_m01/v1.0.0/387587823911440384/page.css",
+      "sizeBytes": 4756,
+      "sha256": "8920a628259cefe369afda01a4295cc0e3752a2e641a4b394f80959ae4ac1f30"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/343400000000000001/visitor_header_m01/v1.0.0/387587823911440384/page.js",
+      "sizeBytes": 23572,
+      "sha256": "75d8633ab37599a44475b0036ac71ba6d61254ca56d986fbf1b4311c79ce0cec"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/343400000000000001/visitor_header_m01/v1.0.0/387587823911440384/remoteEntry.js",
+      "sizeBytes": 302,
+      "sha256": "33875da0b390072b9e481ca165aa943eb1b238b34372623bb549a3c8ea4822d7"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/343400000000000001/visitor_home_m01/v1.0.0/387587826532880384/page.css",
+      "sizeBytes": 6993,
+      "sha256": "c56bbc183c6042bc54e33536115b4aed05fd283321f3c0ea4b947370595e2986"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/343400000000000001/visitor_home_m01/v1.0.0/387587826532880384/page.js",
+      "sizeBytes": 22016,
+      "sha256": "5d358ded9b3d5d12d02240e0e19a2c33b837290c595274914bf726f35875f7b2"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/343400000000000001/visitor_home_m01/v1.0.0/387587826532880384/remoteEntry.js",
+      "sizeBytes": 300,
+      "sha256": "6a11a7cfd726fc1dbac255daca8e8d42b87a32108f2394e136591820dc608f2c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_capacity_alloc_ympjdf/workbench_387760200330907648/v1.0.0/387760214004338688/page.css",
+      "sizeBytes": 6159,
+      "sha256": "bcdab5d0e7b54053ca9af868aefc863685d2e4091523ad6a7d48a08b4fbb0909"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_capacity_alloc_ympjdf/workbench_387760200330907648/v1.0.0/387760214004338688/page.js",
+      "sizeBytes": 91096,
+      "sha256": "2bcbecd0631e5fa8dbc086b91a4e11969903ff46ef7d7c5a30f4fe74659be16d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_capacity_alloc_ympjdf/workbench_387760200330907648/v1.0.0/387760214004338688/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "b7c2795e3f022e00975a5f08e6ea7638eaaf23616a5f50a38c20f20531184fba"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_capacity_alloc_ympjdf/wp_387760205359878144/v1.0.0/387760218953617408/page.css",
+      "sizeBytes": 7222,
+      "sha256": "2db16b9e4354e51794a80d1336d5341a2bb77a8c8d19df604f270caed5304d0e"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_capacity_alloc_ympjdf/wp_387760205359878144/v1.0.0/387760218953617408/page.js",
+      "sizeBytes": 47826,
+      "sha256": "312b1eaf28fc508c6c50722270cfcbd4a6484752d85ef57acb215d368a6a1e0d"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_capacity_alloc_ympjdf/wp_387760205359878144/v1.0.0/387760218953617408/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "518005d0dde278d8fc62b30c7920d427425e961a5e2ad6ce63f872d30cb89ad2"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_inbound_order_ympjdf/workbench_387673850210553856/v1.0.0/387673872268398592/page.css",
+      "sizeBytes": 6159,
+      "sha256": "47df931c87a38152ddfc66f14d63bbf06ed2a74455e08f162a5df799bdf782d3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_inbound_order_ympjdf/workbench_387673850210553856/v1.0.0/387673872268398592/page.js",
+      "sizeBytes": 68397,
+      "sha256": "289163f80e4d0a9899189476d9d714e85b8841325b082e4bbfe8c48a0069578c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_inbound_order_ympjdf/workbench_387673850210553856/v1.0.0/387673872268398592/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "020d18df204cc3001d15f98c39aa9867ee416e7c66fa2c96e312c05fdc005035"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_inbound_order_ympjdf/wp_387673852848771072/v1.0.0/387673874629791744/page.css",
+      "sizeBytes": 7222,
+      "sha256": "9dcc72c6de33258b308943d80c2c70ec9261c172eaf5e8e2ba87a0f5915fb253"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_inbound_order_ympjdf/wp_387673852848771072/v1.0.0/387673874629791744/page.js",
+      "sizeBytes": 42616,
+      "sha256": "c63bf1e939c4eff6141c1b1f68d4edc69bbc9851fa8859fa3c4a2ab4fc396c5e"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_inbound_order_ympjdf/wp_387673852848771072/v1.0.0/387673874629791744/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "fc3187db47bae23eb0bbcd4440deace954abcde774f98e2eeab9a505f138a038"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_nrfb/form/v1.0.0/387606649961058304/page.css",
+      "sizeBytes": 7750,
+      "sha256": "9c27110ad8492cc032394b27428dba17efc2e9cf00da4d8f878491015f2e30dc"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_nrfb/form/v1.0.0/387606649961058304/page.js",
+      "sizeBytes": 44334,
+      "sha256": "6606664b4bc21a08ad211a64f0e048f4a7269a7ed9f3e77e161a323169de0758"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_nrfb/form/v1.0.0/387606649961058304/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "b2c882635b39526742568fa39c93c0aa1b5e05cca4342b6a6c3f4668693a5308"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_nrfb/list/v1.0.0/387606648895705088/page.css",
+      "sizeBytes": 5666,
+      "sha256": "71e5981975210298ec79d131bacd5270887736fd171cc1e37a74a86f6d934d19"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_nrfb/list/v1.0.0/387606648895705088/page.js",
+      "sizeBytes": 24045,
+      "sha256": "d9692662c7af5c80de0cf602de00b9b959c2eaa6947d975398d98747575e4911"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_nrfb/list/v1.0.0/387606648895705088/remoteEntry.js",
+      "sizeBytes": 288,
+      "sha256": "a67984602225a1b4d32adc50393646e27f692c9234c88e7505c53ef4ea08dff3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_nrfb/visitor-form/v1.0.0/387606652125319168/page.css",
+      "sizeBytes": 9522,
+      "sha256": "6bcd40dd1c64e15036eb183227d78c61f37757a6d845126476a5289edeef033e"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_nrfb/visitor-form/v1.0.0/387606652125319168/page.js",
+      "sizeBytes": 33933,
+      "sha256": "0c29e90105abec0fd3cde65b99f4e6eb3a15dfd4f22bc475ff13cf2851d333f6"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_nrfb/visitor-form/v1.0.0/387606652125319168/remoteEntry.js",
+      "sizeBytes": 296,
+      "sha256": "bebbf80664e0e22773d9abc57ef09da85e461fabcadb32e6a472903526add708"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_nrfb/visitor-list/v1.0.0/387606651080937472/page.css",
+      "sizeBytes": 3952,
+      "sha256": "e4c9b347bfdda45e5c71ed1bbb1c9772ae2fcb30cc17eebdb7c9073e3acd5957"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_nrfb/visitor-list/v1.0.0/387606651080937472/page.js",
+      "sizeBytes": 17560,
+      "sha256": "0147c59cfcb4d0671d8f5fdc79177978b63d230c5605628d2e2362e33c108dc6"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_nrfb/visitor-list/v1.0.0/387606651080937472/remoteEntry.js",
+      "sizeBytes": 296,
+      "sha256": "ae42f1c8b60209ad438bec5fd4b7cb424a159b01c51235130f994c908ec5ab8c"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_outbound_order_ympjdf/workbench_387726358291288064/v1.0.0/387726371700477952/page.css",
+      "sizeBytes": 6159,
+      "sha256": "cf773823ea6697f565a6ef5b5056fd80132ed373fc14ab0c03b4c77576a3e133"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_outbound_order_ympjdf/workbench_387726358291288064/v1.0.0/387726371700477952/page.js",
+      "sizeBytes": 71259,
+      "sha256": "6250027d210d3b5b5fe60071bb623842bbea46c80b02c1d3470a0e9095b9731a"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_outbound_order_ympjdf/workbench_387726358291288064/v1.0.0/387726371700477952/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "d4bfbd7a0a8e778711ecd4805de6eafdcdcf7b005373bd514ba4c63e2e907edc"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_outbound_order_ympjdf/wp_387726361697062912/v1.0.0/387726374858788864/page.css",
+      "sizeBytes": 7222,
+      "sha256": "826c50835c3a5b97c550ec7cfa2b6afc4594f02319c14ec9c41fa7eb28de6231"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_outbound_order_ympjdf/wp_387726361697062912/v1.0.0/387726374858788864/page.js",
+      "sizeBytes": 43557,
+      "sha256": "cbed3cd63fb80e2c97ba44eaec789fd181d31de6973567a04de600161cef68b8"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_outbound_order_ympjdf/wp_387726361697062912/v1.0.0/387726374858788864/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "6e4fc1a57fa41dcfa32633fe74c4943b0fd4713e25d9506ff6cb2662a571ae88"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_owner_customer_ympjdf/workbench_387647939645935616/v1.0.0/387647987502944256/page.css",
+      "sizeBytes": 6159,
+      "sha256": "bef7e780c6b52112b6ce49df0bf1fc602b64311bd670a64c8859ca1100d3052e"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_owner_customer_ympjdf/workbench_387647939645935616/v1.0.0/387647987502944256/page.js",
+      "sizeBytes": 80107,
+      "sha256": "c96b824b30347ea0de43ebf859eec9304bd5ab249c869cdf9c43e0aec68b6e47"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_owner_customer_ympjdf/workbench_387647939645935616/v1.0.0/387647987502944256/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "ae3e759e85587ec9024706f39582a27f61a8b3e895bb2883ad6f297353864a9f"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_owner_customer_ympjdf/wp_387647943244648448/v1.0.0/387647989637844992/page.css",
+      "sizeBytes": 7222,
+      "sha256": "0faee52a5fae67eecc19a793551e88e5ad94cdc69ea09a5c89456c1f2469a954"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_owner_customer_ympjdf/wp_387647943244648448/v1.0.0/387647989637844992/page.js",
+      "sizeBytes": 44654,
+      "sha256": "e3a4829dc92b93e2751467da8c013ea1e86d764ba5fc13ec5ca8506135d33f36"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_owner_customer_ympjdf/wp_387647943244648448/v1.0.0/387647989637844992/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "29be7c1680b20ce8fc90ef69cd3f82314bf7520bf3078e5d3918568199ed53b5"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_stock_ledger_ympjdf/workbench_387698474394718208/v1.0.0/387698487552249856/page.css",
+      "sizeBytes": 6159,
+      "sha256": "6b150f9798fc13b7d8a8ae4786569bb40177fe554d155139190d7e5be0abc9ac"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_stock_ledger_ympjdf/workbench_387698474394718208/v1.0.0/387698487552249856/page.js",
+      "sizeBytes": 84954,
+      "sha256": "653a6afe9dd3d55bab4eb2b6c9317044329dc6fe35818ea0343206881f7482b3"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_stock_ledger_ympjdf/workbench_387698474394718208/v1.0.0/387698487552249856/remoteEntry.js",
+      "sizeBytes": 312,
+      "sha256": "243f3a18d945ceee366bc49a04efac38c34e4c6b75ea4a1ccc4abc40014470a8"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_stock_ledger_ympjdf/wp_387698477888573440/v1.0.0/387698490664423424/page.css",
+      "sizeBytes": 7222,
+      "sha256": "59da0ee7129d2b6c80e2d69aaf39afd75f48c7ee078b1f6f77b16131b30c61a6"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_stock_ledger_ympjdf/wp_387698477888573440/v1.0.0/387698490664423424/page.js",
+      "sizeBytes": 45735,
+      "sha256": "a867e647dce20d0efb93ddb90c75c9ee272e3172f8ed31629dbb54dcdb0140ec"
+    },
+    {
+      "path": "frontend/modules/ympjdf/mobile/lc_stock_ledger_ympjdf/wp_387698477888573440/v1.0.0/387698490664423424/remoteEntry.js",
+      "sizeBytes": 305,
+      "sha256": "b5d29307085a8bc4a8cd88f0409275db292fb8d96b104a0fad2f24c505d67865"
+    },
+    {
+      "path": "package/ympjdf-app.zip",
+      "sizeBytes": 7860631,
+      "sha256": "dbd1fdb129e0417d8b16fa4158d041f8ad11b36d54e4f7382468245a477b1177"
+    },
+    {
+      "path": "凭证清理报告.json",
+      "sizeBytes": 1064,
+      "sha256": "11f703ab5b14c83e04012d04d832d276b8d5bde2e8415417cf0e7ffd140d966f"
+    },
+    {
+      "path": "部署说明.md",
+      "sizeBytes": 4236,
+      "sha256": "b65cfce0c9d13c02f5c28a5418a6dbb4c35e36a4bee6f4d236d0c6f2905a3bd5"
+    },
+    {
+      "path": "项目信息.json",
+      "sizeBytes": 3390,
+      "sha256": "16f6e4a81c89deb6a620511d591099aea0d73f76d9914fd076f129bb05e68191"
+    }
+  ]
+}
