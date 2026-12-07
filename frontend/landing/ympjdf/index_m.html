@@ -1,0 +1,1294 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1652F0">
+<title>AI 仓储运营系统｜苏柏亚</title>
+<meta name="keywords" content="仓储管理系统,AI 仓储,入库验收,批次效期,先进先出,库容管理,AI 智能体">
+<meta name="description" content="六次交接落在一条单据链上：到货当场定责、批次按效期先出、库容一处核定、签收差异逐单登记；8 个子系统、36 个模块、37 个重点页在线。">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{overflow-x:hidden}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:#0F172A;font:13px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;padding-top:calc(52px + env(safe-area-inset-top));padding-bottom:calc(58px + env(safe-area-inset-bottom))}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer}
+h1,h2,h3,h4,p,figure{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+.wrap{max-width:480px;margin:0 auto;padding:0 16px}
+section[id]{scroll-margin-top:calc(52px + env(safe-area-inset-top) + 8px)}
+
+/* 顶栏 */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:60;height:52px;padding-top:env(safe-area-inset-top);background:linear-gradient(90deg,rgba(22,82,240,.96),rgba(123,63,242,.94));-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.14)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;height:52px;padding:0 14px}
+.m-brand{display:flex;align-items:center;gap:8px;min-height:44px;max-width:76%;color:#fff}
+.m-brand i{flex:0 0 auto;width:24px;height:24px;border-radius:6px;background:linear-gradient(135deg,#1652F0,#7B3FF2);box-shadow:inset 0 0 0 1px rgba(255,255,255,.42)}
+.m-brand span{font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#navBtn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-width:44px;min-height:44px;margin-right:-8px;border-radius:10px}
+#navBtn i{display:block;width:16px;height:2px;border-radius:2px;background:#fff}
+#navBtn:active{background:rgba(255,255,255,.16)}
+
+/* 抽屉 */
+.drawer{position:fixed;top:0;right:0;bottom:0;z-index:90;width:78%;max-width:320px;display:flex;flex-direction:column;gap:2px;padding:calc(14px + env(safe-area-inset-top)) 14px 20px;background:#fff;box-shadow:-16px 0 40px rgba(10,31,68,.18);transform:translateX(102%);transition:transform .26s ease;overflow-y:auto}
+.drawer.on{transform:none}
+.drawer-hd{display:flex;align-items:center;justify-content:space-between;padding:0 2px 8px;font-size:12px;color:#7B8CA8}
+.drawer-x{min-width:44px;min-height:44px;font-size:13px;font-weight:600;color:#1A5CFF;text-align:right}
+.drawer a.drawer-link{display:flex;align-items:center;min-height:48px;padding:0 6px;font-size:14px;font-weight:600;color:#22304A;border-bottom:1px solid #F0F4FC}
+.drawer a.drawer-link:active{background:#F4F8FF;color:#1A5CFF}
+.drawer .m-btn{margin-top:14px}
+.drawer-mask{position:fixed;inset:0;z-index:85;background:rgba(6,16,36,.5);opacity:0;pointer-events:none;transition:opacity .22s}
+.drawer-mask.on{opacity:1;pointer-events:auto}
+
+/* HERO */
+.m-hero{background:radial-gradient(600px 320px at 84% -6%,rgba(123,63,242,.20),transparent 68%),radial-gradient(520px 300px at 6% 8%,rgba(0,182,216,.18),transparent 70%),linear-gradient(165deg,#eef5ff,#f8fbff 46%,#eef3ff);padding:22px 16px 26px}
+.m-hero-in{max-width:480px;margin:0 auto}
+.hero-badge{display:inline-block;padding:4px 10px;border-radius:999px;background:rgba(26,92,255,.10);color:#1A5CFF;font-size:11.5px;font-weight:600}
+.hero-title{margin-top:10px;font-size:26px;line-height:1.3;font-weight:800;letter-spacing:.5px;background:linear-gradient(92deg,#1652f0,#7b3ff2 52%,#00b6d8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{margin-top:8px;font-size:14px;font-weight:600;color:#3D4E68}
+.hero-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.hero-chips span{padding:3px 9px;border:1px solid rgba(26,92,255,.14);border-radius:999px;background:rgba(26,92,255,.08);font-size:11.5px;color:#1652F0}
+.hero-type{display:flex;align-items:center;gap:4px;min-height:20px;margin-top:12px;font-size:13px;font-weight:600;color:#1652F0}
+.hero-type .cur{display:inline-block;width:2px;height:14px;background:#1652F0;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero-acts{display:flex;gap:10px;margin-top:14px}
+.m-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:10px;font-size:14.5px;font-weight:700}
+.m-btn.pri{flex:1;background:#1A5CFF;color:#fff;box-shadow:0 8px 18px rgba(26,92,255,.28)}
+.m-btn.pri:active{background:#1652F0}
+.m-btn.ghost{flex:1;border:1px solid #DCE7FB;background:#fff;color:#1A5CFF}
+.hero-desc{margin-top:14px;font-size:12.5px;color:#5A6C8C;line-height:1.7}
+.hero-desc b{color:#3D4E68}
+.hero-trust{margin-top:8px;font-size:11px;color:#7B8CA8;line-height:1.7}
+
+/* AI 工作台 */
+.m-wb{margin-top:16px;background:#fff;border:1px solid #E3ECFF;border-radius:14px;box-shadow:0 18px 40px rgba(59,81,124,.14);overflow:hidden}
+.m-wb-bar{display:flex;align-items:center;gap:5px;height:30px;padding:0 10px;background:#FBFDFF;border-bottom:1px solid #EFF3FB}
+.m-wb-bar i{width:7px;height:7px;border-radius:50%}
+.d-r{background:#FF5F57}.d-y{background:#FFBD2E}.d-g{background:#28C840}
+.m-wb-url{margin-left:6px;flex:1;min-width:0;font-size:9.5px;color:#7B8CA8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.m-wb-tabs{display:flex;gap:6px;padding:6px 8px;border-bottom:1px solid #EFF3FB}
+.m-wb-tab{flex:1;min-height:44px;border:1px solid #E7EEFB;border-radius:8px;background:#F4F8FF;font-size:13px;font-weight:700;color:#3D4E68}
+.m-wb-tab.on{background:#1A5CFF;border-color:#1A5CFF;color:#fff}
+.m-wb-main{padding:10px;background:#F6F9FF}
+.wb-screen[hidden]{display:none}
+.wb-who{margin-bottom:6px;font-size:10.5px;color:#7B8CA8}
+.chat-u{padding:8px 10px;border-radius:10px;background:#EEF4FF;font-size:12px;color:#22304A}
+.chat-b{margin-top:6px;padding:8px 10px;border:1px solid #E7EEFB;border-radius:10px;background:#fff;font-size:12px;color:#22304A}
+.wb-tools{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}
+.wb-tool{padding:6px;border:1px solid #E7EEFB;border-radius:10px;background:#fff;text-align:center}
+.wb-tool span{display:block;font-size:10px;color:#7B8CA8}
+.wb-tool b{display:block;font-size:14px;color:#0F172A;font-variant-numeric:tabular-nums}
+.wb-approve{display:flex;align-items:center;justify-content:space-between;margin-top:8px;padding:7px 9px;border:1px solid #FBE2B7;border-radius:10px;background:#FFF7E8;font-size:11.5px;color:#B45309}
+.wb-approve b{padding:3px 8px;border-radius:7px;background:#D97706;color:#fff;font-size:11px}
+.m-wb-prog{height:2px;background:#E6EEFB}
+.m-wb-prog i{display:block;height:2px;background:linear-gradient(90deg,#1A5CFF,#00D4FF);transition:width .3s}
+
+/* 六卡 */
+.m-cards{background:#fff;border-top:1px solid #EFF3FB;padding:18px 16px}
+.m-cards-in{max-width:480px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mc{display:block;min-height:64px;padding:10px 12px;border:1px solid #E7EEFB;border-radius:12px;background:#fff}
+.mc b{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:#0F172A}
+.mc b i{width:16px;height:16px;border-radius:5px;background:linear-gradient(135deg,#1A5CFF,#00D4FF)}
+.mc span{display:block;margin-top:2px;font-size:11px;color:#7B8CA8}
+.mc:active{background:#F4F8FF}
+.mc:focus-visible{outline:2px solid #1A5CFF;outline-offset:2px}
+
+/* 演示台 */
+.sec--stage{position:relative;padding:22px 0 24px;background:linear-gradient(180deg,#F8FBFF,#EDF3FE);border-top:1px solid #E8F0FD;border-bottom:1px solid #E8F0FD}
+.sec--stage::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(26,92,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(26,92,255,.045) 1px,transparent 1px);background-size:16px 16px;pointer-events:none}
+.sec--stage>.wrap{position:relative;z-index:1}
+.stage-title{font-size:20px;line-height:1.4;font-weight:800;color:#0F172A}
+.stage-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.stage-tab{min-height:44px;border:1px solid #DCE7FB;border-radius:10px;background:#EFF4FF;font-size:12.5px;font-weight:600;color:#3D4E68}
+.stage-tab.on{background:#1A5CFF;border-color:#1A5CFF;color:#fff;box-shadow:0 6px 14px rgba(26,92,255,.24)}
+.stage-frame{margin-top:12px;border:1px solid #E3ECFF;border-radius:10px;background:#fff;box-shadow:0 18px 44px rgba(59,81,124,.16);overflow:hidden}
+.stage-frame.is-full{position:fixed;inset:0;z-index:120;border-radius:0;overflow:auto}
+.stage-bar{display:flex;align-items:center;gap:6px;height:46px;padding:0 8px 0 10px;background:#F7FAFF;border-bottom:1px solid #E8F0FD}
+.stage-bar i{width:7px;height:7px;border-radius:50%}
+.stage-url{flex:1;min-width:0;font-size:10.5px;color:#7B8CA8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stage-tools{display:flex;gap:2px}
+.stage-tools button{min-width:44px;min-height:44px;border-radius:8px;font-size:11.5px;color:#5A6C8C}
+.stage-tools button:active{background:#EEF4FF;color:#1A5CFF}
+.stage-body{min-height:560px;background:#F6F9FF}
+.sv-app{padding:10px}
+.sv-app[hidden]{display:none}
+.sv-brandm{display:flex;align-items:center;gap:6px;padding-bottom:8px;border-bottom:1px solid #E7EEFB}
+.sv-brandm i{width:14px;height:14px;border-radius:4px;background:linear-gradient(135deg,#1A5CFF,#00D4FF)}
+.sv-brandm span{font-size:11px;font-weight:700;color:#0F172A}
+.sv-brandm b{margin-left:auto;font-size:9.5px;font-weight:400;color:#9EA8BB}
+.sv-crumb{margin-top:8px;font-size:10.5px;color:#7B8CA8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sv-acts{display:flex;gap:6px;margin-top:6px}
+.sv-acts b{flex:1;border:1px solid #E3ECFF;border-radius:7px;background:#fff;font-size:10px;font-weight:600;line-height:24px;color:#3D4E68;text-align:center}
+.sv-acts b.pri{background:#1A5CFF;border-color:#1A5CFF;color:#fff}
+.sv-kpi{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:8px}
+.sk2{padding:7px 9px;border:1px solid #E7EEFB;border-radius:10px;background:#fff}
+.sk2 span{display:block;font-size:10px;color:#7B8CA8}
+.sk2 b{display:block;font-size:15px;font-weight:800;color:#0F172A;font-variant-numeric:tabular-nums}
+.sk2 em{display:inline-block;margin-top:1px;font-size:9.5px;font-style:normal;color:#0E9F6E}
+.sk2 em.dn{color:#D97706}
+.sv-card{margin-top:8px;padding:8px 9px;border:1px solid #E7EEFB;border-radius:10px;background:#fff}
+.sv-ph{padding-bottom:5px;border-bottom:1px dashed #E7EEFB;font-size:10.5px;font-weight:700;color:#0F172A}
+.sv-tr{padding:5px 0;border-bottom:1px dashed #EFF3FB}
+.sv-tr:last-child{border-bottom:0}
+.sv-tr .t1{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.sv-tr .t1 b{font-size:10.5px;color:#22304A}
+.sv-tr .t2{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:9.5px;color:#7B8CA8}
+.sv-tr .t2 span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sv-tr .t2 em{font-style:normal;color:#9EA8BB;white-space:nowrap}
+.s{flex:0 0 auto;font-style:normal;font-size:9px;padding:1px 5px;border-radius:5px;background:#EAF3FF;color:#1A5CFF;white-space:nowrap}
+.s.warn{background:#FFF3E0;color:#D97706}
+.s.done{background:#E9F9F2;color:#0E9F6E}
+.sv-steps{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:6px}
+.sv-steps i{padding:2px 5px;border:1px solid #E7EEFB;border-radius:5px;background:#F4F8FF;font-style:normal;font-size:9px;color:#5A6C8C;text-align:center}
+.sv-steps i.on{background:#1A5CFF;border-color:#1A5CFF;color:#fff}
+.sv-chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.sv-chip{padding:1px 5px;border:1px solid #E7EEFB;border-radius:5px;background:#F4F8FF;font-size:9px;color:#5A6C8C}
+.sv-chip.warn{background:#FFF7E8;border-color:#FBE2B7;color:#B45309}
+.sv-list{margin-top:6px}
+.sv-list .li{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:2px 0;border-bottom:1px dashed #EFF3FB;font-size:9px;color:#5A6C8C}
+.sv-list .li:last-child{border-bottom:0}
+.sv-list .li span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sv-list .li b{font-weight:400;color:#9EA8BB;white-space:nowrap}
+.sv-foot{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:8px;padding:5px 8px;border:1px solid #E8F0FD;border-radius:7px;background:#F7FAFF;font-size:9.5px;color:#5A6C8C}
+.stage-foot{display:flex;align-items:center;gap:10px;padding:8px 12px;background:#F7FAFF;border-top:1px solid #E8F0FD}
+.prog{flex:1;height:4px;border-radius:4px;background:#E6EEFB;overflow:hidden}
+.prog i{display:block;height:4px;background:linear-gradient(90deg,#1A5CFF,#00D4FF);transition:width .3s}
+.stage-foot span{font-size:10px;color:#5A6C8C;white-space:nowrap}
+
+/* 产品架构 */
+.sec--arch{background:#fff;padding:26px 0}
+.arch-tabs{display:flex;gap:3px;padding:3px;border-radius:10px;background:#EEF4FF}
+.arch-tab{flex:1;min-height:44px;border-radius:8px;font-size:12.5px;font-weight:600;color:#5A6C8C}
+.arch-tab.on{background:#fff;border:1px solid #D6E5FF;color:#1A5CFF}
+.arch-panel[hidden]{display:none}
+.arch-panel{margin-top:12px}
+.ar-block{margin-top:12px}
+.ar-h{display:flex;align-items:center;gap:6px;margin-bottom:6px;font-size:12px;font-weight:700;color:#0F172A}
+.ar-h::before{content:"";width:6px;height:12px;border-radius:2px;background:#1A5CFF}
+.ar-chips{display:flex;flex-wrap:wrap;gap:5px}
+.arch-chip{padding:3px 7px;border:1px solid #E3ECFF;border-radius:6px;background:rgba(26,92,255,.07);font-size:11.5px;color:#2B4A7E}
+.ar-mod{margin-top:8px}
+.ar-mod-hd{margin-bottom:4px;font-size:11px;color:#7B8CA8}
+.stats-list li{display:flex;align-items:center;gap:6px;padding:4px 0;border-bottom:1px dashed #EFF3FB;font-size:11.5px;color:#3D4E68}
+.stats-list li::before{content:"";flex:0 0 auto;width:5px;height:5px;border-radius:50%;background:#1A5CFF}
+.pf-row{padding:9px 0;border-top:1px solid #EFF3FB}
+.pf-row b{display:block;font-size:13px;font-weight:700;color:#0F172A}
+.pf-row p{font-size:11.5px;color:#5A6C8C}
+.value-card{display:flex;gap:8px;margin-top:8px;padding:9px 10px;border:1px solid #E7EEFB;border-radius:10px;background:#fff;box-shadow:0 4px 10px #E9EEFA}
+.value-card i{flex:0 0 auto;font-style:normal;font-size:11px;font-weight:700;color:#A9B8D6}
+.value-card b{display:block;font-size:13px;color:#0F172A}
+.value-card p{font-size:11.5px;line-height:1.55;color:#5A6C8C}
+.lf-tech{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:12px}
+.lf-tech span{padding:6px 0;border:1px solid #E3ECFF;border-radius:6px;background:rgba(26,92,255,.07);font-size:11.5px;color:#2B4A7E;text-align:center}
+.tl{position:relative;padding-left:20px}
+.tl::before{content:"";position:absolute;left:5px;top:4px;bottom:4px;width:1px;background:#DCE7FB}
+.tl li{position:relative;padding-bottom:12px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:-19px;top:4px;width:8px;height:8px;border-radius:50%;background:#1A5CFF}
+.tl b{font-size:13.5px;color:#0F172A}
+.tl b em{margin-right:4px;font-style:normal;font-size:11px;color:#A9B8D6}
+.tl p{font-size:11.5px;line-height:1.55;color:#5A6C8C}
+
+/* 产品功能 */
+.sec--features{background:linear-gradient(180deg,#F9FAFF,#EAF1FF);padding:26px 0}
+.sec-title{font-size:20px;line-height:1.4;font-weight:800;color:#0F172A}
+.feat-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.feat-tab{min-height:44px;border:1px solid #E3ECFF;border-radius:10px;background:#fff;font-size:12.5px;font-weight:600;color:#3D4E68}
+.feat-tab.on{background:#1A5CFF;border-color:#1A5CFF;color:#fff}
+.feat-tab.wide{grid-column:1 / -1}
+.feat-panel[hidden]{display:none}
+.feat-panel{margin-top:14px}
+.feat-h3{font-size:15px;font-weight:700;color:#0F172A}
+.feat-p{font-size:12px;line-height:1.65;color:#5A6C8C;margin-top:4px}
+.feat-cards{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.card{padding:9px 10px;border:1px solid #E7EEFB;border-radius:10px;background:#fff;box-shadow:0 4px 10px #E9EEFA}
+.card h4{font-size:13px;font-weight:700;color:#0F172A}
+.card p{margin-top:2px;font-size:11.5px;line-height:1.55;color:#5A6C8C}
+.shot{display:flex;flex-direction:column;height:150px;margin-top:10px;border:1px solid #E3ECFF;border-radius:10px;background:#F6F9FF;overflow:hidden}
+.shot-bar{display:flex;align-items:center;gap:4px;height:20px;padding:0 7px;background:#FBFDFF;border-bottom:1px solid #EFF3FB}
+.shot-bar i{width:5px;height:5px;border-radius:50%;background:#D6E5FF}
+.shot-bar span{margin-left:4px;font-size:8px;color:#7B8CA8}
+.shot-body{display:flex;flex:1;flex-direction:column;justify-content:space-around;padding:4px 8px}
+.shot-li{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 0;border-bottom:1px dashed #EFF3FB;font-size:9.5px;color:#5A6C8C}
+.shot-li b{font-size:10px;color:#0F172A;font-variant-numeric:tabular-nums}
+
+/* 产品优势 */
+.sec--highlights{background:#fff;padding:26px 0}
+.hl-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.hl-tab{min-height:44px;padding-left:12px;border:1px solid #E7EEFB;border-radius:10px;background:#fff;font-size:13px;font-weight:600;color:#3D4E68;text-align:left}
+.hl-tab.on{border-left:3px solid #1A5CFF;background:#F8FBFF;color:#1A5CFF}
+.hl-panel[hidden]{display:none}
+.hl-panel{margin-top:14px}
+.hl-h3{font-size:15px;font-weight:700;color:#0F172A}
+.hl-p{margin-top:3px;font-size:12px;color:#5A6C8C}
+.hl-points{margin-top:8px}
+.hl-points li{position:relative;padding-left:12px;font-size:12.5px;line-height:1.8;color:#3D4E68}
+.hl-points li::before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:#1A5CFF}
+.hl-metric{display:flex;align-items:flex-end;gap:8px;margin-top:10px;padding:10px;border:1px solid #E7EEFB;border-radius:10px;background:#F8FBFF}
+.hl-num{font-size:20px;line-height:1;font-weight:800;color:#1A5CFF;font-variant-numeric:tabular-nums}
+.hl-metric span{font-size:10.5px;color:#7B8CA8}
+.spark{display:flex;align-items:flex-end;gap:4px;height:36px;margin-left:auto}
+.spark i{width:6px;border-radius:2px;background:linear-gradient(180deg,#1A5CFF,#00D4FF)}
+
+/* 客户案例 */
+.sec--cases{background:linear-gradient(113deg,#E7F2FF,#F4FAFF 51%,#E8F6FD);padding:26px 0}
+.case-tabs{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.case-tab{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 12px;border:1px solid #E3ECFF;border-radius:10px;background:#fff;font-size:13px;font-weight:600;color:#3D4E68;text-align:left}
+.case-tab i{font-style:normal;font-size:11px;color:#A9B8D6}
+.case-tab.on{border-left:3px solid #1A5CFF;color:#1A5CFF}
+.case-panel[hidden]{display:none}
+.case-panel{margin-top:12px}
+.case-tag{display:flex;gap:8px;padding:8px 0;border-bottom:1px solid #EFF3FB}
+.case-tag b{flex:0 0 auto;padding:1px 5px;height:18px;border-radius:4px;background:rgba(26,92,255,.08);font-size:10.5px;font-weight:600;color:#1A5CFF}
+.case-tag p{font-size:12.5px;line-height:1.6;color:#3D4E68}
+
+/* 常见咨询 */
+.sec--faq{background:#fff;padding:26px 0 30px}
+.faq-item{border-top:1px solid #EFF3FB}
+.faq-item:last-child{border-bottom:1px solid #EFF3FB}
+.faq-item summary{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:56px;font-size:13.5px;font-weight:600;color:#0F172A;cursor:pointer;list-style:none}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"";flex:0 0 auto;width:8px;height:8px;border-right:1.5px solid #7B8CA8;border-bottom:1.5px solid #7B8CA8;transform:rotate(45deg);transition:transform .22s}
+.faq-item[open] summary{color:#1A5CFF}
+.faq-item[open] summary::after{transform:rotate(-135deg)}
+.faq-item p{padding:0 0 14px;font-size:12.5px;line-height:1.7;color:#5A6C8C}
+
+/* 底部 */
+.m-foot{padding:22px 16px;border-top:1px solid #E6EEFA;background:#fff;font-size:12px;line-height:22px;color:#5A6C8C;text-align:center}
+.m-tabbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:flex;height:calc(52px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:#fff;border-top:1px solid #E6EEFA}
+.tb-item{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:52px;font-size:10.5px;color:#7B8CA8}
+.tb-item i{display:block;width:18px;height:18px;border:1.5px solid currentColor;border-radius:5px}
+.tb-item.on{color:#1A5CFF}
+.tb-item:active{background:#F4F8FF}
+
+/* 申请体验模态 */
+.mask{position:fixed;inset:0;z-index:100;background:rgba(6,16,36,.5)}
+.mask[hidden]{display:none}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:110;max-height:88vh;padding:16px 16px calc(16px + env(safe-area-inset-bottom));border-radius:14px 14px 0 0;background:#fff;box-shadow:0 -18px 40px rgba(10,31,68,.2);overflow-y:auto}
+.sheet[hidden]{display:none}
+.sheet.in{animation:sheetUp .26s ease both}
+@keyframes sheetUp{from{transform:translateY(28px);opacity:.6}to{transform:none;opacity:1}}
+.sheet-hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.sheet-hd b{font-size:16px;color:#0F172A}
+.sheet-x{min-width:44px;min-height:44px;font-size:13px;font-weight:600;color:#1A5CFF;text-align:right}
+.field{margin-top:10px}
+.field label{display:block;margin-bottom:4px;font-size:12px;color:#3D4E68}
+.field label em{margin-left:2px;font-style:normal;color:#E5484D}
+.field input,.field select,.field textarea{width:100%;min-height:44px;padding:8px 10px;border:1px solid #DCE7FB;border-radius:9px;background:#FBFDFF;font-family:inherit;font-size:13px;color:#0F172A}
+.field textarea{min-height:72px;resize:vertical}
+.field small{display:none;font-size:11px;color:#E5484D}
+.field.bad input{border-color:#E5484D}
+.field.bad small{display:block}
+.form-err{margin-top:8px;font-size:12px;color:#E5484D}
+.form-err[hidden]{display:none}
+.form-ok{margin-top:8px;font-size:12.5px;color:#0E9F6E}
+.form-ok[hidden]{display:none}
+.sheet-foot{margin-top:14px}
+.sheet-foot .m-btn{width:100%}
+@media (prefers-reduced-motion:reduce){.hero-type .cur{animation:none}}
+</style>
+</head>
+<body id="top" data-landing-version="v3" data-body-archetype="V3-M">
+
+<div class="topbar">
+  <div class="topbar-in">
+    <a class="m-brand" href="http://www.ccunc.com/m-index.html" title="苏柏亚 · 公司官网手机版" aria-label="苏柏亚 · 公司官网手机版"><i aria-hidden="true"></i><span>苏柏亚 · AI 仓储运营</span></a>
+    <button id="navBtn" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="drawer"><i aria-hidden="true"></i><i aria-hidden="true"></i></button>
+  </div>
+</div>
+<div class="drawer-mask" id="drawerMask"></div>
+<aside class="drawer" id="drawer" aria-label="页面目录">
+  <div class="drawer-hd"><span>页面目录</span><button class="drawer-x" type="button" data-apply-close>关闭</button></div>
+  <a class="drawer-link" href="#demo">产品演示</a>
+  <a class="drawer-link" href="#architecture">产品架构</a>
+  <a class="drawer-link" href="#features">产品功能</a>
+  <a class="drawer-link" href="#highlights">产品优势</a>
+  <a class="drawer-link" href="#cases">客户案例</a>
+  <a class="drawer-link" href="#faq">常见咨询</a>
+  <button class="m-btn pri" type="button" data-apply>申请体验</button>
+</aside>
+
+<header class="m-hero" aria-label="首屏">
+  <div class="m-hero-in">
+    <span class="hero-badge">第三方仓 · 多货主共仓</span>
+    <h1 class="hero-title">AI 仓储运营系统</h1>
+    <p class="hero-sub">AI 原生一栈板，五段签到底</p>
+    <div class="hero-chips"><span>签得清</span><span>追得到</span><span>算得准</span></div>
+    <p class="hero-type"><span data-type>一票货只有一个当前状态</span><i class="cur" aria-hidden="true"></i></p>
+    <div class="hero-acts"><a class="m-btn pri" href="https://gitee.com/ccunc-hdd/ympjdf" target="_blank" rel="noopener noreferrer">gitee源码</a><a class="m-btn ghost" href="https://github.com/ccunc-hdd/AIcode/tree/main" target="_blank" rel="noopener noreferrer">github源码</a></div>
+    <p class="hero-desc"><b>8 个子系统 · 36 个模块 · 37 个重点页在线开发</b><br>12 个智能体已按页面挂载，先替人过一遍</p>
+    <p class="hero-trust">8 个子系统 · 37 个在线重点页 · 12 个智能体</p>
+
+    <div class="m-wb" id="mWb" role="group" aria-label="AI 工作台三档演示">
+      <div class="m-wb-bar"><i class="d-r"></i><i class="d-y"></i><i class="d-g"></i><span class="m-wb-url" data-wb-url>dsh.subaiya.cn/workbench/person</span></div>
+      <div class="m-wb-tabs" role="tablist" aria-label="工作台档位">
+        <button class="m-wb-tab on" type="button" role="tab" aria-selected="true" aria-pressed="false" data-wbtab="0">人人</button>
+        <button class="m-wb-tab" type="button" role="tab" aria-selected="false" aria-pressed="false" data-wbtab="1">岗位</button>
+        <button class="m-wb-tab" type="button" role="tab" aria-selected="false" aria-pressed="false" data-wbtab="2">部门</button>
+      </div>
+      <div class="m-wb-main">
+        <div class="wb-screen" data-wbscreen="0">
+          <p class="wb-who">我的库存 · 货主操作员 · 陈静</p>
+          <div class="chat-u">我托管的那批乳品现在还能出多少？</div>
+          <div class="chat-b">可用 96 件，其中 2 批 30 天内到期，建议先出 B-24071。</div>
+          <div class="wb-tools"><div class="wb-tool"><span>在库</span><b>96</b></div><div class="wb-tool"><span>临期</span><b>2</b></div><div class="wb-tool"><span>待确认</span><b>1</b></div></div>
+          <div class="wb-approve"><span>1 条差异待你确认</span><b>确认</b></div>
+        </div>
+        <div class="wb-screen" data-wbscreen="1" hidden>
+          <p class="wb-who">我的收货记录 · 收货验收员 · 李敏</p>
+          <div class="chat-u">今天哪几单还没验收完？</div>
+          <div class="chat-b">3 单在验，RK-0712 已超 26 小时，差异原因待归类。</div>
+          <div class="wb-tools"><div class="wb-tool"><span>在验</span><b>3</b></div><div class="wb-tool"><span>超时</span><b>1</b></div><div class="wb-tool"><span>优先</span><b>2</b></div></div>
+          <div class="wb-approve"><span>1 单超时先办</span><b>确认</b></div>
+        </div>
+        <div class="wb-screen" data-wbscreen="2" hidden>
+          <p class="wb-who">库存与库容总览看板 · 仓储主管 · 张工</p>
+          <div class="chat-u">这个月库容利用率为什么掉了？</div>
+          <div class="chat-b">87.4%，较上周降 2.1 点，空置集中在 2 个恒温库区。</div>
+          <div class="wb-tools"><div class="wb-tool"><span>利用率</span><b>87%</b></div><div class="wb-tool"><span>空置区</span><b>2</b></div><div class="wb-tool"><span>差异</span><b>5 类</b></div></div>
+          <div class="wb-approve"><span>2 项需复核</span><b>确认</b></div>
+        </div>
+      </div>
+      <div class="m-wb-prog"><i data-wb-prog style="width:33%"></i></div>
+    </div>
+  </div>
+</header>
+
+<section class="m-cards" aria-label="内容导航">
+  <div class="m-cards-in">
+    <a class="mc" href="#demo"><b><i aria-hidden="true"></i>产品演示</b><span>四屏真界面走一遍</span></a>
+    <a class="mc" href="#architecture"><b><i aria-hidden="true"></i>产品架构</b><span>角色·模块·三平台</span></a>
+    <a class="mc" href="#features"><b><i aria-hidden="true"></i>产品功能</b><span>五类功能分段看</span></a>
+    <a class="mc" href="#highlights"><b><i aria-hidden="true"></i>产品优势</b><span>四件硬功夫</span></a>
+    <a class="mc" href="#cases"><b><i aria-hidden="true"></i>客户案例</b><span>三种仓型怎么用</span></a>
+    <a class="mc" href="#faq"><b><i aria-hidden="true"></i>常见咨询</b><span>先问最常见的</span></a>
+  </div>
+</section>
+
+<section class="sec sec--stage" id="demo" data-demo="stage" aria-label="产品演示">
+  <div class="wrap">
+    <h2 class="stage-title">产品演示：从一票到货，到一次能对账的签收</h2>
+    <div class="stage-tabs" role="tablist" aria-label="演示场景">
+      <button class="stage-tab on" type="button" role="tab" aria-selected="true">到货验收</button>
+      <button class="stage-tab" type="button" role="tab" aria-selected="false">逐批拆批</button>
+      <button class="stage-tab" type="button" role="tab" aria-selected="false">先进先出</button>
+      <button class="stage-tab" type="button" role="tab" aria-selected="false">AI 接手</button>
+    </div>
+    <div class="stage-frame" id="stageFrame">
+      <div class="stage-bar">
+        <i class="d-r"></i><i class="d-y"></i><i class="d-g"></i>
+        <span class="stage-url" data-url id="stageUrl">demo.sbaiya.local/rk-jk-kb</span>
+        <span class="stage-tools"><button type="button" data-replay id="stageReplay">重播</button><button type="button" data-full id="stageFull">全屏</button></span>
+      </div>
+      <div class="stage-body">
+
+        <div class="sv-app">
+          <div class="sv-brandm"><i aria-hidden="true"></i><span>AI 仓储运营系统</span><b>张工</b></div>
+          <div class="sv-crumb">工作台 / 仓储管理 / 到货验收</div>
+          <div class="sv-acts"><b>筛选</b><b>导出</b><b class="pri">新建</b></div>
+          <div class="sv-kpi">
+            <div class="sk2"><span>待验收</span><b>9</b><em>+3</em></div>
+            <div class="sk2"><span>处理中</span><b>6</b><em>+1</em></div>
+            <div class="sk2"><span>验收准确率</span><b>98.2%</b><em>+0.4</em></div>
+            <div class="sk2"><span>待确认</span><b>2</b><em class="dn">−1</em></div>
+          </div>
+          <div class="sv-card">
+            <div class="sv-ph">入库作业监控看板</div>
+            <div class="sv-tr"><div class="t1"><b>RK-0712</b><i class="s warn">待确认</i></div><div class="t2"><span>华东家电 · 滚筒洗衣机</span><em>李敏</em></div></div>
+            <div class="sv-tr"><div class="t1"><b>RK-0715</b><i class="s">处理中</i></div><div class="t2"><span>鲜丰食品 · 冷链乳品</span><em>张工</em></div></div>
+            <div class="sv-tr"><div class="t1"><b>RK-0718</b><i class="s done">已完成</i></div><div class="t2"><span>恒美日化 · 洗衣液</span><em>李敏</em></div></div>
+            <div class="sv-tr"><div class="t1"><b>RK-0719</b><i class="s">处理中</i></div><div class="t2"><span>华东家电 · 对开门冰箱</span><em>张工</em></div></div>
+            <div class="sv-tr"><div class="t1"><b>RK-0721</b><i class="s warn">待确认</i></div><div class="t2"><span>鲜丰食品 · 速冻面团</span><em>王琳</em></div></div>
+            <div class="sv-tr"><div class="t1"><b>RK-0724</b><i class="s done">已完成</i></div><div class="t2"><span>恒美日化 · 抽纸</span><em>李敏</em></div></div>
+          </div>
+          <div class="sv-card">
+            <div class="sv-ph">处置路径</div>
+            <div class="sv-steps"><i class="on">到货登记</i><i>清点验收</i><i>差异归类</i><i>复核签字</i></div>
+            <div class="sv-chips"><span class="sv-chip warn">待确认 2 条</span><span class="sv-chip">超时 1 单</span></div>
+            <div class="sv-list">
+              <div class="li"><span>RK-0712 到货登记</span><b>09:42</b></div>
+              <div class="li"><span>RK-0715 清点完成</span><b>09:45</b></div>
+              <div class="li"><span>RK-0721 差异待确认</span><b>09:47</b></div>
+            </div>
+          </div>
+          <div class="sv-foot"><span>已加载 6 条</span><span>最后同步 09:47</span><span>第 1 / 4 屏</span></div>
+        </div>
+
+        <div class="sv-app" hidden>
+          <div class="sv-brandm"><i aria-hidden="true"></i><span>AI 仓储运营系统</span><b>李敏</b></div>
+          <div class="sv-crumb">工作台 / 仓储管理 / 逐批拆批</div>
+          <div class="sv-acts"><b>筛选</b><b>导出</b><b class="pri">新建</b></div>
+          <div class="sv-kpi">
+            <div class="sk2"><span>明细行</span><b>100</b><em>+9</em></div>
+            <div class="sk2"><span>处理中</span><b>6</b><em>+1</em></div>
+            <div class="sk2"><span>已拆批</span><b>9</b><em>+2</em></div>
+            <div class="sk2"><span>待确认</span><b>2</b><em class="dn">−1</em></div>
+          </div>
+          <div class="sv-card">
+            <div class="sv-ph">入库批次预分配</div>
+            <div class="sv-tr"><div class="t1"><b>B-24071</b><i class="s">处理中</i></div><div class="t2"><span>冷链乳品 · 鲜丰</span><em>2027-03-31</em></div></div>
+            <div class="sv-tr"><div class="t1"><b>B-24072</b><i class="s warn">待确认</i></div><div class="t2"><span>速冻面团 · 鲜丰</span><em>2027-01-18</em></div></div>
+            <div class="sv-tr"><div class="t1"><b>B-24075</b><i class="s done">已完成</i></div><div class="t2"><span>洗衣液 · 恒美</span><em>2028-06-30</em></div></div>
+            <div class="sv-tr"><div class="t1"><b>B-24078</b><i class="s warn">待确认</i></div><div class="t2"><span>滚筒洗衣机 · 华东</span><em>无到期</em></div></div>
+            <div class="sv-tr"><div class="t1"><b>B-24081</b><i class="s">处理中</i></div><div class="t2"><span>对开门冰箱 · 华东</span><em>无到期</em></div></div>
+            <div class="sv-tr"><div class="t1"><b>B-24083</b><i class="s done">已完成</i></div><div class="t2"><span>抽纸 · 恒美</span><em>2029-02-28</em></div></div>
+          </div>
+          <div class="sv-card">
+            <div class="sv-ph">处置路径</div>
+            <div class="sv-steps"><i class="on">选单</i><i>逐行拆批</i><i>校验合计</i><i>预置上架</i></div>
+            <div class="sv-chips"><span class="sv-chip warn">待确认 2 条</span><span class="sv-chip">1 行合计不符</span></div>
+            <div class="sv-list">
+              <div class="li"><span>RK-0715 拆出 3 批</span><b>09:50</b></div>
+              <div class="li"><span>合计 96 校验通过</span><b>09:52</b></div>
+              <div class="li"><span>RK-0712 缺 2 行日期</span><b>09:54</b></div>
+            </div>
+          </div>
+          <div class="sv-foot"><span>已加载 6 条</span><span>最后同步 09:54</span><span>第 2 / 4 屏</span></div>
+        </div>
+
+        <div class="sv-app" hidden>
+          <div class="sv-brandm"><i aria-hidden="true"></i><span>AI 仓储运营系统</span><b>王琳</b></div>
+          <div class="sv-crumb">工作台 / 仓储管理 / 先进先出</div>
+          <div class="sv-acts"><b>筛选</b><b>导出</b><b class="pri">新建</b></div>
+          <div class="sv-kpi">
+            <div class="sk2"><span>待分配</span><b>12</b><em>+3</em></div>
+            <div class="sk2"><span>处理中</span><b>6</b><em>0</em></div>
+            <div class="sk2"><span>短量行</span><b>2</b><em class="dn">+1</em></div>
+            <div class="sk2"><span>待确认</span><b>2</b><em class="dn">−1</em></div>
+          </div>
+          <div class="sv-card">
+            <div class="sv-ph">拣货波次编排</div>
+            <div class="sv-tr"><div class="t1"><b>CK-2201</b><i class="s">处理中</i></div><div class="t2"><span>望京店 · 乳品</span><em>可用 96</em></div></div>
+            <div class="sv-tr"><div class="t1"><b>CK-2203</b><i class="s warn">待确认</i></div><div class="t2"><span>中关村店 · 速冻</span><em>可用 48</em></div></div>
+            <div class="sv-tr"><div class="t1"><b>CK-2205</b><i class="s done">已完成</i></div><div class="t2"><span>双井店 · 日用</span><em>可用 220</em></div></div>
+            <div class="sv-tr"><div class="t1"><b>CK-2207</b><i class="s">处理中</i></div><div class="t2"><span>望京店 · 家电</span><em>可用 12</em></div></div>
+            <div class="sv-tr"><div class="t1"><b>CK-2209</b><i class="s done">已完成</i></div><div class="t2"><span>通州店 · 纸品</span><em>可用 300</em></div></div>
+            <div class="sv-tr"><div class="t1"><b>CK-2211</b><i class="s warn">待确认</i></div><div class="t2"><span>中关村店 · 乳品</span><em>可用 36</em></div></div>
+          </div>
+          <div class="sv-card">
+            <div class="sv-ph">处置路径</div>
+            <div class="sv-steps"><i class="on">选波次</i><i>先出分配</i><i>复核拣货</i><i>交接派车</i></div>
+            <div class="sv-chips"><span class="sv-chip warn">待确认 2 条</span><span class="sv-chip">2 行短量</span></div>
+            <div class="sv-list">
+              <div class="li"><span>CK-2201 分配 3 批</span><b>10:02</b></div>
+              <div class="li"><span>短量 2 行已标</span><b>10:05</b></div>
+              <div class="li"><span>CK-2203 待主管确认</span><b>10:08</b></div>
+            </div>
+          </div>
+          <div class="sv-foot"><span>已加载 6 条</span><span>最后同步 10:08</span><span>第 3 / 4 屏</span></div>
+        </div>
+
+        <div class="sv-app" hidden>
+          <div class="sv-brandm"><i aria-hidden="true"></i><span>AI 仓储运营系统</span><b>张工</b></div>
+          <div class="sv-crumb">工作台 / 仓储管理 / AI 接手</div>
+          <div class="sv-acts"><b>筛选</b><b>导出</b><b class="pri">新建</b></div>
+          <div class="sv-kpi">
+            <div class="sk2"><span>承接环节</span><b>9</b><em>+2</em></div>
+            <div class="sk2"><span>处理中</span><b>6</b><em>+1</em></div>
+            <div class="sk2"><span>采纳率</span><b>92%</b><em>+3</em></div>
+            <div class="sk2"><span>待确认</span><b>2</b><em class="dn">−1</em></div>
+          </div>
+          <div class="sv-card">
+            <div class="sv-ph">智能体候选待确认</div>
+            <div class="sv-tr"><div class="t1"><b>CK-2201</b><i class="s warn">待确认</i></div><div class="t2"><span>先进先出：先出 B-24071</span><em>仓储主管</em></div></div>
+            <div class="sv-tr"><div class="t1"><b>RK-0712</b><i class="s warn">待确认</i></div><div class="t2"><span>差异原因：短少（高）</span><em>收货验收员</em></div></div>
+            <div class="sv-tr"><div class="t1"><b>KN-0913</b><i class="s">处理中</i></div><div class="t2"><span>盘点差异：盘亏 4 件</span><em>仓储主管</em></div></div>
+            <div class="sv-tr"><div class="t1"><b>KH-0518</b><i class="s done">已完成</i></div><div class="t2"><span>可受理 1 200 板</span><em>仓储主管</em></div></div>
+            <div class="sv-tr"><div class="t1"><b>CK-2211</b><i class="s done">已完成</i></div><div class="t2"><span>签收差异：破损 2 件</span><em>配送调度员</em></div></div>
+            <div class="sv-tr"><div class="t1"><b>RK-0719</b><i class="s">处理中</i></div><div class="t2"><span>批次效期：2027-03-31</span><em>收货验收员</em></div></div>
+          </div>
+          <div class="sv-card">
+            <div class="sv-ph">处置路径</div>
+            <div class="sv-steps"><i class="on">人发起</i><i>智能体核对</i><i>人确认</i><i>回写留痕</i></div>
+            <div class="sv-chips"><span class="sv-chip warn">待确认 2 条</span><span class="sv-chip">12 个智能体在线</span></div>
+            <div class="sv-list">
+              <div class="li"><span>分配候选已生成</span><b>10:12</b></div>
+              <div class="li"><span>差异原因待确认</span><b>10:14</b></div>
+              <div class="li"><span>采纳 92% 已留痕</span><b>10:16</b></div>
+            </div>
+          </div>
+          <div class="sv-foot"><span>已加载 6 条</span><span>最后同步 10:16</span><span>第 4 / 4 屏</span></div>
+        </div>
+
+      </div>
+      <div class="stage-foot"><div class="prog"><i data-prog style="width:25%"></i></div><span data-count>场景 1 / 4 · 自动推进中</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--arch" id="architecture" aria-label="产品架构">
+  <div class="wrap">
+    <div class="arch-tabs" role="tablist" aria-label="产品架构">
+      <button class="arch-tab on" type="button" role="tab" aria-selected="true" data-arch-tab="arch">功能架构</button>
+      <button class="arch-tab" type="button" role="tab" aria-selected="false" data-arch-tab="value">作用价值</button>
+      <button class="arch-tab" type="button" role="tab" aria-selected="false" data-arch-tab="flow">业务全流程</button>
+    </div>
+
+    <div class="arch-panel" data-arch-panel="arch">
+      <div class="ar-block">
+        <div class="ar-h">前台工作中心 · 7 个角色</div>
+        <div class="ar-chips"><span class="arch-chip">货主企业操作员</span><span class="arch-chip">门店收货员</span><span class="arch-chip">收货验收员</span><span class="arch-chip">库内作业员</span><span class="arch-chip">仓储主管</span><span class="arch-chip">配送调度员</span><span class="arch-chip">仓储客服专员</span></div>
+      </div>
+      <div class="ar-block">
+        <div class="ar-h">基础数据 · 8 类</div>
+        <div class="ar-chips"><span class="arch-chip">货主客户</span><span class="arch-chip">货主合同</span><span class="arch-chip">库房</span><span class="arch-chip">库位</span><span class="arch-chip">货物档案</span><span class="arch-chip">批次效期</span><span class="arch-chip">承运商</span><span class="arch-chip">门店</span></div>
+      </div>
+      <div class="ar-block">
+        <div class="ar-h">业务模块 · 6 组</div>
+        <div class="ar-mod"><div class="ar-mod-hd">基础数据</div><div class="ar-chips"><span class="arch-chip">货主客户</span><span class="arch-chip">库房库位</span><span class="arch-chip">货物档案</span></div></div>
+        <div class="ar-mod"><div class="ar-mod-hd">入库作业</div><div class="ar-chips"><span class="arch-chip">入库单</span><span class="arch-chip">入库明细</span><span class="arch-chip">收货验收记录</span></div></div>
+        <div class="ar-mod"><div class="ar-mod-hd">库内与库存</div><div class="ar-chips"><span class="arch-chip">库存台账</span><span class="arch-chip">库存流水</span><span class="arch-chip">移库与盘点</span></div></div>
+        <div class="ar-mod"><div class="ar-mod-hd">出库配送</div><div class="ar-chips"><span class="arch-chip">出库单</span><span class="arch-chip">配送单</span><span class="arch-chip">签收记录</span></div></div>
+        <div class="ar-mod"><div class="ar-mod-hd">客户服务端</div><div class="ar-chips"><span class="arch-chip">库容分配单</span><span class="arch-chip">委托与申请</span><span class="arch-chip">作业任务单</span></div></div>
+        <div class="ar-mod"><div class="ar-mod-hd">客服与售后</div><div class="ar-chips"><span class="arch-chip">常见问题</span><span class="arch-chip">客服工单</span><span class="arch-chip">满意度评价</span></div></div>
+      </div>
+      <div class="ar-block">
+        <div class="ar-h">统计分析 · 8 张</div>
+        <ul class="stats-list"><li>入库作业监控看板</li><li>库存健康度看板</li><li>配送时效看板</li><li>货主库存与在途看板</li><li>库容利用率分析</li><li>服务差异统计</li><li>库存周转分析</li><li>作业效率分析</li></ul>
+      </div>
+      <div class="ar-block">
+        <div class="ar-h">后台支撑中心 · 三平台</div>
+        <div class="pf-row"><b>慧点点智能开发平台</b><p>十大引擎 · 三大资产 · 七阶段 SOP</p></div>
+        <div class="pf-row"><b>AI 工作台</b><p>伴随式 · 源生 · 人机共决</p></div>
+        <div class="pf-row"><b>AI 中台</b><p>五库 · MCP 工具 · 全程可审计</p></div>
+      </div>
+    </div>
+
+    <div class="arch-panel" data-arch-panel="value" hidden>
+      <div class="value-card"><i>01</i><div><b>一票一状态</b><p>六个交接点写在同一张单据链上，谁办的都查得到</p></div></div>
+      <div class="value-card"><i>02</i><div><b>差异当场定责</b><p>应收实收同屏比对，原因候选先出、人来点头</p></div></div>
+      <div class="value-card"><i>03</i><div><b>临期先出门</b><p>先进先出按效期排，短量行与替代批次逐行标出</p></div></div>
+      <div class="value-card"><i>04</i><div><b>库容一处核定</b><p>合同库容与库位占用同源，改完即重算差异行</p></div></div>
+      <div class="value-card"><i>05</i><div><b>AI 工作台接手</b><p>业务页右下角一句话，智能体查、校、归类</p></div></div>
+      <div class="value-card"><i>06</i><div><b>七个智能体先过一遍</b><p>只读不写，结论等人确认才落库并留操作人</p></div></div>
+      <div class="value-card"><i>07</i><div><b>底座改得动</b><p>仓型、预警天数、差异字典改一次，页面同步生效</p></div></div>
+      <div class="value-card"><i>08</i><div><b>套件按仓复用</b><p>八个套件只引用不搬表，新仓按字典与角色重配</p></div></div>
+      <div class="value-card"><i>09</i><div><b>用户端只看自己</b><p>货主看在库与委托，门店看要货与签收，范围到人</p></div></div>
+    </div>
+
+    <div class="arch-panel" data-arch-panel="flow" hidden>
+      <div class="lf-tech"><span>云计算</span><span>物联网</span><span>大数据</span><span>人工智能</span></div>
+      <ul class="tl">
+        <li><b><em>01</em>货主建档</b><p>合同、库容、货物与承运商一次录全</p></li>
+        <li><b><em>02</em>到货验收</b><p>应收实收同屏比对，差异当场归类</p></li>
+        <li><b><em>03</em>逐批拆批</b><p>合计等于应收才让提交，到期日进单</p></li>
+        <li><b><em>04</em>在库保管</b><p>台账与流水同步，移库盘点可追溯</p></li>
+        <li><b><em>05</em>拣货复核</b><p>按效期出分配，复核台逐件过</p></li>
+        <li><b><em>06</em>配送签收</b><p>派车交接留字，签收差异逐单登记</p></li>
+        <li><b><em>07</em>用户端办理</b><p>货主看在库与委托，门店看要货签收</p></li>
+        <li><b><em>08</em>分析复盘</b><p>六段口径汇总，差异与时效按月看</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--features" id="features" aria-label="产品功能">
+  <div class="wrap">
+    <h2 class="sec-title">产品功能：八个子系统覆盖收货、在库、出库与服务</h2>
+        <div class="feat-tabs" role="tablist" aria-label="产品功能">
+      <button class="feat-tab on" type="button" role="tab" aria-selected="true" data-feat-tab="0">基础数据</button>
+      <button class="feat-tab" type="button" role="tab" aria-selected="false" data-feat-tab="1">入库作业</button>
+      <button class="feat-tab" type="button" role="tab" aria-selected="false" data-feat-tab="2">库内作业与库存</button>
+      <button class="feat-tab" type="button" role="tab" aria-selected="false" data-feat-tab="3">出库配送</button>
+      <button class="feat-tab" type="button" role="tab" aria-selected="false" data-feat-tab="4">客户服务端</button>
+      <button class="feat-tab" type="button" role="tab" aria-selected="false" data-feat-tab="5">客服与售后</button>
+      <button class="feat-tab" type="button" role="tab" aria-selected="false" data-feat-tab="6">经营分析</button>
+      <button class="feat-tab" type="button" role="tab" aria-selected="false" data-feat-tab="7">门户网站</button>
+      <button class="feat-tab wide" type="button" role="tab" aria-selected="false" data-feat-tab="8">AI 智能体</button>
+    </div>
+
+    <div class="feat-panel" data-feat-panel="0">
+      <h3 class="feat-h3">档案与合同统一建档，库容一处核定</h3>
+      <p class="feat-p">五类档案与合同库容是全部作业的分母</p>
+      <div class="feat-cards">
+        <div class="card"><h4>货主与合同</h4><p>合同库容必填，到期日提醒</p></div>
+        <div class="card"><h4>库房与库位</h4><p>库区、属性、容量按位编排</p></div>
+        <div class="card"><h4>货物与承运商</h4><p>批次口径与服务范围</p></div>
+        <div class="card"><h4>库容校验</h4><p>超收标红，差异行当场给</p></div>
+      </div>
+      <div class="shot" role="img" aria-label="基础数据 界面示意">
+        <div class="shot-bar"><i></i><i></i><i></i><span>demo.sbaiya.local</span></div>
+        <div class="shot-body"><div class="shot-li"><span>货主客户</span><b>42</b></div><div class="shot-li"><span>库房</span><b>3 · 库位 1 860</b></div><div class="shot-li"><span>合同库容</span><b>68% 已锁定</b></div><div class="shot-li"><span>待补档案</span><b>2 条</b></div></div>
+      </div>
+    </div>
+    <div class="feat-panel" data-feat-panel="1" hidden>
+      <h3 class="feat-h3">到货登记、逐批拆批与差异定责</h3>
+      <p class="feat-p">一张入库单从预约到验收在同一页走完</p>
+      <div class="feat-cards">
+        <div class="card"><h4>到货登记</h4><p>预约、核单与实收同屏</p></div>
+        <div class="card"><h4>逐批拆批</h4><p>按批登记生产与到期日</p></div>
+        <div class="card"><h4>差异定责</h4><p>应收实收比对，原因候选</p></div>
+        <div class="card"><h4>超时告警</h4><p>超阈值标红并可下钻</p></div>
+      </div>
+      <div class="shot" role="img" aria-label="入库作业 界面示意">
+        <div class="shot-bar"><i></i><i></i><i></i><span>demo.sbaiya.local</span></div>
+        <div class="shot-body"><div class="shot-li"><span>待验收</span><b>9</b></div><div class="shot-li"><span>今日到货</span><b>12</b></div><div class="shot-li"><span>差异行</span><b>2</b></div><div class="shot-li"><span>超时</span><b>1</b></div></div>
+      </div>
+    </div>
+    <div class="feat-panel" data-feat-panel="2" hidden>
+      <h3 class="feat-h3">台账、流水、移库与盘点同源</h3>
+      <p class="feat-p">每一次数量变动都写一条可追溯流水</p>
+      <div class="feat-cards">
+        <div class="card"><h4>库存台账</h4><p>按货主、批次、库位核算</p></div>
+        <div class="card"><h4>变动流水</h4><p>每次数量变化写流水</p></div>
+        <div class="card"><h4>移库编排</h4><p>先核可用量再选库位</p></div>
+        <div class="card"><h4>盘点复核</h4><p>盘盈盘亏分类并排优先级</p></div>
+      </div>
+      <div class="shot" role="img" aria-label="库内作业与库存 界面示意">
+        <div class="shot-bar"><i></i><i></i><i></i><span>demo.sbaiya.local</span></div>
+        <div class="shot-body"><div class="shot-li"><span>库存</span><b>SKU 1 240</b></div><div class="shot-li"><span>今日流水</span><b>86</b></div><div class="shot-li"><span>移库单</span><b>4</b></div><div class="shot-li"><span>待复核</span><b>2</b></div></div>
+      </div>
+    </div>
+    <div class="feat-panel" data-feat-panel="3" hidden>
+      <h3 class="feat-h3">先进先出、波次拣货与签收差异</h3>
+      <p class="feat-p">短拣在复核台暴露，签收差异逐单定责</p>
+      <div class="feat-cards">
+        <div class="card"><h4>先进先出</h4><p>按批次效期出分配方案</p></div>
+        <div class="card"><h4>波次拣货</h4><p>按路线与波次组织拣货</p></div>
+        <div class="card"><h4>派车交接</h4><p>按服务范围与车型派车</p></div>
+        <div class="card"><h4>签收差异</h4><p>应发实收比对并定责</p></div>
+      </div>
+      <div class="shot" role="img" aria-label="出库配送 界面示意">
+        <div class="shot-bar"><i></i><i></i><i></i><span>demo.sbaiya.local</span></div>
+        <div class="shot-body"><div class="shot-li"><span>待分配</span><b>12</b></div><div class="shot-li"><span>波次</span><b>3</b></div><div class="shot-li"><span>在途</span><b>5</b></div><div class="shot-li"><span>差异</span><b>2</b></div></div>
+      </div>
+    </div>
+    <div class="feat-panel" data-feat-panel="4" hidden>
+      <h3 class="feat-h3">货主与门店自助办理，进度同源</h3>
+      <p class="feat-p">委托、申请、任务与库存记录一处办理</p>
+      <div class="feat-cards">
+        <div class="card"><h4>库容分配</h4><p>按合同库容推可受理量</p></div>
+        <div class="card"><h4>入库委托</h4><p>货主自助提交与撤销</p></div>
+        <div class="card"><h4>出库与要货</h4><p>出库申请与门店要货</p></div>
+        <div class="card"><h4>作业任务</h4><p>领取任务并回填作业记录</p></div>
+      </div>
+      <div class="shot" role="img" aria-label="客户服务端 界面示意">
+        <div class="shot-bar"><i></i><i></i><i></i><span>demo.sbaiya.local</span></div>
+        <div class="shot-body"><div class="shot-li"><span>待受理</span><b>6</b></div><div class="shot-li"><span>今日委托</span><b>4</b></div><div class="shot-li"><span>待领取</span><b>3</b></div><div class="shot-li"><span>我的库存</span><b>18</b></div></div>
+      </div>
+    </div>
+    <div class="feat-panel" data-feat-panel="5" hidden>
+      <h3 class="feat-h3">常见问题、工单受理与满意度</h3>
+      <p class="feat-p">提问与投诉进统一工单池，答复留痕</p>
+      <div class="feat-cards">
+        <div class="card"><h4>常见问题</h4><p>按分类维护标准答复</p></div>
+        <div class="card"><h4>工单受理</h4><p>受理、分类与派岗</p></div>
+        <div class="card"><h4>工单答复</h4><p>答复、回访与状态流转</p></div>
+        <div class="card"><h4>满意度评价</h4><p>评价回收并进服务分析</p></div>
+      </div>
+      <div class="shot" role="img" aria-label="客服与售后 界面示意">
+        <div class="shot-bar"><i></i><i></i><i></i><span>demo.sbaiya.local</span></div>
+        <div class="shot-body"><div class="shot-li"><span>待受理</span><b>3</b></div><div class="shot-li"><span>处理中</span><b>5</b></div><div class="shot-li"><span>今日答复</span><b>8</b></div><div class="shot-li"><span>满意度</span><b>96%</b></div></div>
+      </div>
+    </div>
+    <div class="feat-panel" data-feat-panel="6" hidden>
+      <h3 class="feat-h3">指标口径统一，四个主题可下钻</h3>
+      <p class="feat-p">周转、库容、效率与服务差异同口径</p>
+      <div class="feat-cards">
+        <div class="card"><h4>指标口径</h4><p>分子分母与取数范围可查</p></div>
+        <div class="card"><h4>库存周转</h4><p>按货主与品类下钻</p></div>
+        <div class="card"><h4>库容利用率</h4><p>按库区与库位分层</p></div>
+        <div class="card"><h4>作业效率</h4><p>按班组与作业类型对比</p></div>
+      </div>
+      <div class="shot" role="img" aria-label="经营分析 界面示意">
+        <div class="shot-bar"><i></i><i></i><i></i><span>demo.sbaiya.local</span></div>
+        <div class="shot-body"><div class="shot-li"><span>口径</span><b>12 项</b></div><div class="shot-li"><span>周转</span><b>6.8 次</b></div><div class="shot-li"><span>库容</span><b>82%</b></div><div class="shot-li"><span>效率</span><b>94%</b></div></div>
+      </div>
+    </div>
+    <div class="feat-panel" data-feat-panel="7" hidden>
+      <h3 class="feat-h3">服务目录、可租库容与展示栏目</h3>
+      <p class="feat-p">游客只读，内容到库房级并脱敏</p>
+      <div class="feat-cards">
+        <div class="card"><h4>服务目录</h4><p>按服务类型组织目录</p></div>
+        <div class="card"><h4>可租库容</h4><p>库房级可租量与面积</p></div>
+        <div class="card"><h4>服务展示</h4><p>对外展示仓与服务能力</p></div>
+        <div class="card"><h4>栏目上架</h4><p>栏目草稿脱敏后上架</p></div>
+      </div>
+      <div class="shot" role="img" aria-label="门户网站 界面示意">
+        <div class="shot-bar"><i></i><i></i><i></i><span>demo.sbaiya.local</span></div>
+        <div class="shot-body"><div class="shot-li"><span>可租库房</span><b>3</b></div><div class="shot-li"><span>可租面积</span><b>1 860 ㎡</b></div><div class="shot-li"><span>栏目</span><b>6</b></div><div class="shot-li"><span>待上架</span><b>1</b></div></div>
+      </div>
+    </div>
+    <div class="feat-panel" data-feat-panel="8" hidden>
+      <h3 class="feat-h3">十二个智能体在页面里先替人过一遍</h3>
+      <p class="feat-p">只读不写，结论由业务角色确认后落库</p>
+      <div class="feat-cards">
+        <div class="card"><h4>建档核对</h4><p>必填与到期项逐条比对</p></div>
+        <div class="card"><h4>批次效期</h4><p>从随货单据提批次候选</p></div>
+        <div class="card"><h4>验收差异</h4><p>差异原因候选与复核标记</p></div>
+        <div class="card"><h4>先进先出</h4><p>按效期出分配方案</p></div>
+      </div>
+      <div class="shot" role="img" aria-label="AI 智能体 界面示意">
+        <div class="shot-bar"><i></i><i></i><i></i><span>demo.sbaiya.local</span></div>
+        <div class="shot-body"><div class="shot-li"><span>智能体</span><b>12</b></div><div class="shot-li"><span>今日建议</span><b>26</b></div><div class="shot-li"><span>已采纳</span><b>19</b></div><div class="shot-li"><span>待确认</span><b>7</b></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--highlights" id="highlights" aria-label="产品优势">
+  <div class="wrap">
+    <h2 class="sec-title">产品优势</h2>
+    <div class="hl-tabs" role="tablist" aria-label="产品优势">
+      <button class="hl-tab on" type="button" role="tab" aria-selected="true">智能自动</button>
+      <button class="hl-tab" type="button" role="tab" aria-selected="false">智能整合</button>
+      <button class="hl-tab" type="button" role="tab" aria-selected="false">灵活强大</button>
+      <button class="hl-tab" type="button" role="tab" aria-selected="false">双交付</button>
+    </div>
+
+    <div class="hl-panel">
+      <h3 class="hl-h3">智能自动</h3>
+      <p class="hl-p">AI 工作台按 SOP 把固定环节接管，人只做最后确认</p>
+      <ul class="hl-points"><li>人人 / 岗位 / 部门三档工作台</li><li>会话可续、可回放、可审计</li><li>写操作先审后执行</li></ul>
+      <div class="hl-metric"><b class="hl-num" data-to="7">7</b><span>个智能体已可调用</span><div class="spark" role="img" aria-label="指标量级示意"><i style="height:40%"></i><i style="height:62%"></i><i style="height:48%"></i><i style="height:80%"></i><i style="height:56%"></i><i style="height:92%"></i><i style="height:70%"></i></div></div>
+    </div>
+
+    <div class="hl-panel" hidden>
+      <h3 class="hl-h3">智能整合</h3>
+      <p class="hl-p">伴随式 AI 嵌在业务页右下角，知识库与 Skill 按场景挂载</p>
+      <ul class="hl-points"><li>按钮只注入有页面关联的页</li><li>同一实例多页共用</li><li>四要素按仓改配置</li></ul>
+      <div class="hl-metric"><b class="hl-num" data-to="5">5</b><span>个子系统已挂载入口</span><div class="spark" role="img" aria-label="指标量级示意"><i style="height:34%"></i><i style="height:58%"></i><i style="height:72%"></i><i style="height:44%"></i><i style="height:66%"></i><i style="height:50%"></i><i style="height:84%"></i></div></div>
+    </div>
+
+    <div class="hl-panel" hidden>
+      <h3 class="hl-h3">灵活强大</h3>
+      <p class="hl-p">十大引擎托底，改字段、改口径不用等排期</p>
+      <ul class="hl-points"><li>36 个模型、95 个生成页</li><li>字典改一处，列表与下拉同步</li><li>AI 工作台按租约做二次适配</li></ul>
+      <div class="hl-metric"><b class="hl-num" data-to="8">8</b><span>个标准套件</span><div class="spark" role="img" aria-label="指标量级示意"><i style="height:46%"></i><i style="height:70%"></i><i style="height:38%"></i><i style="height:88%"></i><i style="height:54%"></i><i style="height:76%"></i><i style="height:60%"></i></div></div>
+    </div>
+
+    <div class="hl-panel" hidden>
+      <h3 class="hl-h3">双交付</h3>
+      <p class="hl-p">交付一套能用的系统，也交付一套能自己长的底座</p>
+      <ul class="hl-points"><li>系统 + 底座一起交</li><li>目标应用自行配组织与权限</li><li>自主可控，不锁定供应商</li></ul>
+      <div class="hl-metric"><b class="hl-num" data-to="5">5</b><span>个子系统已上线</span><div class="spark" role="img" aria-label="指标量级示意"><i style="height:52%"></i><i style="height:40%"></i><i style="height:68%"></i><i style="height:84%"></i><i style="height:58%"></i><i style="height:74%"></i><i style="height:46%"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--cases" id="cases" aria-label="客户案例">
+  <div class="wrap">
+    <h2 class="sec-title">客户案例</h2>
+    <div class="case-tabs" role="tablist" aria-label="客户案例">
+      <button class="case-tab on" type="button" role="tab" aria-selected="true"><i>01</i>多货主第三方仓 · 日均 40 单</button>
+      <button class="case-tab" type="button" role="tab" aria-selected="false"><i>02</i>区域冷链仓 · 三温区</button>
+      <button class="case-tab" type="button" role="tab" aria-selected="false"><i>03</i>仓配一体 · 十二门店</button>
+    </div>
+
+    <div class="case-panel">
+      <div class="case-tag"><b>场景</b><p>十到五十个货主共仓，月台一次到货多单</p></div>
+      <div class="case-tag"><b>做法</b><p>到货同屏登记、逐批拆批、差异当场归类</p></div>
+      <div class="case-tag"><b>成效</b><p>验收与对账并到同一次签字</p></div>
+      <div class="case-tag"><b>可复制</b><p>先上入库作业与库存台账两段</p></div>
+    </div>
+
+    <div class="case-panel" hidden>
+      <div class="case-tag"><b>场景</b><p>冷藏、冷冻、恒温三区混存，效期按天算</p></div>
+      <div class="case-tag"><b>做法</b><p>批次效期进单、先进先出排批、临期提示</p></div>
+      <div class="case-tag"><b>成效</b><p>先出后进基本不再发生</p></div>
+      <div class="case-tag"><b>可复制</b><p>从批次口径与库位存放属性开始</p></div>
+    </div>
+
+    <div class="case-panel" hidden>
+      <div class="case-tag"><b>场景</b><p>一个仓给十二家门店配货，签收差异常见</p></div>
+      <div class="case-tag"><b>做法</b><p>波次拣货、派车交接、签收差异逐单登记</p></div>
+      <div class="case-tag"><b>成效</b><p>短拣在复核台就暴露</p></div>
+      <div class="case-tag"><b>可复制</b><p>先跑通出库到签收一条线</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--faq" id="faq" aria-label="常见咨询">
+  <div class="wrap">
+    <h2 class="sec-title">常见咨询</h2>
+    <details class="faq-item" open><summary>我们已经在用一套仓储软件，能只换一部分吗？</summary><p>可以。八个套件独立打包，先上入库与库存两段，其它按需再加。</p></details>
+    <details class="faq-item"><summary>批次和效期当时没记，事后能补吗？</summary><p>能补但留痕。缺批次的行标待确认，补完才允许提交。</p></details>
+    <details class="faq-item"><summary>智能体会不会自己改库存？</summary><p>不会。智能体只读，结论由人点确认后落库，并记操作人与时间。</p></details>
+    <details class="faq-item"><summary>货主和门店能自己查进度吗？</summary><p>能。用户端只看本人数据，货主看在库与委托，门店看要货与签收。</p></details>
+    <details class="faq-item"><summary>手机能用吗，作业员在库内怎么操作？</summary><p>重点页本期交付电脑版；我的任务、我的库存等用户端页面手机可办。</p></details>
+  </div>
+</section>
+
+<footer class="m-foot" aria-label="页脚">
+  <p>北京苏柏亚科技有限公司</p>
+  <p>京公网安备 11011502006198号 · 京ICP备14033798号</p>
+  <p>010-60935298 · 4006630810</p>
+</footer>
+
+<nav class="m-tabbar" aria-label="底部导航">
+  <a class="tb-item on" href="#top" data-tab="home"><i aria-hidden="true"></i><span>首页</span></a>
+  <a class="tb-item" href="#features" data-tab="product"><i aria-hidden="true"></i><span>产品</span></a>
+  <a class="tb-item" href="#architecture" data-tab="plan"><i aria-hidden="true"></i><span>方案</span></a>
+  <button class="tb-item" type="button" data-apply data-tab="me"><i aria-hidden="true"></i><span>我的</span></button>
+</nav>
+
+<div class="mask" id="applyMask" hidden></div>
+<div class="sheet" id="applySheet" role="dialog" aria-modal="true" aria-label="申请体验" hidden>
+  <div class="sheet-hd"><b>申请体验</b><button class="sheet-x" type="button" data-apply-close>关闭</button></div>
+  <form id="applyForm" data-apply-endpoint="http://119.45.33.81/prod-api/api/lc/data-service/visitor_lc_sqsy_submit" data-apply-prefix="【仓储管理系统】">
+    <div class="field"><label>姓名<em>*</em></label><input name="name" type="text" placeholder="怎么称呼您" autocomplete="name"><small></small></div>
+    <div class="field"><label>手机号<em>*</em></label><input name="phone" type="tel" placeholder="11 位手机号" inputmode="numeric"><small></small></div>
+    <div class="field"><label>公司名称<em>*</em></label><input name="company" type="text" placeholder="单位全称"><small></small></div>
+    <div class="field"><label>所属行业</label><select name="industry"><option value="">请选择</option><option>第三方合同仓储</option><option>冷链仓储</option><option>仓配一体</option><option>电商仓</option><option>制造业备件仓</option><option>其它</option></select><small></small></div>
+    <div class="field"><label>企业规模</label><select name="scale"><option value="">请选择</option><option>50 人以下</option><option>50-200 人</option><option>200-500 人</option><option>500-1000 人</option><option>1000 人以上</option></select><small></small></div>
+    <div class="field"><label>业务场景与需求</label><textarea name="scene" rows="3" placeholder="货主数、仓型与库区数、日均到货与出库单量"></textarea><small></small></div>
+    <p class="form-err" id="applyErr" hidden></p>
+    <div class="sheet-foot"><button class="m-btn pri" id="applySubmit" type="submit">提交申请</button><span class="form-ok" id="applyOk" hidden>您的申请已提交，工作人员会尽快和您联系</span></div>
+  </form>
+</div>
+
+<script src="https://js.users.51.la/21236331.js" async></script>
+<script>
+(function () {
+  'use strict';
+  var d = document;
+  function each(list, fn) { for (var i = 0; i < list.length; i += 1) { fn(list[i], i); } }
+  function on(el, type, fn) { if (el) { el.addEventListener(type, fn); } }
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var navBtn = d.getElementById('navBtn');
+  var drawer = d.getElementById('drawer');
+  var drawerMask = d.getElementById('drawerMask');
+  var applyMask = d.getElementById('applyMask');
+  var applySheet = d.getElementById('applySheet');
+  var applyForm = d.getElementById('applyForm');
+  var applyTrigger = null;
+  var drawerLast = null;
+
+  function syncScrollLock() {
+    var locked = false;
+    if (drawer && drawer.classList.contains('on')) { locked = true; }
+    if (applySheet && !applySheet.hidden) { locked = true; }
+    d.body.style.overflow = locked ? 'hidden' : '';
+  }
+
+  function setDrawer(open) {
+    if (!drawer) { return; }
+    drawer.classList.toggle('on', open);
+    if (drawerMask) { drawerMask.classList.toggle('on', open); }
+    if (navBtn) { navBtn.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+    if (open) { drawerLast = d.activeElement; }
+    syncScrollLock();
+    if (!open && drawerLast && drawerLast.focus) {
+      try { drawerLast.focus(); } catch (e) { }
+    }
+  }
+
+  function applyOpen() {
+    if (!applySheet) { return; }
+    applyTrigger = d.activeElement;
+    applySheet.hidden = false;
+    if (applyMask) { applyMask.hidden = false; }
+    applySheet.classList.add('in');
+    syncScrollLock();
+    var first = applyForm ? applyForm.querySelector('input') : null;
+    if (first) {
+      window.setTimeout(function () {
+        try { first.focus(); } catch (e) { }
+      }, 260);
+    }
+  }
+
+  function applyClose() {
+    if (!applySheet || applySheet.hidden) { return; }
+    applySheet.hidden = true;
+    applySheet.classList.remove('in');
+    if (applyMask) { applyMask.hidden = true; }
+    syncScrollLock();
+    if (applyTrigger && applyTrigger.focus) {
+      try { applyTrigger.focus(); } catch (e) { }
+    }
+  }
+
+  on(navBtn, 'click', function () {
+    var isOpen = drawer ? drawer.classList.contains('on') : false;
+    setDrawer(!isOpen);
+  });
+  on(drawerMask, 'click', function () { setDrawer(false); });
+  each(d.querySelectorAll('[data-apply]'), function (btn) {
+    on(btn, 'click', function (ev) {
+      ev.preventDefault();
+      setDrawer(false);
+      applyOpen();
+    });
+  });
+  each(d.querySelectorAll('[data-apply-close]'), function (btn) {
+    on(btn, 'click', applyClose);
+  });
+  on(applyMask, 'click', applyClose);
+  d.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape') {
+      setDrawer(false);
+      applyClose();
+    }
+  });
+
+  /* 锚点滚动：补偿固定顶栏 */
+  each(d.querySelectorAll('a[href^="#"]'), function (a) {
+    on(a, 'click', function (ev) {
+      var href = a.getAttribute('href') || '';
+      var id = href.slice(1);
+      if (!id) { return; }
+      ev.preventDefault();
+      setDrawer(false);
+      if (id === 'top') {
+        window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+        return;
+      }
+      var el = d.getElementById(id);
+      if (!el) { return; }
+      var top = el.getBoundingClientRect().top + window.pageYOffset - 60;
+      if (top < 0) { top = 0; }
+      window.scrollTo({ top: top, behavior: reduce ? 'auto' : 'smooth' });
+    });
+  });
+
+  /* HERO 打字行 */
+  (function () {
+    var el = d.querySelector('[data-type]');
+    if (!el) { return; }
+    var lines = ['一票货只有一个当前状态', '差的那 7 件当场归到责任方', '临期批次按效期先出门'];
+    if (reduce) { el.textContent = lines[0]; return; }
+    var li = 0, ci = 0, phase = 1;
+    function tick() {
+      var line = lines[li];
+      if (phase === 1) {
+        ci += 1;
+        el.textContent = line.slice(0, ci);
+        if (ci >= line.length) {
+          phase = 0;
+          window.setTimeout(function () { phase = -1; tick(); }, 1200);
+          return;
+        }
+        window.setTimeout(tick, 80);
+        return;
+      }
+      ci -= 1;
+      el.textContent = line.slice(0, ci);
+      if (ci <= 0) {
+        phase = 1;
+        li = (li + 1) % lines.length;
+        window.setTimeout(tick, 240);
+        return;
+      }
+      window.setTimeout(tick, 40);
+    }
+    tick();
+  }());
+
+  /* AI 工作台三档 */
+  (function () {
+    var box = d.getElementById('mWb');
+    if (!box) { return; }
+    var tabs = box.querySelectorAll('.m-wb-tab');
+    var screens = box.querySelectorAll('.wb-screen');
+    var url = box.querySelector('[data-wb-url]');
+    var prog = box.querySelector('[data-wb-prog]');
+    var keys = ['person', 'role', 'dept'];
+    var at = 0, timer = null, paused = false;
+    function paint() {
+      each(tabs, function (b, k) {
+        b.classList.toggle('on', k === at);
+        b.setAttribute('aria-selected', k === at ? 'true' : 'false');
+      });
+      each(screens, function (p, k) { p.hidden = k !== at; });
+      if (url) { url.textContent = 'dsh.subaiya.cn/workbench/' + keys[at]; }
+      if (prog) { prog.style.width = String(Math.round((at + 1) / screens.length * 100)) + '%'; }
+    }
+    function go(n) { at = (n + screens.length) % screens.length; paint(); }
+    function stop() { if (timer) { window.clearInterval(timer); timer = null; } }
+    function start() {
+      stop();
+      if (paused || reduce) { return; }
+      timer = window.setInterval(function () { go(at + 1); }, 6000);
+    }
+    each(tabs, function (b, k) {
+      on(b, 'click', function () {
+        if (k === at) { paused = !paused; } else { go(k); paused = true; }
+        each(tabs, function (x, j) { x.setAttribute('aria-pressed', (j === at && paused) ? 'true' : 'false'); });
+        if (paused) { stop(); } else { start(); }
+      });
+    });
+    on(d, 'visibilitychange', function () {
+      if (d.hidden) { stop(); } else { start(); }
+    });
+    paint();
+    start();
+  }());
+
+  /* 演示台：10 秒一屏 */
+  (function () {
+    var frame = d.getElementById('stageFrame');
+    if (!frame) { return; }
+    var host = frame.closest ? frame.closest('section') : null;
+    var tabs = (host || d).querySelectorAll('.stage-tab');
+    var screens = frame.querySelectorAll('.sv-app');
+    var urlEl = d.getElementById('stageUrl');
+    var prog = frame.querySelector('[data-prog]');
+    var count = frame.querySelector('[data-count]');
+    var keys = ['rk-jk-kb', 'rk-yufen-cz', 'ck-boci-cz', 'jc-jicheng'];
+    var at = 0, timer = null, playing = true, hold = null;
+    function paint() {
+      each(tabs, function (t, k) {
+        t.classList.toggle('on', k === at);
+        t.setAttribute('aria-selected', k === at ? 'true' : 'false');
+      });
+      each(screens, function (s, k) { s.hidden = k !== at; });
+      if (urlEl) { urlEl.textContent = 'demo.sbaiya.local/' + keys[at]; }
+      if (prog) { prog.style.width = String(Math.round((at + 1) / tabs.length * 100)) + '%'; }
+      if (count) { count.textContent = '场景 ' + (at + 1) + ' / ' + tabs.length + (playing ? ' · 自动推进中' : ' · 已暂停'); }
+    }
+    function stop() { if (timer) { window.clearInterval(timer); timer = null; } }
+    function start() {
+      stop();
+      if (!playing || tabs.length < 2) { return; }
+      timer = window.setInterval(function () { at = (at + 1) % tabs.length; paint(); }, 10000);
+    }
+    function go(n) { at = (n + tabs.length) % tabs.length; paint(); }
+    each(tabs, function (t, k) { on(t, 'click', function () { go(k); start(); }); });
+    on(d.getElementById('stageReplay'), 'click', function () { go(at); start(); });
+    on(d.getElementById('stageFull'), 'click', function () {
+      if (d.fullscreenElement) { d.exitFullscreen(); return; }
+      if (frame.requestFullscreen) { frame.requestFullscreen().catch(function () { }); return; }
+      frame.classList.toggle('is-full');
+    });
+    frame.addEventListener('mouseenter', stop);
+    frame.addEventListener('mouseleave', start);
+    var tx = 0, ty = 0;
+    frame.addEventListener('touchstart', function (ev) {
+      var t = ev.touches[0];
+      tx = t.clientX;
+      ty = t.clientY;
+      stop();
+      if (hold) { window.clearTimeout(hold); }
+    }, { passive: true });
+    frame.addEventListener('touchend', function (ev) {
+      var t = ev.changedTouches[0];
+      var dx = t.clientX - tx;
+      var dy = t.clientY - ty;
+      if (Math.abs(dx) >= 40 && Math.abs(dx) > Math.abs(dy)) {
+        go(dx < 0 ? at + 1 : at - 1);
+      }
+      hold = window.setTimeout(start, 4000);
+    }, { passive: true });
+    if (window.IntersectionObserver) {
+      new window.IntersectionObserver(function (entries) {
+        each(entries, function (en) {
+          if (en.isIntersecting) { start(); } else { stop(); }
+        });
+      }, { threshold: 0.12 }).observe(frame);
+    }
+    on(d, 'visibilitychange', function () {
+      if (d.hidden) { stop(); } else { start(); }
+    });
+    paint();
+    start();
+  }());
+
+  /* 产品架构三页签 */
+  (function () {
+    var box = d.querySelector('.sec--arch');
+    if (!box) { return; }
+    var tabs = box.querySelectorAll('.arch-tab');
+    var panels = box.querySelectorAll('.arch-panel');
+    var at = 0, timer = null;
+    function paint() {
+      each(tabs, function (b, k) {
+        b.classList.toggle('on', k === at);
+        b.setAttribute('aria-selected', k === at ? 'true' : 'false');
+      });
+      each(panels, function (p, k) { p.hidden = k !== at; });
+    }
+    function go(n) { at = (n + tabs.length) % tabs.length; paint(); }
+    function stop() { if (timer) { window.clearInterval(timer); timer = null; } }
+    function start() {
+      stop();
+      if (reduce) { return; }
+      timer = window.setInterval(function () { go(at + 1); }, 6000);
+    }
+    each(tabs, function (b, k) { on(b, 'click', function () { go(k); start(); }); });
+    box.addEventListener('mouseenter', stop);
+    box.addEventListener('mouseleave', start);
+    box.addEventListener('touchstart', stop, { passive: true });
+    paint();
+    start();
+  }());
+
+  /* 产品功能五页签 */
+  (function () {
+    var box = d.querySelector('.sec--features');
+    if (!box) { return; }
+    var tabs = box.querySelectorAll('.feat-tab');
+    var panels = box.querySelectorAll('.feat-panel');
+    var at = 0, timer = null;
+    function paint() {
+      each(tabs, function (b, k) {
+        b.classList.toggle('on', k === at);
+        b.setAttribute('aria-selected', k === at ? 'true' : 'false');
+      });
+      each(panels, function (p, k) { p.hidden = k !== at; });
+    }
+    function go(n) { at = (n + tabs.length) % tabs.length; paint(); }
+    function stop() { if (timer) { window.clearInterval(timer); timer = null; } }
+    function start() {
+      stop();
+      if (reduce || tabs.length > 6) { return; }
+      timer = window.setInterval(function () { go(at + 1); }, 7000);
+    }
+    each(tabs, function (b, k) { on(b, 'click', function () { go(k); start(); }); });
+    box.addEventListener('mouseenter', stop);
+    box.addEventListener('mouseleave', start);
+    box.addEventListener('touchstart', stop, { passive: true });
+    paint();
+    start();
+  }());
+
+  /* 产品优势：点即换面板 + 指标一次性增长 */
+  (function () {
+    var box = d.querySelector('.sec--highlights');
+    if (!box) { return; }
+    var tabs = box.querySelectorAll('.hl-tab');
+    var panels = box.querySelectorAll('.hl-panel');
+    var nums = box.querySelectorAll('[data-to]');
+    var done = false;
+    function paint(n) {
+      each(tabs, function (b, k) {
+        b.classList.toggle('on', k === n);
+        b.setAttribute('aria-selected', k === n ? 'true' : 'false');
+      });
+      each(panels, function (p, k) { p.hidden = k !== n; });
+    }
+    function bump() {
+      if (done) { return; }
+      done = true;
+      each(nums, function (el) {
+        var to = parseInt(el.getAttribute('data-to'), 10) || 0;
+        if (reduce) { el.textContent = String(to); return; }
+        var step = 0;
+        var id = window.setInterval(function () {
+          step += 1;
+          el.textContent = String(Math.round(to * step / 20));
+          if (step >= 20) { window.clearInterval(id); el.textContent = String(to); }
+        }, 20);
+      });
+    }
+    each(tabs, function (b, k) { on(b, 'click', function () { paint(k); }); });
+    paint(0);
+    if (window.IntersectionObserver) {
+      new window.IntersectionObserver(function (entries) {
+        each(entries, function (en) {
+          if (en.isIntersecting) { bump(); }
+        });
+      }, { threshold: 0.2 }).observe(box);
+    } else { bump(); }
+  }());
+
+  /* 客户案例三选项卡 */
+  (function () {
+    var box = d.querySelector('.sec--cases');
+    if (!box) { return; }
+    var tabs = box.querySelectorAll('.case-tab');
+    var panels = box.querySelectorAll('.case-panel');
+    function paint(n) {
+      each(tabs, function (b, k) {
+        b.classList.toggle('on', k === n);
+        b.setAttribute('aria-selected', k === n ? 'true' : 'false');
+      });
+      each(panels, function (p, k) { p.hidden = k !== n; });
+    }
+    each(tabs, function (b, k) { on(b, 'click', function () { paint(k); }); });
+    paint(0);
+  }());
+
+  /* 底栏选中同步 */
+  (function () {
+    var items = d.querySelectorAll('.tb-item[data-tab]');
+    if (!items.length) { return; }
+    var feat = d.getElementById('features');
+    var arch = d.getElementById('architecture');
+    var busy = false;
+    function pick() {
+      var y = window.pageYOffset + 140;
+      var at = 'home';
+      if (arch && y >= arch.offsetTop) { at = 'plan'; }
+      if (feat && y >= feat.offsetTop) { at = 'product'; }
+      each(items, function (b) { b.classList.toggle('on', b.getAttribute('data-tab') === at); });
+    }
+    window.addEventListener('scroll', function () {
+      if (busy) { return; }
+      busy = true;
+      window.requestAnimationFrame(function () { pick(); busy = false; });
+    }, { passive: true });
+    pick();
+  }());
+
+  /* 申请体验提交 */
+  (function () {
+    if (!applyForm) { return; }
+    on(applyForm, 'submit', function (ev) {
+      ev.preventDefault();
+      var errEl = d.getElementById('applyErr');
+      var okEl = d.getElementById('applyOk');
+      var fields = applyForm.querySelectorAll('.field');
+      var errs = [];
+      each(fields, function (field) {
+        field.classList.remove('bad');
+        var input = field.querySelector('input, textarea');
+        var small = field.querySelector('small');
+        if (!input) { return; }
+        var required = ['name', 'phone', 'company'].indexOf(input.name) >= 0;
+        var value = (input.value || '').trim();
+        var bad = required && !value;
+        if (input.name === 'phone' && value && !/^1[3-9]\d{9}$/.test(value)) { bad = true; }
+        if (bad) {
+          field.classList.add('bad');
+          if (small) { small.textContent = input.name === 'phone' ? '手机号格式不对' : '必填'; }
+          errs.push(input.name);
+        }
+      });
+      if (errs.length) {
+        if (errEl) { errEl.hidden = false; errEl.textContent = '请补全必填项后再提交'; }
+        if (okEl) { okEl.hidden = true; }
+        return;
+      }
+      if (errEl) { errEl.hidden = true; }
+      var btn = d.getElementById('applySubmit');
+      var label = btn ? btn.textContent : '提交申请';
+      var endpoint = applyForm.getAttribute('data-apply-endpoint') || '';
+      var prefix = applyForm.getAttribute('data-apply-prefix') || '';
+      var settled = false;
+      function settle(ok) {
+        if (settled) { return; }
+        settled = true;
+        if (btn) { btn.disabled = false; btn.textContent = label; }
+        if (ok) {
+          if (okEl) { okEl.hidden = false; }
+          each(applyForm.querySelectorAll('input, textarea'), function (input) { input.value = ''; });
+          return;
+        }
+        if (okEl) { okEl.hidden = true; }
+        if (errEl) { errEl.hidden = false; errEl.textContent = '提交失败，请稍后重试或致电 010-60935298 / 4006630810'; }
+      }
+      if (!endpoint || !window.fetch) { settle(false); return; }
+      var name = (applyForm.elements.name.value || '').trim();
+      var mobile = (applyForm.elements.phone.value || '').trim();
+      var company = (applyForm.elements.company.value || '').trim();
+      var industry = applyForm.elements.industry.value;
+      var scale = applyForm.elements.scale.value;
+      if (industry === '请选择') { industry = ''; }
+      if (scale === '请选择') { scale = ''; }
+      var summary = prefix + (applyForm.elements.scene.value || '').trim();
+      if (btn) { btn.disabled = true; btn.textContent = '提交中'; }
+      window.fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'X-App-Id': 'kxltki' },
+        body: JSON.stringify({ name: name, mobile: mobile, company: company, industry: industry, scale: scale, summary: summary })
+      }).then(function (res) { return res.json(); })
+        .then(function (out) { settle(!!out && Number(out.code) === 200); })
+        .catch(function () { settle(false); });
+    });
+  }());
+}());
+</script>
+</body>
+</html>

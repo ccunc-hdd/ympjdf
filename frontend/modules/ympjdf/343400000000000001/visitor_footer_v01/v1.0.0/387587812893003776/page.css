@@ -1,0 +1,88 @@
+
+/* 以下样式与官网 .site-foot 系列规则一致 */
+.site-foot[data-v-e8da0268] {
+  background: #081226;
+  color: #b9c8e6;
+  padding-top: 48px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif;
+}
+.foot-wrap[data-v-e8da0268] {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+.foot-grid[data-v-e8da0268] {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr;
+  gap: 32px 44px;
+  align-items: start;
+  padding-bottom: 32px;
+}
+.foot-brand[data-v-e8da0268] {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+  font-size: 18px;
+  margin-bottom: 10px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.foot-brand b[data-v-e8da0268] {
+  font-weight: 700;
+  color: #fff;
+}
+.foot-slogan[data-v-e8da0268] {
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 10px 0 0;
+  color: #8fa3c8;
+}
+.site-foot h4[data-v-e8da0268] {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+.addr p[data-v-e8da0268] {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.9;
+}
+.foot-col a[data-v-e8da0268] {
+  font-size: 13px;
+  color: #b9c8e6;
+  text-decoration: none;
+}
+.foot-col a[data-v-e8da0268]:hover {
+  color: #fff;
+}
+.foot-bottom[data-v-e8da0268] {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 16px 0;
+  text-align: center;
+  font-size: 13px;
+  color: #8fa3c8;
+}
+.foot-bottom a[data-v-e8da0268] {
+  color: #8fa3c8;
+  text-decoration: none;
+  cursor: pointer;
+}
+.foot-bottom a[data-v-e8da0268]:hover {
+  color: #fff;
+}
+.foot-bottom span[data-v-e8da0268] {
+  margin: 0 8px;
+}
+@media (max-width: 900px) {
+.foot-grid[data-v-e8da0268] {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+}
+@media (max-width: 600px) {
+.foot-grid[data-v-e8da0268] {
+    grid-template-columns: 1fr;
+}
+}
